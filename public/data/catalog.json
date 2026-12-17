@@ -1,0 +1,178 @@
+{
+  "generatedAt": "2026-12-17T23:32:19Z",
+  "pipelineVersion": "DodgeballVision v2.3",
+  "tournaments": [
+    {
+      "id": "wc2026-bangkok",
+      "name": "WDBF World Championship 2026",
+      "location": "Union Hall, Bangkok, Thailand",
+      "dates": "2026-12-07 to 2026-12-12"
+    }
+  ],
+  "teams": [
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "short": "SWE",
+      "primaryHex": "#facc15",
+      "accentHex": "#005293"
+    },
+    {
+      "id": "england",
+      "name": "England",
+      "short": "ENG",
+      "primaryHex": "#f8fafc",
+      "accentHex": "#dc2626"
+    }
+  ],
+  "players": [
+    {
+      "id": "eng-2-skinner",
+      "name": "Skinner",
+      "jersey": "2",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-12-holmes",
+      "name": "Holmes",
+      "jersey": "12",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-22-oregan",
+      "name": "O'Regan",
+      "jersey": "22",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-28-zareh",
+      "name": "Zareh",
+      "jersey": "28",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-30-adejunmobi",
+      "name": "Adejunmobi",
+      "jersey": "30",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-34-eng-34",
+      "name": "ENG-34",
+      "jersey": "34",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-42-wiehl",
+      "name": "Wiehl",
+      "jersey": "42",
+      "teamId": "england"
+    },
+    {
+      "id": "eng-66-gillingham",
+      "name": "Gillingham",
+      "jersey": "66",
+      "teamId": "england"
+    },
+    {
+      "id": "swe-12-modin",
+      "name": "Modin",
+      "jersey": "12",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-21-bostrom",
+      "name": "Bostrom",
+      "jersey": "21",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-32-bridger",
+      "name": "Bridger",
+      "jersey": "32",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-38-khan",
+      "name": "Khan",
+      "jersey": "38",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-50-johansson",
+      "name": "Johansson",
+      "jersey": "50",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-78-sjoberg",
+      "name": "Sjoberg",
+      "jersey": "78",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-87-wiechel",
+      "name": "Wiechel",
+      "jersey": "87",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-89-hammarstrom",
+      "name": "Hammarstrom",
+      "jersey": "89",
+      "teamId": "sweden"
+    },
+    {
+      "id": "swe-96-olsson",
+      "name": "Olsson",
+      "jersey": "96",
+      "teamId": "sweden"
+    }
+  ],
+  "matches": [
+    {
+      "id": "wc2026-swe-eng",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. England",
+      "division": "Foam Men",
+      "date": "2026-12-07",
+      "venue": "Court 2 \u2014 Union Hall, Bangkok",
+      "teamAId": "sweden",
+      "teamBId": "england",
+      "setsCount": 11,
+      "totalThrows": 295,
+      "teamTotals": {
+        "sweden": {
+          "throws": 139,
+          "hits": 24,
+          "blocksMade": 10,
+          "catchesMade": 1,
+          "misses": 93,
+          "hitRate": 0.173
+        },
+        "england": {
+          "throws": 156,
+          "hits": 39,
+          "blocksMade": 17,
+          "catchesMade": 5,
+          "misses": 107,
+          "hitRate": 0.25
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England",
+      "dataFile": "/data/matches/wc2026-swe-eng.json",
+      "validation": {
+        "sets": [
+          1,
+          5
+        ],
+        "set1ThrowF1": 0.98,
+        "set1HitF1": 1.0,
+        "set1OutcomeAcc": 1.0,
+        "set1ThrowerIdAcc": 1.0,
+        "set5ThrowF1": 0.95,
+        "set5ThrowerIdAcc": 1.0
+      }
+    }
+  ]
+}
