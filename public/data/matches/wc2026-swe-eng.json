@@ -5,6 +5,7 @@
   "division": "Foam Men",
   "date": "2026-12-07",
   "venue": "Court 2 \u2014 Union Hall, Bangkok",
+  "focusTeamId": "sweden",
   "teamAId": "sweden",
   "teamBId": "england",
   "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England",
@@ -40,6 +41,7 @@
       "rushSec": 122.0,
       "endSec": 310.0,
       "durationSec": 188,
+      "playDurationSec": 188.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
       "videoFile": "set01_verified.mp4",
@@ -48,34 +50,127 @@
         {
           "playerId": "eng-34-eng-34",
           "name": "ENG-34",
-          "jersey": "34"
+          "jersey": "34",
+          "slot": "N1"
         },
         {
           "playerId": "eng-42-wiehl",
           "name": "Wiehl",
-          "jersey": "42"
+          "jersey": "42",
+          "slot": "N2"
         },
         {
           "playerId": "eng-22-oregan",
           "name": "O'Regan",
-          "jersey": "22"
+          "jersey": "22",
+          "slot": "N3"
         },
         {
           "playerId": "eng-66-gillingham",
           "name": "Gillingham",
-          "jersey": "66"
+          "jersey": "66",
+          "slot": "N4"
         },
         {
           "playerId": "eng-12-holmes",
           "name": "Holmes",
-          "jersey": "12"
+          "jersey": "12",
+          "slot": "N5"
         },
         {
           "playerId": "eng-28-zareh",
           "name": "Zareh",
-          "jersey": "28"
+          "jersey": "28",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "eng-34-eng-34": {
+          "courtTimeSec": 187.9,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.999,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              187.9
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-42-wiehl": {
+          "courtTimeSec": 160.5,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.854,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.5
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-22-oregan": {
+          "courtTimeSec": 31.0,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.165,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              31.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-66-gillingham": {
+          "courtTimeSec": 158.2,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.841,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              158.2
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-12-holmes": {
+          "courtTimeSec": 21.1,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.112,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              21.1
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-28-zareh": {
+          "courtTimeSec": 76.9,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.409,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              76.9
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 15,
@@ -197,6 +292,7 @@
       "rushSec": 328.0,
       "endSec": 518.0,
       "durationSec": 190,
+      "playDurationSec": 190.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
       "videoFile": "set02_verified.mp4",
@@ -205,34 +301,127 @@
         {
           "playerId": "eng-34-eng-34",
           "name": "ENG-34",
-          "jersey": "34"
+          "jersey": "34",
+          "slot": "N1"
         },
         {
           "playerId": "eng-2-skinner",
           "name": "Skinner",
-          "jersey": "2"
+          "jersey": "2",
+          "slot": "N2"
         },
         {
           "playerId": "eng-66-gillingham",
           "name": "Gillingham",
-          "jersey": "66"
+          "jersey": "66",
+          "slot": "N3"
         },
         {
           "playerId": "eng-22-oregan",
           "name": "O'Regan",
-          "jersey": "22"
+          "jersey": "22",
+          "slot": "N4"
         },
         {
           "playerId": "eng-12-holmes",
           "name": "Holmes",
-          "jersey": "12"
+          "jersey": "12",
+          "slot": "N5"
         },
         {
           "playerId": "eng-28-zareh",
           "name": "Zareh",
-          "jersey": "28"
+          "jersey": "28",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "eng-34-eng-34": {
+          "courtTimeSec": 190.0,
+          "setDurationSec": 190.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              190.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-2-skinner": {
+          "courtTimeSec": 190.0,
+          "setDurationSec": 190.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              190.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-66-gillingham": {
+          "courtTimeSec": 112.9,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.594,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              112.9
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-22-oregan": {
+          "courtTimeSec": 85.2,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.448,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              85.2
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-12-holmes": {
+          "courtTimeSec": 190.0,
+          "setDurationSec": 190.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              190.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-28-zareh": {
+          "courtTimeSec": 83.2,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.438,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              83.2
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 12,
@@ -333,6 +522,7 @@
       "rushSec": 798.0,
       "endSec": 1010.0,
       "durationSec": 212,
+      "playDurationSec": 212.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
       "videoFile": "set04_verified.mp4",
@@ -341,34 +531,127 @@
         {
           "playerId": "eng-34-eng-34",
           "name": "ENG-34",
-          "jersey": "34"
+          "jersey": "34",
+          "slot": "N1"
         },
         {
           "playerId": "eng-2-skinner",
           "name": "Skinner",
-          "jersey": "2"
+          "jersey": "2",
+          "slot": "N2"
         },
         {
           "playerId": "eng-30-adejunmobi",
           "name": "Adejunmobi",
-          "jersey": "30"
+          "jersey": "30",
+          "slot": "N3"
         },
         {
           "playerId": "eng-22-oregan",
           "name": "O'Regan",
-          "jersey": "22"
+          "jersey": "22",
+          "slot": "N4"
         },
         {
           "playerId": "eng-66-gillingham",
           "name": "Gillingham",
-          "jersey": "66"
+          "jersey": "66",
+          "slot": "N5"
         },
         {
           "playerId": "eng-28-zareh",
           "name": "Zareh",
-          "jersey": "28"
+          "jersey": "28",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "eng-34-eng-34": {
+          "courtTimeSec": 212.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              212.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-2-skinner": {
+          "courtTimeSec": 197.2,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.93,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              197.2
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-30-adejunmobi": {
+          "courtTimeSec": 212.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              212.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-22-oregan": {
+          "courtTimeSec": 191.9,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.905,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.9
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-66-gillingham": {
+          "courtTimeSec": 212.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              212.0
+            ]
+          ],
+          "side": "near"
+        },
+        "eng-28-zareh": {
+          "courtTimeSec": 212.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              212.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 12,
@@ -455,6 +738,7 @@
       "rushSec": 1304.0,
       "endSec": 1502.0,
       "durationSec": 198,
+      "playDurationSec": 198.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set05_verified.mp4",
@@ -463,34 +747,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-32-bridger",
           "name": "Bridger",
-          "jersey": "32"
+          "jersey": "32",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-21-bostrom",
           "name": "Bostrom",
-          "jersey": "21"
+          "jersey": "21",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 139.5,
+          "setDurationSec": 198.0,
+          "survivalPct": 0.705,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              139.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 198.0,
+          "setDurationSec": 198.0,
+          "survivalPct": 1.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              198.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 157.4,
+          "setDurationSec": 198.0,
+          "survivalPct": 0.795,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              157.4
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 8.0,
+          "setDurationSec": 198.0,
+          "survivalPct": 0.04,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              8.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 38.8,
+          "setDurationSec": 198.0,
+          "survivalPct": 0.196,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              38.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 187.3,
+          "setDurationSec": 198.0,
+          "survivalPct": 0.946,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              187.3
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 15,
@@ -591,6 +968,7 @@
       "rushSec": 1526.0,
       "endSec": 1674.0,
       "durationSec": 148,
+      "playDurationSec": 148.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set06_verified.mp4",
@@ -599,34 +977,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-32-bridger",
           "name": "Bridger",
-          "jersey": "32"
+          "jersey": "32",
+          "slot": "N3"
         },
         {
           "playerId": "swe-89-hammarstrom",
           "name": "Hammarstrom",
-          "jersey": "89"
+          "jersey": "89",
+          "slot": "N4"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 148.0,
+          "setDurationSec": 148.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              148.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 148.0,
+          "setDurationSec": 148.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              148.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 148.0,
+          "setDurationSec": 148.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              148.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 148.0,
+          "setDurationSec": 148.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              148.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 39.2,
+          "setDurationSec": 148.0,
+          "survivalPct": 0.265,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              39.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 42.9,
+          "setDurationSec": 148.0,
+          "survivalPct": 0.29,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              42.9
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 7,
@@ -713,6 +1184,7 @@
       "rushSec": 1700.0,
       "endSec": 1864.0,
       "durationSec": 164,
+      "playDurationSec": 164.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set07_verified.mp4",
@@ -721,34 +1193,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-32-bridger",
           "name": "Bridger",
-          "jersey": "32"
+          "jersey": "32",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N5"
         },
         {
           "playerId": "swe-89-hammarstrom",
           "name": "Hammarstrom",
-          "jersey": "89"
+          "jersey": "89",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 79.1,
+          "setDurationSec": 164.0,
+          "survivalPct": 0.482,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              79.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 96.9,
+          "setDurationSec": 164.0,
+          "survivalPct": 0.591,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              96.9
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 50.8,
+          "setDurationSec": 164.0,
+          "survivalPct": 0.31,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              50.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 157.0,
+          "setDurationSec": 164.0,
+          "survivalPct": 0.957,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              157.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 53.9,
+          "setDurationSec": 164.0,
+          "survivalPct": 0.329,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              53.9
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 164.0,
+          "setDurationSec": 164.0,
+          "survivalPct": 1.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              164.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 12,
@@ -849,6 +1414,7 @@
       "rushSec": 1880.0,
       "endSec": 1988.0,
       "durationSec": 108,
+      "playDurationSec": 108.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set08_verified.mp4",
@@ -857,34 +1423,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-32-bridger",
           "name": "Bridger",
-          "jersey": "32"
+          "jersey": "32",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-89-hammarstrom",
           "name": "Hammarstrom",
-          "jersey": "89"
+          "jersey": "89",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 17.2,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.159,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              17.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 42.2,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.391,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              42.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 97.8,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.906,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              97.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 65.5,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.606,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              65.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 56.8,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.526,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              56.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 88.2,
+          "setDurationSec": 108.0,
+          "survivalPct": 0.817,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              88.2
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 9,
@@ -978,6 +1637,7 @@
       "rushSec": 2084.0,
       "endSec": 2296.0,
       "durationSec": 212,
+      "playDurationSec": 212.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set09_verified.mp4",
@@ -986,34 +1646,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-32-bridger",
           "name": "Bridger",
-          "jersey": "32"
+          "jersey": "32",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-21-bostrom",
           "name": "Bostrom",
-          "jersey": "21"
+          "jersey": "21",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 93.7,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.442,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              93.7
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 212.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              212.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 72.2,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.341,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              72.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 196.1,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.925,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              196.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 19.3,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.091,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              19.3
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 35.3,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.167,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              35.3
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 15,
@@ -1114,6 +1867,7 @@
       "rushSec": 2314.0,
       "endSec": 2374.0,
       "durationSec": 60,
+      "playDurationSec": 60.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set10_verified.mp4",
@@ -1122,34 +1876,127 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-87-wiechel",
           "name": "Wiechel",
-          "jersey": "87"
+          "jersey": "87",
+          "slot": "N2"
         },
         {
           "playerId": "swe-78-sjoberg",
           "name": "Sjoberg",
-          "jersey": "78"
+          "jersey": "78",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-21-bostrom",
           "name": "Bostrom",
-          "jersey": "21"
+          "jersey": "21",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 60.0,
+          "setDurationSec": 60.0,
+          "survivalPct": 1.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              60.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 48.5,
+          "setDurationSec": 60.0,
+          "survivalPct": 0.808,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              48.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-78-sjoberg": {
+          "courtTimeSec": 50.6,
+          "setDurationSec": 60.0,
+          "survivalPct": 0.843,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              50.6
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 11.1,
+          "setDurationSec": 60.0,
+          "survivalPct": 0.185,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              11.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 12.5,
+          "setDurationSec": 60.0,
+          "survivalPct": 0.208,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              12.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 35.9,
+          "setDurationSec": 60.0,
+          "survivalPct": 0.598,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              35.9
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 6,
@@ -1243,6 +2090,7 @@
       "rushSec": 2394.0,
       "endSec": 2662.0,
       "durationSec": 268,
+      "playDurationSec": 268.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set11_verified.mp4",
@@ -1251,34 +2099,131 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-12-modin",
           "name": "Modin",
-          "jersey": "12"
+          "jersey": "12",
+          "slot": "N2"
         },
         {
           "playerId": "swe-78-sjoberg",
           "name": "Sjoberg",
-          "jersey": "78"
+          "jersey": "78",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-21-bostrom",
           "name": "Bostrom",
-          "jersey": "21"
+          "jersey": "21",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 39.5,
+          "setDurationSec": 268.0,
+          "survivalPct": 0.147,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              39.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 10.0,
+          "setDurationSec": 268.0,
+          "survivalPct": 0.037,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              10.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-78-sjoberg": {
+          "courtTimeSec": 245.3,
+          "setDurationSec": 268.0,
+          "survivalPct": 0.915,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              245.3
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 211.7,
+          "setDurationSec": 268.0,
+          "survivalPct": 0.79,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              38.6
+            ],
+            [
+              47.3,
+              220.3
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 216.7,
+          "setDurationSec": 268.0,
+          "survivalPct": 0.809,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              216.7
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 268.0,
+          "setDurationSec": 268.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              268.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 19,
@@ -1386,6 +2331,7 @@
       "rushSec": 2682.0,
       "endSec": 2895.0,
       "durationSec": 213,
+      "playDurationSec": 213.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
       "videoFile": "set12_verified.mp4",
@@ -1394,34 +2340,131 @@
         {
           "playerId": "swe-96-olsson",
           "name": "Olsson",
-          "jersey": "96"
+          "jersey": "96",
+          "slot": "N1"
         },
         {
           "playerId": "swe-12-modin",
           "name": "Modin",
-          "jersey": "12"
+          "jersey": "12",
+          "slot": "N2"
         },
         {
           "playerId": "swe-78-sjoberg",
           "name": "Sjoberg",
-          "jersey": "78"
+          "jersey": "78",
+          "slot": "N3"
         },
         {
           "playerId": "swe-50-johansson",
           "name": "Johansson",
-          "jersey": "50"
+          "jersey": "50",
+          "slot": "N4"
         },
         {
           "playerId": "swe-21-bostrom",
           "name": "Bostrom",
-          "jersey": "21"
+          "jersey": "21",
+          "slot": "N5"
         },
         {
           "playerId": "swe-38-khan",
           "name": "Khan",
-          "jersey": "38"
+          "jersey": "38",
+          "slot": "N6"
         }
       ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 122.1,
+          "setDurationSec": 213.0,
+          "survivalPct": 0.573,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              122.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 120.2,
+          "setDurationSec": 213.0,
+          "survivalPct": 0.564,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              46.0
+            ],
+            [
+              85.1,
+              159.4
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-78-sjoberg": {
+          "courtTimeSec": 174.6,
+          "setDurationSec": 213.0,
+          "survivalPct": 0.82,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              174.6
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 213.0,
+          "setDurationSec": 213.0,
+          "survivalPct": 1.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              213.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 155.5,
+          "setDurationSec": 213.0,
+          "survivalPct": 0.73,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              155.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 128.6,
+          "setDurationSec": 213.0,
+          "survivalPct": 0.604,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              128.6
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 17,
@@ -1572,7 +2615,8 @@
         16.36,
         8.34
       ],
-      "notes": "viterbi_hit(elim=127.5s,dt=5.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=127.5s,dt=5.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e02",
@@ -1608,7 +2652,8 @@
         17.57,
         8.74
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e03",
@@ -1644,7 +2689,8 @@
         15.82,
         2.83
       ],
-      "notes": "viterbi_hit(elim=140.5s,dt=4.9s,dpx=30)"
+      "notes": "viterbi_hit(elim=140.5s,dt=4.9s,dpx=30)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e04",
@@ -1680,7 +2726,8 @@
         9.85,
         8.42
       ],
-      "notes": "viterbi_hit(elim=139.5s,dt=3.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=139.5s,dt=3.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e05",
@@ -1716,7 +2763,8 @@
         17.41,
         6.54
       ],
-      "notes": "viterbi_hit(elim=150.5s,dt=2.3s,dpx=0)"
+      "notes": "viterbi_hit(elim=150.5s,dt=2.3s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e06",
@@ -1752,7 +2800,8 @@
         17.6,
         5.5
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e07",
@@ -1788,7 +2837,8 @@
         16.28,
         5.5
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e08",
@@ -1824,7 +2874,8 @@
         18.19,
         7.82
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e09",
@@ -1860,7 +2911,8 @@
         17.24,
         1.16
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e10",
@@ -1896,7 +2948,8 @@
         17.69,
         5.7
       ],
-      "notes": "viterbi_hit(elim=195.5s,dt=6.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=195.5s,dt=6.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e11",
@@ -1932,7 +2985,8 @@
         17.87,
         6.75
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e12",
@@ -1968,7 +3022,8 @@
         13.65,
         2.89
       ],
-      "notes": "viterbi_hit(elim=197.5s,dt=5.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=197.5s,dt=5.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e13",
@@ -2004,7 +3059,8 @@
         17.43,
         1.03
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e14",
@@ -2040,7 +3096,8 @@
         17.9,
         9.11
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e15",
@@ -2076,7 +3133,8 @@
         13.77,
         3.55
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e16",
@@ -2112,7 +3170,8 @@
         17.47,
         0.19
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e17",
@@ -2148,7 +3207,8 @@
         17.05,
         7.74
       ],
-      "notes": "viterbi_hit(elim=242.5s,dt=2.9s,dpx=0)"
+      "notes": "viterbi_hit(elim=242.5s,dt=2.9s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e18",
@@ -2184,7 +3244,8 @@
         16.83,
         7.87
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e19",
@@ -2220,7 +3281,8 @@
         17.24,
         2.62
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e20",
@@ -2256,7 +3318,8 @@
         17.67,
         0.3
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e21",
@@ -2292,7 +3355,8 @@
         9.99,
         0.26
       ],
-      "notes": "viterbi_hit(elim=278.5s,dt=8.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=278.5s,dt=8.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e22",
@@ -2328,7 +3392,8 @@
         17.87,
         6.75
       ],
-      "notes": "viterbi_hit(elim=277.5s,dt=5.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=277.5s,dt=5.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e23",
@@ -2364,7 +3429,8 @@
         11.61,
         2.14
       ],
-      "notes": "viterbi_hit(elim=279.5s,dt=6.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=279.5s,dt=6.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e24",
@@ -2400,7 +3466,8 @@
         13.93,
         1.38
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e25",
@@ -2436,7 +3503,8 @@
         18.83,
         -0.73
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e26",
@@ -2472,7 +3540,8 @@
         15.93,
         0.02
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e27",
@@ -2508,7 +3577,8 @@
         13.94,
         4.1
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s01-e28",
@@ -2544,7 +3614,8 @@
         14.25,
         7.35
       ],
-      "notes": "set_end_hit(alive=1,dpx=0)"
+      "notes": "set_end_hit(alive=1,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e01",
@@ -2580,7 +3651,8 @@
         18.51,
         7.83
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e02",
@@ -2616,7 +3688,8 @@
         17.11,
         1.62
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e03",
@@ -2652,7 +3725,8 @@
         17.06,
         5.46
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e04",
@@ -2688,7 +3762,8 @@
         12.75,
         7.9
       ],
-      "notes": "viterbi_hit(elim=358.5s,dt=6.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=358.5s,dt=6.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e05",
@@ -2724,7 +3799,8 @@
         17.35,
         3.96
       ],
-      "notes": "viterbi_hit(elim=368.5s,dt=7.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=368.5s,dt=7.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e06",
@@ -2760,7 +3836,8 @@
         16.22,
         -0.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e07",
@@ -2796,7 +3873,8 @@
         13.47,
         4.92
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e08",
@@ -2832,7 +3910,8 @@
         17.53,
         6.18
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e09",
@@ -2868,7 +3947,8 @@
         17.2,
         3.01
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e10",
@@ -2904,7 +3984,8 @@
         17.45,
         4.28
       ],
-      "notes": "viterbi_hit(elim=408.5s,dt=3.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=408.5s,dt=3.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e11",
@@ -2940,7 +4021,8 @@
         14.88,
         7.77
       ],
-      "notes": "viterbi_hit(elim=411.5s,dt=3.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=411.5s,dt=3.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e12",
@@ -2976,7 +4058,8 @@
         17.43,
         5.44
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e13",
@@ -3012,7 +4095,8 @@
         17.42,
         1.82
       ],
-      "notes": "viterbi_hit(elim=438.5s,dt=2.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=438.5s,dt=2.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e14",
@@ -3048,7 +4132,8 @@
         16.87,
         8.0
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e15",
@@ -3084,7 +4169,8 @@
         10.43,
         0.93
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e16",
@@ -3120,7 +4206,8 @@
         10.3,
         7.48
       ],
-      "notes": "viterbi_hit(elim=469.5s,dt=10.3s,dpx=0)"
+      "notes": "viterbi_hit(elim=469.5s,dt=10.3s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e17",
@@ -3156,7 +4243,8 @@
         17.27,
         1.39
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e18",
@@ -3192,7 +4280,8 @@
         16.85,
         5.43
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e19",
@@ -3228,7 +4317,8 @@
         16.92,
         5.76
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e20",
@@ -3264,7 +4354,8 @@
         17.3,
         -0.39
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e21",
@@ -3300,7 +4391,8 @@
         17.3,
         -0.39
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e22",
@@ -3336,7 +4428,8 @@
         16.94,
         1.03
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s02-e23",
@@ -3372,7 +4465,8 @@
         17.73,
         1.57
       ],
-      "notes": "viterbi_hit(elim=497.5s,dt=7.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=497.5s,dt=7.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e01",
@@ -3408,7 +4502,8 @@
         12.12,
         8.21
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e02",
@@ -3444,7 +4539,8 @@
         16.9,
         4.14
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e03",
@@ -3480,7 +4576,8 @@
         17.54,
         2.56
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e04",
@@ -3516,7 +4613,8 @@
         15.94,
         6.64
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e05",
@@ -3552,7 +4650,8 @@
         12.32,
         4.49
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e06",
@@ -3588,7 +4687,8 @@
         11.75,
         3.19
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e07",
@@ -3624,7 +4724,8 @@
         17.09,
         0.18
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e08",
@@ -3660,7 +4761,8 @@
         13.57,
         4.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e09",
@@ -3696,7 +4798,8 @@
         12.68,
         3.53
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e10",
@@ -3732,7 +4835,8 @@
         12.05,
         3.69
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e11",
@@ -3768,7 +4872,8 @@
         12.68,
         3.53
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e12",
@@ -3804,7 +4909,8 @@
         12.89,
         4.92
       ],
-      "notes": "viterbi_hit(elim=973.5s,dt=12.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=973.5s,dt=12.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e13",
@@ -3840,7 +4946,8 @@
         16.83,
         7.31
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e14",
@@ -3876,7 +4983,8 @@
         12.95,
         0.75
       ],
-      "notes": "viterbi_hit(elim=984.5s,dt=5.6s,dpx=1)"
+      "notes": "viterbi_hit(elim=984.5s,dt=5.6s,dpx=1)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e15",
@@ -3912,7 +5020,8 @@
         10.39,
         4.12
       ],
-      "notes": "viterbi_hit(elim=989.5s,dt=9.8s,dpx=6)"
+      "notes": "viterbi_hit(elim=989.5s,dt=9.8s,dpx=6)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e16",
@@ -3948,7 +5057,8 @@
         13.37,
         6.73
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e17",
@@ -3984,7 +5094,8 @@
         17.27,
         1.99
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e18",
@@ -4020,7 +5131,8 @@
         13.96,
         -0.67
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s04-e19",
@@ -4056,7 +5168,8 @@
         9.98,
         7.14
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e01",
@@ -4092,7 +5205,8 @@
         17.13,
         4.28
       ],
-      "notes": "viterbi_hit(elim=1309.5s,dt=2.8s,dpx=0)"
+      "notes": "viterbi_hit(elim=1309.5s,dt=2.8s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e02",
@@ -4128,7 +5242,8 @@
         16.41,
         8.14
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e03",
@@ -4164,7 +5279,8 @@
         16.83,
         4.92
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e04",
@@ -4200,7 +5316,8 @@
         16.49,
         7.04
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e05",
@@ -4236,7 +5353,8 @@
         17.03,
         8.26
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e06",
@@ -4272,7 +5390,8 @@
         16.47,
         4.25
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e07",
@@ -4308,7 +5427,8 @@
         17.34,
         -0.23
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e08",
@@ -4344,7 +5464,8 @@
         13.4,
         6.67
       ],
-      "notes": "block_phys(d_end=0,ry=0.40,hold=4,defl=0,stop=1,reb=1,ang=0)"
+      "notes": "block_phys(d_end=0,ry=0.40,hold=4,defl=0,stop=1,reb=1,ang=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e09",
@@ -4380,7 +5501,8 @@
         17.44,
         6.26
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e10",
@@ -4416,7 +5538,8 @@
         14.94,
         4.0
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e11",
@@ -4452,7 +5575,8 @@
         16.82,
         5.3
       ],
-      "notes": "block_phys(d_end=0,ry=0.81,hold=8,defl=1,stop=0,reb=1,ang=177)"
+      "notes": "block_phys(d_end=0,ry=0.81,hold=8,defl=1,stop=0,reb=1,ang=177)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e12",
@@ -4488,7 +5612,8 @@
         17.61,
         2.99
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e13",
@@ -4524,7 +5649,8 @@
         15.94,
         3.18
       ],
-      "notes": "viterbi_hit(elim=1393.5s,dt=13.8s,dpx=0)"
+      "notes": "viterbi_hit(elim=1393.5s,dt=13.8s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e14",
@@ -4560,7 +5686,8 @@
         17.76,
         -0.4
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e15",
@@ -4596,7 +5723,8 @@
         17.67,
         8.34
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e16",
@@ -4632,7 +5760,8 @@
         17.03,
         5.05
       ],
-      "notes": "viterbi_hit(elim=1412.5s,dt=7.9s,dpx=0)"
+      "notes": "viterbi_hit(elim=1412.5s,dt=7.9s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e17",
@@ -4668,7 +5797,8 @@
         17.54,
         3.13
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e18",
@@ -4704,7 +5834,8 @@
         16.14,
         0.98
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e19",
@@ -4740,7 +5871,8 @@
         17.37,
         -0.27
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e20",
@@ -4776,7 +5908,8 @@
         14.73,
         4.56
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e21",
@@ -4812,7 +5945,8 @@
         11.48,
         0.77
       ],
-      "notes": "viterbi_hit(elim=1441.5s,dt=3.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=1441.5s,dt=3.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e22",
@@ -4848,7 +5982,8 @@
         17.0,
         6.73
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e23",
@@ -4884,7 +6019,8 @@
         17.15,
         0.07
       ],
-      "notes": "floor_bounce"
+      "notes": "floor_bounce",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e24",
@@ -4920,7 +6056,8 @@
         16.97,
         3.89
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e25",
@@ -4956,7 +6093,8 @@
         17.07,
         0.94
       ],
-      "notes": "block_phys(d_end=48,ry=1.87,hold=10,defl=0,stop=1,reb=0,ang=52)"
+      "notes": "block_phys(d_end=48,ry=1.87,hold=10,defl=0,stop=1,reb=0,ang=52)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e26",
@@ -4992,7 +6130,8 @@
         14.87,
         8.09
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e27",
@@ -5028,7 +6167,8 @@
         17.29,
         0.12
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e28",
@@ -5064,7 +6204,8 @@
         17.27,
         3.92
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e29",
@@ -5100,7 +6241,8 @@
         16.91,
         7.73
       ],
-      "notes": "block_phys(d_end=0,ry=0.80,hold=2,defl=0,stop=1,reb=0,ang=177)"
+      "notes": "block_phys(d_end=0,ry=0.80,hold=2,defl=0,stop=1,reb=0,ang=177)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e30",
@@ -5136,7 +6278,8 @@
         13.44,
         1.6
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e31",
@@ -5172,7 +6315,8 @@
         14.68,
         7.55
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e32",
@@ -5208,7 +6352,8 @@
         15.32,
         8.01
       ],
-      "notes": "viterbi_catch(t=1484.5s,dt=2.4s,d_end=24)"
+      "notes": "viterbi_catch(t=1484.5s,dt=2.4s,d_end=24)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s05-e33",
@@ -5244,7 +6389,8 @@
         17.68,
         6.07
       ],
-      "notes": "set_end_hit(alive=1,dpx=52)"
+      "notes": "set_end_hit(alive=1,dpx=52)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e01",
@@ -5280,7 +6426,8 @@
         13.14,
         6.4
       ],
-      "notes": "block_phys(d_end=0,ry=0.34,hold=8,defl=0,stop=0,reb=0,ang=33)"
+      "notes": "block_phys(d_end=0,ry=0.34,hold=8,defl=0,stop=0,reb=0,ang=33)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e02",
@@ -5316,7 +6463,8 @@
         17.23,
         1.87
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e03",
@@ -5352,7 +6500,8 @@
         16.59,
         8.67
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e04",
@@ -5388,7 +6537,8 @@
         17.8,
         2.21
       ],
-      "notes": "viterbi_hit(elim=1562.5s,dt=2.5s,dpx=0)"
+      "notes": "viterbi_hit(elim=1562.5s,dt=2.5s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e05",
@@ -5424,7 +6574,8 @@
         12.25,
         8.1
       ],
-      "notes": "viterbi_hit(elim=1565.5s,dt=4.1s,dpx=0)"
+      "notes": "viterbi_hit(elim=1565.5s,dt=4.1s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e06",
@@ -5460,7 +6611,8 @@
         16.67,
         8.44
       ],
-      "notes": "viterbi_hit(elim=1566.5s,dt=4.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=1566.5s,dt=4.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e07",
@@ -5496,7 +6648,8 @@
         10.51,
         2.52
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e08",
@@ -5532,7 +6685,8 @@
         17.22,
         5.07
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e09",
@@ -5568,7 +6722,8 @@
         15.92,
         4.75
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e10",
@@ -5604,7 +6759,8 @@
         16.33,
         8.26
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e11",
@@ -5640,7 +6796,8 @@
         11.45,
         3.88
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e12",
@@ -5676,7 +6833,8 @@
         15.65,
         3.38
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e13",
@@ -5712,7 +6870,8 @@
         13.52,
         5.33
       ],
-      "notes": "block_phys(d_end=0,ry=0.23,hold=1,defl=0,stop=1,reb=1,ang=139)"
+      "notes": "block_phys(d_end=0,ry=0.23,hold=1,defl=0,stop=1,reb=1,ang=139)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e14",
@@ -5748,7 +6907,8 @@
         17.47,
         3.05
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e15",
@@ -5784,7 +6944,8 @@
         9.67,
         8.18
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s06-e16",
@@ -5820,7 +6981,8 @@
         15.21,
         0.51
       ],
-      "notes": "block_phys(d_end=0,ry=0.50,hold=9,defl=1,stop=0,reb=1,ang=178)"
+      "notes": "block_phys(d_end=0,ry=0.50,hold=9,defl=1,stop=0,reb=1,ang=178)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e01",
@@ -5856,7 +7018,8 @@
         13.64,
         6.0
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e02",
@@ -5892,7 +7055,8 @@
         16.57,
         8.78
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e03",
@@ -5928,7 +7092,8 @@
         12.98,
         8.2
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e04",
@@ -5964,7 +7129,8 @@
         15.04,
         8.47
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e05",
@@ -6000,7 +7166,8 @@
         17.47,
         1.9
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e06",
@@ -6036,7 +7203,8 @@
         10.18,
         -0.16
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e07",
@@ -6072,7 +7240,8 @@
         15.18,
         8.89
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e08",
@@ -6108,7 +7277,8 @@
         16.95,
         8.69
       ],
-      "notes": "viterbi_hit(elim=1735.5s,dt=3.7s,dpx=0)"
+      "notes": "viterbi_hit(elim=1735.5s,dt=3.7s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e09",
@@ -6144,7 +7314,8 @@
         15.57,
         7.99
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e10",
@@ -6180,7 +7351,8 @@
         17.4,
         5.45
       ],
-      "notes": "viterbi_hit(elim=1748.5s,dt=2.8s,dpx=0)"
+      "notes": "viterbi_hit(elim=1748.5s,dt=2.8s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e11",
@@ -6216,7 +7388,8 @@
         16.1,
         0.71
       ],
-      "notes": "viterbi_hit(elim=1755.5s,dt=6.5s,dpx=0)"
+      "notes": "viterbi_hit(elim=1755.5s,dt=6.5s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e12",
@@ -6252,7 +7425,8 @@
         13.24,
         4.35
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e13",
@@ -6288,7 +7462,8 @@
         17.1,
         5.35
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e14",
@@ -6324,7 +7499,8 @@
         15.22,
         9.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e15",
@@ -6360,7 +7536,8 @@
         19.0,
         7.36
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e16",
@@ -6396,7 +7573,8 @@
         13.9,
         0.72
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e17",
@@ -6432,7 +7610,8 @@
         16.17,
         1.24
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e18",
@@ -6468,7 +7647,8 @@
         12.01,
         0.64
       ],
-      "notes": "block_phys(d_end=3,ry=0.75,hold=0,defl=1,stop=0,reb=1,ang=122)"
+      "notes": "block_phys(d_end=3,ry=0.75,hold=0,defl=1,stop=0,reb=1,ang=122)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e19",
@@ -6504,7 +7684,8 @@
         10.75,
         8.39
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e20",
@@ -6540,7 +7721,8 @@
         16.04,
         8.34
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e21",
@@ -6576,7 +7758,8 @@
         16.93,
         2.91
       ],
-      "notes": "viterbi_catch(t=1778.5s,dt=1.9s,d_end=31)"
+      "notes": "viterbi_catch(t=1778.5s,dt=1.9s,d_end=31)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e22",
@@ -6612,7 +7795,8 @@
         16.1,
         7.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e23",
@@ -6648,7 +7832,8 @@
         17.3,
         2.01
       ],
-      "notes": "block_phys(d_end=0,ry=0.33,hold=3,defl=1,stop=0,reb=1,ang=135)"
+      "notes": "block_phys(d_end=0,ry=0.33,hold=3,defl=1,stop=0,reb=1,ang=135)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e24",
@@ -6684,7 +7869,8 @@
         19.0,
         7.36
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e25",
@@ -6720,7 +7906,8 @@
         18.92,
         7.85
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e26",
@@ -6756,7 +7943,8 @@
         17.03,
         5.33
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e27",
@@ -6792,7 +7980,8 @@
         17.43,
         6.28
       ],
-      "notes": "viterbi_hit(elim=1850.5s,dt=7.7s,dpx=0)"
+      "notes": "viterbi_hit(elim=1850.5s,dt=7.7s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e28",
@@ -6828,7 +8017,8 @@
         18.92,
         7.85
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e29",
@@ -6864,7 +8054,8 @@
         17.05,
         8.2
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e30",
@@ -6900,7 +8091,8 @@
         15.64,
         0.43
       ],
-      "notes": "set_end_hit(alive=1,dpx=0)"
+      "notes": "set_end_hit(alive=1,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s07-e31",
@@ -6936,7 +8128,8 @@
         15.8,
         0.48
       ],
-      "notes": "floor_bounce"
+      "notes": "floor_bounce",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e01",
@@ -6972,7 +8165,8 @@
         16.96,
         8.25
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e02",
@@ -7008,7 +8202,8 @@
         19.0,
         6.77
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e03",
@@ -7044,7 +8239,8 @@
         17.61,
         2.53
       ],
-      "notes": "viterbi_hit(elim=1897.5s,dt=6.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=1897.5s,dt=6.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e04",
@@ -7080,7 +8276,8 @@
         17.55,
         1.47
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e05",
@@ -7116,7 +8313,8 @@
         16.99,
         1.38
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e06",
@@ -7152,7 +8350,8 @@
         13.14,
         8.07
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e07",
@@ -7188,7 +8387,8 @@
         16.93,
         6.05
       ],
-      "notes": "block_phys(d_end=0,ry=0.57,hold=5,defl=0,stop=1,reb=0,ang=0)"
+      "notes": "block_phys(d_end=0,ry=0.57,hold=5,defl=0,stop=1,reb=0,ang=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e08",
@@ -7224,7 +8424,8 @@
         17.36,
         0.35
       ],
-      "notes": "viterbi_hit(elim=1920.5s,dt=2.2s,dpx=15)"
+      "notes": "viterbi_hit(elim=1920.5s,dt=2.2s,dpx=15)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e09",
@@ -7260,7 +8461,8 @@
         16.65,
         5.03
       ],
-      "notes": "viterbi_catch(t=1930.5s,dt=10.8s,d_end=59)"
+      "notes": "viterbi_catch(t=1930.5s,dt=10.8s,d_end=59)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e10",
@@ -7296,7 +8498,8 @@
         17.57,
         5.25
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e11",
@@ -7332,7 +8535,8 @@
         16.45,
         7.57
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e12",
@@ -7368,7 +8572,8 @@
         16.58,
         -0.16
       ],
-      "notes": "viterbi_hit(elim=1942.5s,dt=3.3s,dpx=0)"
+      "notes": "viterbi_hit(elim=1942.5s,dt=3.3s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e13",
@@ -7404,7 +8609,8 @@
         17.46,
         5.63
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e14",
@@ -7440,7 +8646,8 @@
         17.25,
         1.35
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e15",
@@ -7476,7 +8683,8 @@
         15.09,
         8.28
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e16",
@@ -7512,7 +8720,8 @@
         9.42,
         7.03
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e17",
@@ -7548,7 +8757,8 @@
         16.8,
         2.54
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e18",
@@ -7584,7 +8794,8 @@
         10.03,
         7.84
       ],
-      "notes": "viterbi_catch(t=1963.5s,dt=4.8s,d_end=7)"
+      "notes": "viterbi_catch(t=1963.5s,dt=4.8s,d_end=7)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e19",
@@ -7620,7 +8831,8 @@
         16.8,
         7.86
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e20",
@@ -7656,7 +8868,8 @@
         17.48,
         0.15
       ],
-      "notes": "block_phys(d_end=18,ry=0.83,hold=10,defl=0,stop=1,reb=1,ang=177)"
+      "notes": "block_phys(d_end=18,ry=0.83,hold=10,defl=0,stop=1,reb=1,ang=177)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e21",
@@ -7692,7 +8905,8 @@
         17.46,
         -0.21
       ],
-      "notes": "floor_bounce"
+      "notes": "floor_bounce",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s08-e22",
@@ -7728,7 +8942,8 @@
         17.74,
         -0.19
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e01",
@@ -7764,7 +8979,8 @@
         17.47,
         7.2
       ],
-      "notes": "viterbi_hit(elim=2102.5s,dt=5.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=2102.5s,dt=5.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e02",
@@ -7800,7 +9016,8 @@
         10.32,
         3.95
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e03",
@@ -7836,7 +9053,8 @@
         16.93,
         5.95
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e04",
@@ -7872,7 +9090,8 @@
         17.03,
         1.02
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e05",
@@ -7908,7 +9127,8 @@
         10.63,
         8.29
       ],
-      "notes": "viterbi_hit(elim=2118.5s,dt=6.7s,dpx=14)"
+      "notes": "viterbi_hit(elim=2118.5s,dt=6.7s,dpx=14)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e06",
@@ -7944,7 +9164,8 @@
         14.87,
         0.1
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e07",
@@ -7980,7 +9201,8 @@
         13.03,
         8.19
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e08",
@@ -8016,7 +9238,8 @@
         13.83,
         3.82
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e09",
@@ -8052,7 +9275,8 @@
         11.77,
         -0.06
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e10",
@@ -8088,7 +9312,8 @@
         9.55,
         6.51
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e11",
@@ -8124,7 +9349,8 @@
         10.5,
         7.75
       ],
-      "notes": "viterbi_hit(elim=2135.5s,dt=5.9s,dpx=0)"
+      "notes": "viterbi_hit(elim=2135.5s,dt=5.9s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e12",
@@ -8160,7 +9386,8 @@
         13.48,
         4.95
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e13",
@@ -8196,7 +9423,8 @@
         14.27,
         -0.14
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e14",
@@ -8232,7 +9460,8 @@
         17.65,
         5.83
       ],
-      "notes": "viterbi_hit(elim=2153.5s,dt=2.7s,dpx=0)"
+      "notes": "viterbi_hit(elim=2153.5s,dt=2.7s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e15",
@@ -8268,7 +9497,8 @@
         14.44,
         7.3
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e16",
@@ -8304,7 +9534,8 @@
         16.08,
         6.16
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e17",
@@ -8340,7 +9571,8 @@
         17.2,
         1.7
       ],
-      "notes": "viterbi_hit(elim=2163.5s,dt=4.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=2163.5s,dt=4.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e18",
@@ -8376,7 +9608,8 @@
         17.69,
         0.02
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e19",
@@ -8412,7 +9645,8 @@
         17.38,
         -0.19
       ],
-      "notes": "viterbi_hit(elim=2174.5s,dt=2.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=2174.5s,dt=2.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e20",
@@ -8448,7 +9682,8 @@
         17.57,
         7.56
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e21",
@@ -8484,7 +9719,8 @@
         17.64,
         0.81
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e22",
@@ -8520,7 +9756,8 @@
         18.81,
         6.42
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e23",
@@ -8556,7 +9793,8 @@
         17.29,
         0.72
       ],
-      "notes": "block_phys(d_end=0,ry=0.87,hold=8,defl=0,stop=1,reb=0,ang=0)"
+      "notes": "block_phys(d_end=0,ry=0.87,hold=8,defl=0,stop=1,reb=0,ang=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e24",
@@ -8592,7 +9830,8 @@
         17.49,
         0.56
       ],
-      "notes": "block_phys(d_end=10,ry=-0.17,hold=10,defl=0,stop=1,reb=1,ang=54)"
+      "notes": "block_phys(d_end=10,ry=-0.17,hold=10,defl=0,stop=1,reb=1,ang=54)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e25",
@@ -8628,7 +9867,8 @@
         13.72,
         7.62
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e26",
@@ -8664,7 +9904,8 @@
         11.53,
         8.07
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e27",
@@ -8700,7 +9941,8 @@
         16.2,
         1.11
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e28",
@@ -8736,7 +9978,8 @@
         12.25,
         7.75
       ],
-      "notes": "block_phys(d_end=0,ry=0.14,hold=2,defl=0,stop=1,reb=0,ang=80)"
+      "notes": "block_phys(d_end=0,ry=0.14,hold=2,defl=0,stop=1,reb=0,ang=80)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e29",
@@ -8772,7 +10015,8 @@
         12.21,
         0.16
       ],
-      "notes": "floor_bounce"
+      "notes": "floor_bounce",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e30",
@@ -8808,7 +10052,8 @@
         12.67,
         7.98
       ],
-      "notes": "block_phys(d_end=0,ry=0.32,hold=8,defl=0,stop=0,reb=1,ang=72)"
+      "notes": "block_phys(d_end=0,ry=0.32,hold=8,defl=0,stop=0,reb=1,ang=72)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e31",
@@ -8844,7 +10089,8 @@
         17.3,
         1.82
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e32",
@@ -8880,7 +10126,8 @@
         16.92,
         1.57
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e33",
@@ -8916,7 +10163,8 @@
         13.32,
         3.6
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s09-e34",
@@ -8952,7 +10200,8 @@
         13.81,
         2.87
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e01",
@@ -8988,7 +10237,8 @@
         16.91,
         5.4
       ],
-      "notes": "viterbi_hit(elim=2322.5s,dt=7.0s,dpx=0)"
+      "notes": "viterbi_hit(elim=2322.5s,dt=7.0s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e02",
@@ -9024,7 +10274,8 @@
         14.63,
         7.06
       ],
-      "notes": "viterbi_hit(elim=2323.5s,dt=4.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=2323.5s,dt=4.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e03",
@@ -9060,7 +10311,8 @@
         17.77,
         3.64
       ],
-      "notes": "block_phys(d_end=16,ry=0.66,hold=1,defl=0,stop=0,reb=1,ang=0)"
+      "notes": "block_phys(d_end=16,ry=0.66,hold=1,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e04",
@@ -9096,7 +10348,8 @@
         12.71,
         5.6
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e05",
@@ -9132,7 +10385,8 @@
         12.14,
         5.43
       ],
-      "notes": "viterbi_hit(elim=2334.5s,dt=10.9s,dpx=0)"
+      "notes": "viterbi_hit(elim=2334.5s,dt=10.9s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e06",
@@ -9168,7 +10422,8 @@
         17.4,
         8.28
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e07",
@@ -9204,7 +10459,8 @@
         17.23,
         6.22
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e08",
@@ -9240,7 +10496,8 @@
         11.45,
         8.21
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e09",
@@ -9276,7 +10533,8 @@
         17.73,
         8.32
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e10",
@@ -9312,7 +10570,8 @@
         17.75,
         8.33
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e11",
@@ -9348,7 +10607,8 @@
         17.52,
         6.9
       ],
-      "notes": "block_phys(d_end=0,ry=0.78,hold=0,defl=0,stop=0,reb=1,ang=109)"
+      "notes": "block_phys(d_end=0,ry=0.78,hold=0,defl=0,stop=0,reb=1,ang=109)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e12",
@@ -9384,7 +10644,8 @@
         11.53,
         7.8
       ],
-      "notes": "viterbi_hit(elim=2361.5s,dt=7.2s,dpx=1)"
+      "notes": "viterbi_hit(elim=2361.5s,dt=7.2s,dpx=1)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e13",
@@ -9420,7 +10681,8 @@
         15.94,
         0.78
       ],
-      "notes": "fullteam_catch(elim=2362.5s,dt=7.5s,d_end=9)"
+      "notes": "fullteam_catch(elim=2362.5s,dt=7.5s,d_end=9)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e14",
@@ -9456,7 +10718,8 @@
         15.06,
         3.81
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e15",
@@ -9492,7 +10755,8 @@
         10.02,
         6.62
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e16",
@@ -9528,7 +10792,8 @@
         16.73,
         0.01
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e17",
@@ -9564,7 +10829,8 @@
         16.88,
         0.03
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s10-e18",
@@ -9600,7 +10866,8 @@
         17.75,
         -0.45
       ],
-      "notes": "set_end_hit(alive=1,dpx=0)"
+      "notes": "set_end_hit(alive=1,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e01",
@@ -9636,7 +10903,8 @@
         17.15,
         1.62
       ],
-      "notes": "viterbi_hit(elim=2402.5s,dt=5.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=2402.5s,dt=5.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e02",
@@ -9672,7 +10940,8 @@
         13.59,
         9.74
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e03",
@@ -9708,7 +10977,8 @@
         14.05,
         8.08
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e04",
@@ -9744,7 +11014,8 @@
         16.26,
         8.7
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e05",
@@ -9780,7 +11051,8 @@
         13.41,
         6.04
       ],
-      "notes": "viterbi_hit(elim=2424.5s,dt=11.3s,dpx=0)"
+      "notes": "viterbi_hit(elim=2424.5s,dt=11.3s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e06",
@@ -9816,7 +11088,8 @@
         15.52,
         0.17
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e07",
@@ -9852,7 +11125,8 @@
         9.2,
         8.13
       ],
-      "notes": "block_phys(d_end=0,ry=0.59,hold=3,defl=0,stop=0,reb=1,ang=111)"
+      "notes": "block_phys(d_end=0,ry=0.59,hold=3,defl=0,stop=0,reb=1,ang=111)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e08",
@@ -9888,7 +11162,8 @@
         17.67,
         -0.05
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e09",
@@ -9924,7 +11199,8 @@
         17.65,
         8.06
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e10",
@@ -9960,7 +11236,8 @@
         17.17,
         2.29
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e11",
@@ -9996,7 +11273,8 @@
         17.49,
         6.19
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e12",
@@ -10032,7 +11310,8 @@
         17.27,
         2.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e13",
@@ -10068,7 +11347,8 @@
         17.69,
         8.55
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e14",
@@ -10104,7 +11384,8 @@
         14.81,
         -0.79
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e15",
@@ -10140,7 +11421,8 @@
         17.0,
         -0.03
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e16",
@@ -10176,7 +11458,8 @@
         17.81,
         0.62
       ],
-      "notes": "block_phys(d_end=0,ry=0.91,hold=6,defl=0,stop=1,reb=1,ang=14)"
+      "notes": "block_phys(d_end=0,ry=0.91,hold=6,defl=0,stop=1,reb=1,ang=14)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e17",
@@ -10212,7 +11495,8 @@
         17.48,
         4.66
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e18",
@@ -10248,7 +11532,8 @@
         11.59,
         5.1
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e19",
@@ -10284,7 +11569,8 @@
         17.75,
         9.22
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e20",
@@ -10320,7 +11606,8 @@
         17.01,
         4.75
       ],
-      "notes": "viterbi_hit(elim=2583.5s,dt=11.2s,dpx=1)"
+      "notes": "viterbi_hit(elim=2583.5s,dt=11.2s,dpx=1)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e21",
@@ -10356,7 +11643,8 @@
         17.02,
         8.17
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e22",
@@ -10392,7 +11680,8 @@
         17.29,
         1.86
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e23",
@@ -10428,7 +11717,8 @@
         17.87,
         8.67
       ],
-      "notes": "block_phys(d_end=7,ry=0.57,hold=2,defl=0,stop=1,reb=1,ang=65)"
+      "notes": "block_phys(d_end=7,ry=0.57,hold=2,defl=0,stop=1,reb=1,ang=65)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e24",
@@ -10464,7 +11754,8 @@
         17.87,
         8.67
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e25",
@@ -10500,7 +11791,8 @@
         16.95,
         5.82
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e26",
@@ -10536,7 +11828,8 @@
         17.37,
         2.99
       ],
-      "notes": "viterbi_hit(elim=2609.5s,dt=6.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=2609.5s,dt=6.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e27",
@@ -10572,7 +11865,8 @@
         17.62,
         6.01
       ],
-      "notes": "viterbi_hit(elim=2606.5s,dt=3.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=2606.5s,dt=3.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e28",
@@ -10608,7 +11902,8 @@
         17.65,
         8.15
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e29",
@@ -10644,7 +11939,8 @@
         10.37,
         3.9
       ],
-      "notes": "viterbi_hit(elim=2619.5s,dt=12.8s,dpx=0)"
+      "notes": "viterbi_hit(elim=2619.5s,dt=12.8s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e30",
@@ -10680,7 +11976,8 @@
         17.18,
         0.9
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e31",
@@ -10716,7 +12013,8 @@
         17.87,
         8.52
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e32",
@@ -10752,7 +12050,8 @@
         15.91,
         0.92
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e33",
@@ -10788,7 +12087,8 @@
         14.28,
         0.82
       ],
-      "notes": "block_phys(d_end=0,ry=0.75,hold=6,defl=0,stop=0,reb=0,ang=27)"
+      "notes": "block_phys(d_end=0,ry=0.75,hold=6,defl=0,stop=0,reb=0,ang=27)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e34",
@@ -10824,7 +12124,8 @@
         14.89,
         1.02
       ],
-      "notes": "viterbi_hit(elim=2637.5s,dt=5.6s,dpx=0)"
+      "notes": "viterbi_hit(elim=2637.5s,dt=5.6s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e35",
@@ -10860,7 +12161,8 @@
         14.1,
         7.84
       ],
-      "notes": "block_phys(d_end=19,ry=0.89,hold=7,defl=0,stop=0,reb=1,ang=173)"
+      "notes": "block_phys(d_end=19,ry=0.89,hold=7,defl=0,stop=0,reb=1,ang=173)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e36",
@@ -10896,7 +12198,8 @@
         17.83,
         7.43
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s11-e37",
@@ -10932,7 +12235,8 @@
         10.21,
         0.91
       ],
-      "notes": "block_phys(d_end=0,ry=0.47,hold=8,defl=0,stop=1,reb=1,ang=160)"
+      "notes": "block_phys(d_end=0,ry=0.47,hold=8,defl=0,stop=1,reb=1,ang=160)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e01",
@@ -10968,7 +12272,8 @@
         9.34,
         6.42
       ],
-      "notes": "viterbi_hit(elim=2699.5s,dt=6.5s,dpx=0)"
+      "notes": "viterbi_hit(elim=2699.5s,dt=6.5s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e02",
@@ -11004,7 +12309,8 @@
         10.58,
         8.22
       ],
-      "notes": "block_phys(d_end=0,ry=0.55,hold=4,defl=0,stop=1,reb=1,ang=60)"
+      "notes": "block_phys(d_end=0,ry=0.55,hold=4,defl=0,stop=1,reb=1,ang=60)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e03",
@@ -11040,7 +12346,8 @@
         17.15,
         6.31
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e04",
@@ -11076,7 +12383,8 @@
         14.89,
         0.41
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e05",
@@ -11112,7 +12420,8 @@
         17.55,
         6.88
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e06",
@@ -11148,7 +12457,8 @@
         15.01,
         0.07
       ],
-      "notes": "viterbi_hit(elim=2726.5s,dt=10.5s,dpx=0)"
+      "notes": "viterbi_hit(elim=2726.5s,dt=10.5s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e07",
@@ -11184,7 +12494,8 @@
         10.95,
         4.98
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e08",
@@ -11220,7 +12531,8 @@
         17.53,
         0.7
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e09",
@@ -11256,7 +12568,8 @@
         11.43,
         5.55
       ],
-      "notes": "block_phys(d_end=0,ry=0.34,hold=7,defl=0,stop=0,reb=1,ang=12)"
+      "notes": "block_phys(d_end=0,ry=0.34,hold=7,defl=0,stop=0,reb=1,ang=12)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e10",
@@ -11292,7 +12605,8 @@
         17.55,
         2.93
       ],
-      "notes": "viterbi_catch(t=2767.5s,dt=6.8s,d_end=7)"
+      "notes": "viterbi_catch(t=2767.5s,dt=6.8s,d_end=7)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e11",
@@ -11328,7 +12642,8 @@
         12.71,
         0.57
       ],
-      "notes": "viterbi_hit(elim=2770.5s,dt=8.1s,dpx=0)"
+      "notes": "viterbi_hit(elim=2770.5s,dt=8.1s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e12",
@@ -11364,7 +12679,8 @@
         11.73,
         0.81
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e13",
@@ -11400,7 +12716,8 @@
         17.44,
         8.1
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e14",
@@ -11436,7 +12753,8 @@
         16.49,
         7.76
       ],
-      "notes": "block_phys(d_end=11,ry=0.39,hold=9,defl=0,stop=0,reb=1,ang=170)"
+      "notes": "block_phys(d_end=11,ry=0.39,hold=9,defl=0,stop=0,reb=1,ang=170)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e15",
@@ -11472,7 +12790,8 @@
         17.53,
         1.79
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e16",
@@ -11508,7 +12827,8 @@
         14.24,
         6.67
       ],
-      "notes": "viterbi_hit(elim=2804.5s,dt=10.2s,dpx=0)"
+      "notes": "viterbi_hit(elim=2804.5s,dt=10.2s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e17",
@@ -11544,7 +12864,8 @@
         15.77,
         4.61
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e18",
@@ -11580,7 +12901,8 @@
         11.35,
         4.62
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e19",
@@ -11616,7 +12938,8 @@
         19.0,
         9.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e20",
@@ -11652,7 +12975,8 @@
         17.05,
         3.27
       ],
-      "notes": "viterbi_hit(elim=2839.5s,dt=13.4s,dpx=0)"
+      "notes": "viterbi_hit(elim=2839.5s,dt=13.4s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e21",
@@ -11688,7 +13012,8 @@
         14.18,
         8.39
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e22",
@@ -11724,7 +13049,8 @@
         13.83,
         7.82
       ],
-      "notes": "viterbi_hit(elim=2834.5s,dt=5.3s,dpx=0)"
+      "notes": "viterbi_hit(elim=2834.5s,dt=5.3s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e23",
@@ -11760,7 +13086,8 @@
         11.38,
         7.12
       ],
-      "notes": "viterbi_hit(elim=2853.5s,dt=9.8s,dpx=0)"
+      "notes": "viterbi_hit(elim=2853.5s,dt=9.8s,dpx=0)",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e24",
@@ -11796,7 +13123,8 @@
         16.55,
         5.65
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e25",
@@ -11832,7 +13160,8 @@
         17.1,
         2.78
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e26",
@@ -11868,7 +13197,8 @@
         9.42,
         6.52
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e27",
@@ -11904,7 +13234,8 @@
         15.85,
         1.57
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e28",
@@ -11940,7 +13271,8 @@
         15.69,
         -0.8
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e29",
@@ -11976,7 +13308,8 @@
         16.38,
         3.24
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e30",
@@ -12012,7 +13345,8 @@
         17.43,
         0.65
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e31",
@@ -12048,7 +13382,8 @@
         15.04,
         1.01
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e32",
@@ -12084,7 +13419,8 @@
         17.43,
         0.65
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e33",
@@ -12120,7 +13456,8 @@
         17.03,
         1.34
       ],
-      "notes": ""
+      "notes": "",
+      "humanVerified": false
     },
     {
       "id": "wc2026-swe-eng-s12-e34",
@@ -12156,7 +13493,8 @@
         17.61,
         0.94
       ],
-      "notes": "set_end_hit(alive=1,dpx=16)"
+      "notes": "set_end_hit(alive=1,dpx=16)",
+      "humanVerified": false
     }
   ]
 }

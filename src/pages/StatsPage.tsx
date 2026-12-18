@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-import { Film, Info, RotateCcw, Search } from "lucide-react";
+import { ChevronDown, Film, Info, RotateCcw, Search } from "lucide-react";
 import type { AggregatedPlayerRow, Catalog, EventResult, MatchData, SetData } from "../types";
 import {
   aggregatePlayers,
   aggregateTeams,
+  formatDurationMmSs,
   formatPct,
   getTeamMap,
   loadAllMatches,
@@ -29,6 +30,7 @@ export function StatsPage() {
   const [matches, setMatches] = useState<MatchData[]>([]);
   const [error, setError] = useState<string | null>(null);
 
+  const [showOpponents, setShowOpponents] = useState<boolean>(false);
   const [matchFilter, setMatchFilter] = useState<string>(searchParams.get("match") || "all");
   const [halfFilter, setHalfFilter] = useState<string>("all");
   const [setFilter, setSetFilter] = useState<string>("all");
@@ -46,6 +48,9 @@ export function StatsPage() {
       .catch((e) => setError(String(e)));
   }, []);
 
+  const focusTeamId = catalog?.focusTeamId || "sweden";
+  const effectiveTeamFilter = showOpponents ? teamFilter : focusTeamId;
+
   const availableSets = useMemo(() => {
     const src = matchFilter === "all" ? matches : matches.filter((m) => m.id === matchFilter);
     const nums = new Set<number>();
@@ -58,14 +63,14 @@ export function StatsPage() {
     return [...nums].sort((a, b) => a - b);
   }, [matches, matchFilter, halfFilter]);
 
-  const filteredEvents = useMemo(() => {
+  // All events matching match/half/set/outcome/query (before team filter, so team blocks/catches stay accurate!)
+  const contextEvents = useMemo(() => {
     const q = query.trim().toLowerCase();
     return matches.flatMap((m) => {
       if (matchFilter !== "all" && m.id !== matchFilter) return [];
       return m.events.filter((ev) => {
         if (halfFilter !== "all" && ev.half !== Number(halfFilter)) return false;
         if (setFilter !== "all" && ev.setNum !== Number(setFilter)) return false;
-        if (teamFilter !== "all" && ev.teamId !== teamFilter) return false;
         if (resultFilter !== "all" && ev.result !== resultFilter) return false;
         if (q) {
           const hay = `${ev.throwerName} ${ev.targetName} ${ev.result}`.toLowerCase();
@@ -74,25 +79,30 @@ export function StatsPage() {
         return true;
       });
     });
-  }, [matches, matchFilter, halfFilter, setFilter, teamFilter, resultFilter, query]);
+  }, [matches, matchFilter, halfFilter, setFilter, resultFilter, query]);
+
+  const filteredEvents = useMemo(() => {
+    if (effectiveTeamFilter === "all") return contextEvents;
+    return contextEvents.filter((ev) => ev.teamId === effectiveTeamFilter);
+  }, [contextEvents, effectiveTeamFilter]);
 
   const playerRows = useMemo(() => {
     if (!catalog) return [];
     const base = aggregatePlayers(
       catalog.players,
       matches,
-      filteredEvents,
+      contextEvents,
       matchFilter,
       setFilter === "all" ? null : Number(setFilter),
       halfFilter === "all" ? null : Number(halfFilter),
-      teamFilter,
+      effectiveTeamFilter,
     );
     const q = query.trim().toLowerCase();
     if (!q) return base;
     return base.filter(
       (r) => r.name.toLowerCase().includes(q) || r.jersey.toLowerCase().includes(q),
     );
-  }, [catalog, matches, filteredEvents, matchFilter, setFilter, halfFilter, teamFilter, query]);
+  }, [catalog, matches, contextEvents, matchFilter, setFilter, halfFilter, effectiveTeamFilter, query]);
 
   const setRows = useMemo<SetRow[]>(() => {
     const out: SetRow[] = [];
@@ -115,14 +125,16 @@ export function StatsPage() {
   }
 
   const teamMap = getTeamMap(catalog);
+  const focusTeam = teamMap.get(focusTeamId) || catalog.teams[0];
+  const opponentTeams = catalog.teams.filter((t) => t.id !== focusTeamId);
   const teamIds = catalog.teams.map((t) => t.id);
-  const teamAggs = aggregateTeams(teamIds, filteredEvents);
+  const teamAggs = aggregateTeams(teamIds, contextEvents);
 
   const hasFilters =
     matchFilter !== "all" ||
     halfFilter !== "all" ||
     setFilter !== "all" ||
-    teamFilter !== "all" ||
+    (showOpponents && teamFilter !== "all") ||
     resultFilter !== "all" ||
     query.trim() !== "";
 
@@ -146,7 +158,7 @@ export function StatsPage() {
             </span>
             <div>
               <span className="font-semibold text-white">{r.name}</span>
-              <span className="ml-2 text-xs text-slate-400">{tm.short}</span>
+              {showOpponents && <span className="ml-2 text-xs text-slate-400">{tm.short}</span>}
             </div>
           </div>
         );
@@ -154,12 +166,38 @@ export function StatsPage() {
     },
     {
       key: "sets",
-      label: "Near Sets",
+      label: "Sets",
       align: "right",
       sortable: true,
       type: "number",
       sortValue: (r) => r.setsTracked,
       render: (r) => <span className="font-mono text-slate-300">{r.setsTracked}</span>,
+    },
+    {
+      key: "courtTime",
+      label: "Court Time",
+      align: "right",
+      sortable: true,
+      type: "number",
+      sortValue: (r) => r.courtTimeSec,
+      render: (r) => (
+        <span className="font-mono text-sky-300 font-semibold">
+          {r.courtTimeSec > 0 ? formatDurationMmSs(r.courtTimeSec) : "—"}
+        </span>
+      ),
+    },
+    {
+      key: "survivalPct",
+      label: "Survival %",
+      align: "right",
+      sortable: true,
+      type: "number",
+      sortValue: (r) => r.survivalPct,
+      render: (r) => (
+        <span className="font-mono text-sky-200">
+          {r.totalSetDurationSec > 0 ? formatPct(r.survivalPct) : "—"}
+        </span>
+      ),
     },
     {
       key: "throws",
@@ -207,19 +245,6 @@ export function StatsPage() {
       render: (r) => <span className="font-mono text-cyan-300">{r.caughtOut}</span>,
     },
     {
-      key: "avgSpeed",
-      label: "Avg m/s",
-      align: "right",
-      sortable: true,
-      type: "number",
-      sortValue: (r) => r.avgSpeedMps,
-      render: (r) => (
-        <span className="font-mono text-slate-300">
-          {r.avgSpeedMps > 0 ? r.avgSpeedMps.toFixed(1) : "—"}
-        </span>
-      ),
-    },
-    {
       key: "peakSpeed",
       label: "Peak m/s",
       align: "right",
@@ -264,84 +289,91 @@ export function StatsPage() {
       ),
     },
     {
-      key: "near",
-      label: "Near Side (OCR)",
+      key: "side",
+      label: `${focusTeam.name} Side`,
       sortable: true,
       type: "string",
-      sortValue: (r) => teamMap.get(r.set.nearTeamId)?.name || "",
+      sortValue: (r) => (r.set.nearTeamId === focusTeamId ? "Near" : "Far"),
       render: (r) => {
-        const nt = teamMap.get(r.set.nearTeamId)!;
+        const isNear = r.set.nearTeamId === focusTeamId;
+        const farVerified = (r.set.farLineup?.length ?? 0) > 0;
         return (
-          <span className="inline-flex items-center gap-1.5 text-slate-200">
-            <span className="h-2 w-2 rounded-full" style={{ backgroundColor: nt.primaryHex }} />
-            {nt.name}
+          <span className="text-xs font-mono text-slate-300">
+            {isNear ? "Near (OCR)" : farVerified ? "Far (Verified)" : "Far (Team only)"}
           </span>
         );
       },
     },
     {
       key: "dur",
-      label: "Duration",
+      label: "Play Time",
       align: "right",
       sortable: true,
       type: "number",
-      sortValue: (r) => r.set.durationSec,
-      render: (r) => <span className="font-mono text-slate-300">{r.set.durationSec} s</span>,
+      sortValue: (r) => r.set.playDurationSec ?? r.set.durationSec,
+      render: (r) => (
+        <span className="font-mono text-slate-300">
+          {formatDurationMmSs(r.set.playDurationSec ?? r.set.durationSec)}
+        </span>
+      ),
     },
     {
-      key: "swe",
-      label: matches.length === 1 ? `${teamMap.get(matches[0].teamAId)?.name ?? "Team A"} (H/Th)` : "Team A (H/Th)",
+      key: "focus",
+      label: `${focusTeam.name} (H/Th)`,
       align: "right",
       sortable: true,
       type: "number",
-      sortValue: (r) => r.set.teamStats[r.teamAId]?.hits || 0,
+      sortValue: (r) => r.set.teamStats[focusTeamId]?.hits || 0,
       render: (r) => {
-        const s = r.set.teamStats[r.teamAId];
-        const t = teamMap.get(r.teamAId);
+        const s = r.set.teamStats[focusTeamId];
         if (!s) return <span className="text-slate-500">—</span>;
         return (
           <span className="font-mono text-slate-200">
-            {matches.length > 1 && t && <span className="text-slate-400 mr-1">{t.short}</span>}
             <strong className="text-emerald-400">{s.hits}</strong>/{s.throws} ({formatPct(s.hitRate)})
           </span>
         );
       },
     },
     {
-      key: "eng",
-      label: matches.length === 1 ? `${teamMap.get(matches[0].teamBId)?.name ?? "Team B"} (H/Th)` : "Team B (H/Th)",
-      align: "right",
-      sortable: true,
-      type: "number",
-      sortValue: (r) => r.set.teamStats[r.teamBId]?.hits || 0,
-      render: (r) => {
-        const s = r.set.teamStats[r.teamBId];
-        const t = teamMap.get(r.teamBId);
-        if (!s) return <span className="text-slate-500">—</span>;
-        return (
-          <span className="font-mono text-slate-200">
-            {matches.length > 1 && t && <span className="text-slate-400 mr-1">{t.short}</span>}
-            <strong className="text-emerald-400">{s.hits}</strong>/{s.throws} ({formatPct(s.hitRate)})
-          </span>
-        );
-      },
-    },
-    {
-      key: "bc",
-      label: "Blocks / Catches",
+      key: "focusDef",
+      label: `${focusTeam.short} Blk / Cat`,
       align: "right",
       render: (r) => {
-        const sA = r.set.teamStats[r.teamAId];
-        const sB = r.set.teamStats[r.teamBId];
-        const b = (sA?.blocksMade ?? 0) + (sB?.blocksMade ?? 0);
-        const c = (sA?.catchesMade ?? 0) + (sB?.catchesMade ?? 0);
+        const s = r.set.teamStats[focusTeamId];
         return (
           <span className="font-mono text-slate-300">
-            {b} / {c}
+            {s?.blocksMade ?? 0} / {s?.catchesMade ?? 0}
           </span>
         );
       },
     },
+    ...(showOpponents
+      ? [
+          {
+            key: "opp",
+            label: "Opponent (H/Th)",
+            align: "right" as const,
+            sortable: true,
+            type: "number" as const,
+            sortValue: (r: SetRow) => {
+              const oppId = r.teamAId === focusTeamId ? r.teamBId : r.teamAId;
+              return r.set.teamStats[oppId]?.hits || 0;
+            },
+            render: (r: SetRow) => {
+              const oppId = r.teamAId === focusTeamId ? r.teamBId : r.teamAId;
+              const s = r.set.teamStats[oppId];
+              const tm = teamMap.get(oppId);
+              if (!s) return <span className="text-slate-500">—</span>;
+              return (
+                <span className="font-mono text-slate-300">
+                  {tm && <span className="text-slate-500 mr-1">{tm.short}</span>}
+                  <strong className="text-slate-100">{s.hits}</strong>/{s.throws} ({formatPct(s.hitRate)})
+                </span>
+              );
+            },
+          },
+        ]
+      : []),
     {
       key: "watch",
       label: "Film",
@@ -358,38 +390,76 @@ export function StatsPage() {
     },
   ];
 
+  const focusAgg = teamAggs[focusTeamId];
+
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-white">Statistics & Leaderboards</h1>
+          <h1 className="text-2xl font-bold text-white">
+            {showOpponents ? "Statistics & Leaderboards (All Teams)" : `Team ${focusTeam.name} Statistics`}
+          </h1>
           <p className="text-sm text-slate-400 mt-0.5">
-            Filter across matches, halves, sets, teams, and outcomes. Click any player or shot to
-            inspect.
+            Filter across matches, halves, sets, and outcomes. Sort by Court Time, Survival %, or
+            Hits — click any player or shot to inspect.
           </p>
         </div>
-        {hasFilters && (
-          <button
-            type="button"
-            onClick={() => {
-              setMatchFilter("all");
-              setHalfFilter("all");
-              setSetFilter("all");
-              setTeamFilter("all");
-              setResultFilter("all");
-              setQuery("");
-            }}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200 hover:bg-slate-700"
-          >
-            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" /> Reset Filters
-          </button>
-        )}
+
+        <div className="flex flex-wrap items-center gap-2">
+          {opponentTeams.length > 0 && (
+            <button
+              type="button"
+              aria-expanded={showOpponents}
+              onClick={() => {
+                setShowOpponents((v) => {
+                  const next = !v;
+                  if (!next) setTeamFilter("all");
+                  return next;
+                });
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors ${
+                showOpponents
+                  ? "border-amber-400/50 bg-amber-400/15 text-amber-200"
+                  : "border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800 hover:text-white"
+              }`}
+            >
+              <span>
+                {showOpponents
+                  ? `Hide opponent (${opponentTeams.map((t) => t.name).join(", ")})`
+                  : `Show opponent (${opponentTeams.map((t) => t.name).join(", ")})`}
+              </span>
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${showOpponents ? "rotate-180" : ""}`}
+                aria-hidden="true"
+              />
+            </button>
+          )}
+
+          {hasFilters && (
+            <button
+              type="button"
+              onClick={() => {
+                setMatchFilter("all");
+                setHalfFilter("all");
+                setSetFilter("all");
+                setTeamFilter("all");
+                setResultFilter("all");
+                setQuery("");
+              }}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200 hover:bg-slate-700"
+            >
+              <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" /> Reset Filters
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Filter Bar */}
       <section
         aria-label="Statistics filters"
-        className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 text-xs"
+        className={`rounded-xl border border-slate-800 bg-slate-900/60 p-4 grid grid-cols-2 md:grid-cols-3 ${
+          showOpponents ? "lg:grid-cols-6" : "lg:grid-cols-5"
+        } gap-3 text-xs`}
       >
         <label className="space-y-1">
           <span className="text-slate-400 font-medium block">Match</span>
@@ -421,7 +491,7 @@ export function StatsPage() {
             className="w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-2 text-slate-100"
           >
             <option value="all">Both Halves</option>
-            <option value="1">{matches.length === 1 ? "Half 1 (ENG near)" : "Half 1"}</option>
+            <option value="1">{matches.length === 1 ? "Half 1 (SWE far)" : "Half 1"}</option>
             <option value="2">{matches.length === 1 ? "Half 2 (SWE near)" : "Half 2"}</option>
           </select>
         </label>
@@ -442,21 +512,23 @@ export function StatsPage() {
           </select>
         </label>
 
-        <label className="space-y-1">
-          <span className="text-slate-400 font-medium block">Team</span>
-          <select
-            value={teamFilter}
-            onChange={(e) => setTeamFilter(e.target.value)}
-            className="w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-2 text-slate-100"
-          >
-            <option value="all">All Teams</option>
-            {catalog.teams.map((t) => (
-              <option key={t.id} value={t.id}>
-                {t.name}
-              </option>
-            ))}
-          </select>
-        </label>
+        {showOpponents && (
+          <label className="space-y-1">
+            <span className="text-slate-400 font-medium block">Team</span>
+            <select
+              value={teamFilter}
+              onChange={(e) => setTeamFilter(e.target.value)}
+              className="w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-2 text-slate-100"
+            >
+              <option value="all">All Teams</option>
+              {catalog.teams.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.name}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
 
         <label className="space-y-1">
           <span className="text-slate-400 font-medium block">Outcome</span>
@@ -492,63 +564,66 @@ export function StatsPage() {
         </label>
       </section>
 
-      {/* Filtered Team Totals */}
-      <section className="grid md:grid-cols-2 gap-4">
-        {catalog.teams
-          .filter((t) => teamFilter === "all" || t.id === teamFilter)
-          .map((t) => {
-            const agg = teamAggs[t.id];
-            return (
-              <div key={t.id} className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
-                <div className="flex items-center justify-between mb-3">
-                  <div className="flex items-center gap-2">
-                    <span className="h-3 w-3 rounded-full" style={{ backgroundColor: t.primaryHex }} />
-                    <h2 className="font-bold text-white">{t.name}</h2>
-                  </div>
-                  <span className="font-mono text-xs text-slate-400">
-                    Avg {agg.avgSpeedMps > 0 ? `${agg.avgSpeedMps.toFixed(1)} m/s` : "—"} · Peak{" "}
-                    {agg.peakSpeedMps > 0 ? `${agg.peakSpeedMps.toFixed(1)} m/s` : "—"}
-                  </span>
+      {/* Team Summary Cards (Sweden default; Opponents fold out) */}
+      <section className={`grid gap-4 ${showOpponents ? "md:grid-cols-2" : "grid-cols-1"}`}>
+        {(showOpponents
+          ? catalog.teams.filter((t) => teamFilter === "all" || t.id === teamFilter)
+          : [focusTeam]
+        ).map((t) => {
+          const agg = t.id === focusTeamId ? focusAgg : teamAggs[t.id];
+          return (
+            <div key={t.id} className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+              <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center gap-2">
+                  <span className="h-3 w-3 rounded-full" style={{ backgroundColor: t.primaryHex }} />
+                  <h2 className="font-bold text-white">{t.name}</h2>
                 </div>
-                <div className="grid grid-cols-5 gap-2 text-center">
-                  {[
-                    { k: "Throws", v: agg.throws, cls: "text-white" },
-                    { k: "Hits", v: agg.hits, cls: "text-emerald-400" },
-                    { k: "Hit %", v: formatPct(agg.hitRate), cls: "text-amber-300" },
-                    { k: "Blocks", v: agg.blocksMade, cls: "text-amber-200" },
-                    { k: "Catches", v: agg.catchesMade, cls: "text-cyan-300" },
-                  ].map((item) => (
-                    <div key={item.k} className="rounded-lg bg-slate-950/80 p-2">
-                      <div className="text-[11px] text-slate-400">{item.k}</div>
-                      <div className={`font-mono font-bold text-sm sm:text-base ${item.cls}`}>
-                        {item.v}
-                      </div>
-                    </div>
-                  ))}
-                </div>
+                <span className="font-mono text-xs text-slate-400">
+                  Avg {agg.avgSpeedMps > 0 ? `${agg.avgSpeedMps.toFixed(1)} m/s` : "—"} · Peak{" "}
+                  {agg.peakSpeedMps > 0 ? `${agg.peakSpeedMps.toFixed(1)} m/s` : "—"}
+                </span>
               </div>
-            );
-          })}
+              <div className="grid grid-cols-5 gap-2 text-center">
+                {[
+                  { k: "Throws", v: agg.throws, cls: "text-white" },
+                  { k: "Hits", v: agg.hits, cls: "text-emerald-400" },
+                  { k: "Hit %", v: formatPct(agg.hitRate), cls: "text-amber-300" },
+                  { k: "Blocks", v: agg.blocksMade, cls: "text-amber-200" },
+                  { k: "Catches", v: agg.catchesMade, cls: "text-cyan-300" },
+                ].map((item) => (
+                  <div key={item.k} className="rounded-lg bg-slate-950/80 p-2">
+                    <div className="text-[11px] text-slate-400">{item.k}</div>
+                    <div className={`font-mono font-bold text-sm sm:text-base ${item.cls}`}>
+                      {item.v}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
       </section>
 
       {/* Coverage Transparency Callout */}
       <div className="rounded-xl border border-sky-500/25 bg-sky-500/5 px-4 py-3 flex items-start gap-3 text-xs text-sky-200/90">
         <Info className="h-4 w-4 text-sky-400 shrink-0 mt-0.5" aria-hidden="true" />
         <p>
-          <strong>Near-court individual tracking:</strong> Team totals above include <em>all 11 sets</em>{" "}
-          (both halves). Individual player rows below reflect sets where that team played on the{" "}
-          <strong>near camera side</strong> and was verified via RapidOCR jersey tracking (Sweden: 8
-          Half-2 sets; England: 3 Half-1 sets).
+          <strong>Tracking & Survival Time:</strong> Team totals cover <em>all 11 sets</em>.
+          Individual player rows and <strong>Time on Court / Survival %</strong> cover sets where
+          that team&apos;s lineup is verified (currently all 8 Half-2 near-court sets for{" "}
+          {focusTeam.name}; Half-1 far-court sets unlock automatically once pre-set lineups are
+          confirmed via the Review Queue).
         </p>
       </div>
 
       {/* Player Leaderboard */}
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-white">
-          Player Leaderboard ({playerRows.length} tracked players)
+          {showOpponents ? "Player Leaderboard" : `${focusTeam.name} Player Leaderboard`} (
+          {playerRows.length} tracked)
         </h2>
         <SortableTable
-          caption="Individual player statistics (near-court tracked sets)"
+          caption="Individual player statistics including Time on Court and Survival %"
           rows={playerRows}
           rowKey={(r) => r.playerId}
           columns={playerColumns}
@@ -561,7 +636,7 @@ export function StatsPage() {
       {/* 2D Court Shot Map */}
       <CourtShotMap
         events={filteredEvents}
-        title={`2D Court Shot Map (${filteredEvents.length} filtered throws)`}
+        title={`${showOpponents ? "2D Court Shot Map" : `${focusTeam.name} 2D Court Shot Map`} (${filteredEvents.length} throws)`}
         onSelectEvent={(ev) =>
           navigate(
             `/film?match=${ev.matchId}&set=${ev.setNum}&t=${Math.max(0, ev.clipTimeSec - 2).toFixed(1)}`,

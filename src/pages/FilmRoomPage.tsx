@@ -132,10 +132,11 @@ export function FilmRoomPage() {
     next.set("set", String(sn));
     next.delete("t");
     const nextSet = match?.sets.find((s) => s.setNum === sn);
+    const nextLineup = nextSet ? [...nextSet.nearLineup, ...(nextSet.farLineup ?? [])] : [];
     if (
       playerFilter !== "all" &&
       nextSet &&
-      !nextSet.nearLineup.some((lp) => lp.playerId === playerFilter)
+      !nextLineup.some((lp) => lp.playerId === playerFilter)
     ) {
       setPlayerFilter("all");
       next.delete("player");
@@ -384,21 +385,40 @@ export function FilmRoomPage() {
             onSeekClip={seekAndPlay}
           />
 
-          {/* Near-court Starting Lineup Pills */}
-          <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 flex flex-wrap items-center gap-2 text-xs">
-            <span className="font-semibold text-slate-300 mr-1">
-              {nearTeam.name} Near Lineup (OCR-Tracked):
-            </span>
-            {currentSet.nearLineup.map((lp) => (
-              <Link
-                key={lp.playerId}
-                to={`/players/${lp.playerId}`}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
-              >
-                <span className="font-mono text-amber-400">#{lp.jersey}</span>
-                <span>{lp.name}</span>
-              </Link>
-            ))}
+          {/* Verified Starting Lineups (Near OCR + Optional Verified Far) */}
+          <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 space-y-2.5 text-xs">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold text-slate-300 mr-1">
+                {nearTeam.name} Near Lineup (OCR):
+              </span>
+              {currentSet.nearLineup.map((lp) => (
+                <Link
+                  key={lp.playerId}
+                  to={`/players/${lp.playerId}`}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
+                >
+                  <span className="font-mono text-amber-400">#{lp.jersey}</span>
+                  <span>{lp.name}</span>
+                </Link>
+              ))}
+            </div>
+            {(currentSet.farLineup?.length ?? 0) > 0 && (
+              <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
+                <span className="font-semibold text-slate-300 mr-1">
+                  {teamMap.get(currentSet.farTeamId)?.name} Far Lineup (Verified):
+                </span>
+                {currentSet.farLineup!.map((lp) => (
+                  <Link
+                    key={lp.playerId}
+                    to={`/players/${lp.playerId}`}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
+                  >
+                    <span className="font-mono text-amber-400">#{lp.jersey}</span>
+                    <span>{lp.name}</span>
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
         </div>
 
@@ -452,13 +472,13 @@ export function FilmRoomPage() {
               </select>
 
               <select
-                aria-label="Filter by near player"
+                aria-label="Filter by tracked player"
                 value={playerFilter}
                 onChange={(e) => setPlayerFilter(e.target.value)}
                 className="rounded-lg border border-slate-700 bg-slate-950 px-2 py-1.5 text-slate-200"
               >
                 <option value="all">All Players</option>
-                {currentSet.nearLineup.map((lp) => (
+                {[...currentSet.nearLineup, ...(currentSet.farLineup ?? [])].map((lp) => (
                   <option key={lp.playerId} value={lp.playerId}>
                     #{lp.jersey} {lp.name}
                   </option>

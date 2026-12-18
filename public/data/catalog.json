@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-17T23:32:19Z",
+  "generatedAt": "2026-12-18T08:13:38Z",
   "pipelineVersion": "DodgeballVision v2.3",
+  "focusTeamId": "sweden",
   "tournaments": [
     {
       "id": "wc2026-bangkok",

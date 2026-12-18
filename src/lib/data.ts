@@ -58,6 +58,13 @@ export function formatPct(val: number): string {
   return `${(val * 100).toFixed(1)}%`;
 }
 
+export function formatDurationMmSs(sec: number): string {
+  const s = Math.max(0, Math.round(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+}
+
 export const RESULT_META: Record<
   EventResult,
   { badge: string; dot: string; stroke: string; label: string }
@@ -130,6 +137,12 @@ export function aggregatePlayers(
       peakSpeedMps: 0,
       targetedCount: 0,
       hitAgainstCount: 0,
+      courtTimeSec: 0,
+      totalSetDurationSec: 0,
+      avgCourtTimeSec: 0,
+      survivalPct: 0,
+      survivedSets: 0,
+      reentries: 0,
     });
     matchSets.set(p.id, new Set());
     trackedSetKeys.set(p.id, new Set());
@@ -141,10 +154,21 @@ export function aggregatePlayers(
     for (const s of m.sets) {
       if (filterSetNum !== null && s.setNum !== filterSetNum) continue;
       if (filterHalf !== null && s.half !== filterHalf) continue;
-      for (const lp of s.nearLineup) {
+      const lineups = [...s.nearLineup, ...(s.farLineup ?? [])];
+      for (const lp of lineups) {
         if (!rows.has(lp.playerId)) continue;
         matchSets.get(lp.playerId)!.add(m.id);
         trackedSetKeys.get(lp.playerId)!.add(`${m.id}#${s.setNum}`);
+      }
+      if (s.playerStints) {
+        for (const [pid, st] of Object.entries(s.playerStints)) {
+          const r = rows.get(pid);
+          if (!r) continue;
+          r.courtTimeSec += st.courtTimeSec;
+          r.totalSetDurationSec += st.setDurationSec;
+          if (st.survived) r.survivedSets += 1;
+          r.reentries += st.reentries;
+        }
       }
     }
   }
@@ -179,6 +203,10 @@ export function aggregatePlayers(
     r.setsTracked = trackedSetKeys.get(r.playerId)?.size || 0;
     if (r.setsTracked === 0 && r.throws === 0 && r.targetedCount === 0) continue;
     r.hitRate = r.throws > 0 ? r.hits / r.throws : 0;
+    r.courtTimeSec = Math.round(r.courtTimeSec * 10) / 10;
+    r.totalSetDurationSec = Math.round(r.totalSetDurationSec * 10) / 10;
+    r.avgCourtTimeSec = r.setsTracked > 0 ? Math.round((r.courtTimeSec / r.setsTracked) * 10) / 10 : 0;
+    r.survivalPct = r.totalSetDurationSec > 0 ? r.courtTimeSec / r.totalSetDurationSec : 0;
     const sp = speedSums.get(r.playerId)!;
     r.avgSpeedMps = sp.count > 0 ? Math.round((sp.sum / sp.count) * 10) / 10 : 0;
     result.push(r);

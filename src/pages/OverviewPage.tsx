@@ -4,15 +4,23 @@ import {
   ArrowRight,
   BarChart3,
   CheckCircle2,
+  ChevronDown,
+  Clock,
   ExternalLink,
   Film,
   ShieldCheck,
-  Target,
   Users,
   Zap,
 } from "lucide-react";
 import type { Catalog, MatchData } from "../types";
-import { aggregatePlayers, formatPct, getTeamMap, loadAllMatches, loadCatalog } from "../lib/data";
+import {
+  aggregatePlayers,
+  formatDurationMmSs,
+  formatPct,
+  getTeamMap,
+  loadAllMatches,
+  loadCatalog,
+} from "../lib/data";
 
 export function OverviewPage() {
   const [catalog, setCatalog] = useState<Catalog | null>(null);
@@ -37,22 +45,32 @@ export function OverviewPage() {
   }
 
   const teamMap = getTeamMap(catalog);
+  const focusTeamId = catalog.focusTeamId || "sweden";
+  const focusTeam = teamMap.get(focusTeamId) || catalog.teams[0];
+
   const allEvents = matches.flatMap((m) => m.events);
   const totalSets = matches.reduce((acc, m) => acc + m.sets.length, 0);
-  const totalHits = allEvents.filter((e) => e.result === "Hit").length;
-  const totalBlocks = allEvents.filter(
-    (e) => e.result === "Block" || (e.result === "Catch" && e.isBlock),
+
+  // Focus team (Sweden) KPI totals
+  const focusThrows = allEvents.filter((e) => e.teamId === focusTeamId);
+  const focusHits = focusThrows.filter((e) => e.result === "Hit").length;
+  const focusBlocks = allEvents.filter(
+    (e) => e.defTeamId === focusTeamId && (e.result === "Block" || (e.result === "Catch" && e.isBlock)),
   ).length;
-  const totalCatches = allEvents.filter((e) => e.result === "Catch").length;
-  const topPlayers = aggregatePlayers(
+  const focusCatches = allEvents.filter(
+    (e) => e.defTeamId === focusTeamId && e.result === "Catch",
+  ).length;
+
+  const focusPlayersAll = aggregatePlayers(
     catalog.players,
     matches,
     allEvents,
     "all",
     null,
     null,
-    "all",
-  ).slice(0, 6);
+    focusTeamId,
+  );
+  const topPlayers = focusPlayersAll.slice(0, 6);
 
   return (
     <div className="space-y-8">
@@ -61,15 +79,15 @@ export function OverviewPage() {
         <div className="max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-mono text-amber-300">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>100% Local Computer Vision · {catalog.pipelineVersion}</span>
+            <span>Team {focusTeam.name} · 100% Local CV · {catalog.pipelineVersion}</span>
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
-            WDBF World Championship 2026 Analytics
+            Team {focusTeam.name} — WC 2026 Analytics
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Automated ballistics, WDBF player-conservation tracking, and jersey-OCR identity
-            attribution from static match footage. Watch every set with live CV overlays synced to
-            the play-by-play feed, or filter cross-match statistics by set, team, and player.
+            Automated ballistics, WDBF player-conservation tracking, court survival time, and
+            jersey-OCR attribution from match footage. Watch every set with live CV overlays synced
+            to the play-by-play feed, or inspect cross-match Swedish player statistics.
           </p>
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
@@ -91,20 +109,32 @@ export function OverviewPage() {
               className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/80 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:bg-slate-800 transition-colors"
             >
               <Users className="h-4 w-4" aria-hidden="true" />
-              Player Profiles
+              {focusTeam.name} Players
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Global KPI Strip */}
-      <section className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4" aria-label="Dataset summary">
+      {/* Sweden Global KPI Strip */}
+      <section className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4" aria-label="Team Sweden summary">
         {[
           { label: "Matches Indexed", value: String(matches.length), sub: `${totalSets} sets played` },
-          { label: "Throws Tracked", value: String(allEvents.length), sub: "60 fps ballistics" },
-          { label: "Hits Decoded", value: String(totalHits), sub: `${formatPct(totalHits / Math.max(1, allEvents.length))} hit rate` },
-          { label: "Blocks / Catches", value: `${totalBlocks} / ${totalCatches}`, sub: "Kinematic + WDBF" },
-          { label: "Canonical Players", value: String(catalog.players.length), sub: "Near-court OCR IDs" },
+          { label: `${focusTeam.name} Throws`, value: String(focusThrows.length), sub: "All 11 sets" },
+          {
+            label: `${focusTeam.name} Hits`,
+            value: String(focusHits),
+            sub: `${formatPct(focusHits / Math.max(1, focusThrows.length))} hit rate`,
+          },
+          {
+            label: "Blocks / Catches",
+            value: `${focusBlocks} / ${focusCatches}`,
+            sub: `${focusTeam.name} defense`,
+          },
+          {
+            label: `${focusTeam.name} Players`,
+            value: String(focusPlayersAll.length),
+            sub: "Tracked with OCR & survival",
+          },
         ].map((kpi) => (
           <div key={kpi.label} className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
             <div className="text-xs font-medium text-slate-400">{kpi.label}</div>
@@ -127,17 +157,24 @@ export function OverviewPage() {
           {catalog.matches.map((m) => {
             const teamA = teamMap.get(m.teamAId)!;
             const teamB = teamMap.get(m.teamBId)!;
-            const stA = m.teamTotals[m.teamAId];
-            const stB = m.teamTotals[m.teamBId];
+            const primary = m.teamAId === focusTeamId ? teamA : teamB;
+            const opponent = m.teamAId === focusTeamId ? teamB : teamA;
+            const stPrimary = m.teamTotals[primary.id];
+            const stOpp = m.teamTotals[opponent.id];
             const matchDetail = matches.find((md) => md.id === m.id);
-            const nearCountA =
-              matchDetail?.sets.filter((s) => s.nearTeamId === m.teamAId).length ?? 0;
-            const nearCountB =
-              matchDetail?.sets.filter((s) => s.nearTeamId === m.teamBId).length ?? 0;
+            const trackedPrimarySets =
+              matchDetail?.sets.filter(
+                (s) =>
+                  s.nearTeamId === primary.id ||
+                  (s.farTeamId === primary.id && (s.farLineup?.length ?? 0) > 0),
+              ).length ?? 0;
+            const trackedOppSets =
+              matchDetail?.sets.filter((s) => s.nearTeamId === opponent.id).length ?? 0;
+
             return (
               <article
                 key={m.id}
-                className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6 space-y-5"
+                className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6 space-y-4"
               >
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
@@ -181,59 +218,88 @@ export function OverviewPage() {
                   </div>
                 </div>
 
-                {/* Team side-by-side comparison */}
-                <div className="grid sm:grid-cols-2 gap-4">
-                  {[
-                    {
-                      team: teamA,
-                      st: stA,
-                      halfNote: `Near-court OCR: ${nearCountA} ${nearCountA === 1 ? "set" : "sets"}`,
-                    },
-                    {
-                      team: teamB,
-                      st: stB,
-                      halfNote: `Near-court OCR: ${nearCountB} ${nearCountB === 1 ? "set" : "sets"}`,
-                    },
-                  ].map(({ team, st, halfNote }) => (
-                    <div
-                      key={team.id}
-                      className="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3"
-                    >
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center gap-2.5">
-                          <span
-                            className="h-3 w-3 rounded-full"
-                            style={{ backgroundColor: team.primaryHex }}
-                          />
-                          <span className="font-bold text-base text-white">{team.name}</span>
-                        </div>
-                        <span className="text-[11px] font-mono text-slate-400">{halfNote}</span>
+                {/* Primary team (Sweden) stats upfront */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2.5">
+                      <span
+                        className="h-3 w-3 rounded-full"
+                        style={{ backgroundColor: primary.primaryHex }}
+                      />
+                      <span className="font-bold text-base text-white">{primary.name}</span>
+                    </div>
+                    <span className="text-[11px] font-mono text-slate-400">
+                      Individual tracking: {trackedPrimarySets}/{m.setsCount} sets
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-4 gap-2 text-center">
+                    <div className="rounded-lg bg-slate-900 p-2.5">
+                      <div className="text-[11px] text-slate-400">Throws</div>
+                      <div className="font-mono font-bold text-white">{stPrimary.throws}</div>
+                    </div>
+                    <div className="rounded-lg bg-slate-900 p-2.5">
+                      <div className="text-[11px] text-slate-400">Hits</div>
+                      <div className="font-mono font-bold text-emerald-400">{stPrimary.hits}</div>
+                    </div>
+                    <div className="rounded-lg bg-slate-900 p-2.5">
+                      <div className="text-[11px] text-slate-400">Hit %</div>
+                      <div className="font-mono font-bold text-amber-300">
+                        {formatPct(stPrimary.hitRate)}
                       </div>
-                      <div className="grid grid-cols-4 gap-2 text-center">
-                        <div className="rounded-lg bg-slate-900 p-2">
-                          <div className="text-[11px] text-slate-400">Throws</div>
-                          <div className="font-mono font-bold text-white">{st.throws}</div>
+                    </div>
+                    <div className="rounded-lg bg-slate-900 p-2.5">
+                      <div className="text-[11px] text-slate-400">Blk / Cat</div>
+                      <div className="font-mono font-bold text-cyan-300">
+                        {stPrimary.blocksMade}/{stPrimary.catchesMade}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Foldable Opponent (England) stats */}
+                <details className="group rounded-xl border border-slate-800/80 bg-slate-950/40">
+                  <summary className="cursor-pointer list-none px-4 py-2.5 flex items-center justify-between text-xs font-medium text-slate-400 hover:text-slate-200 transition-colors select-none">
+                    <span className="inline-flex items-center gap-2">
+                      <span
+                        className="h-2.5 w-2.5 rounded-full"
+                        style={{ backgroundColor: opponent.primaryHex }}
+                      />
+                      Show opponent stats ({opponent.name})
+                    </span>
+                    <ChevronDown
+                      className="h-4 w-4 text-slate-500 transition-transform group-open:rotate-180"
+                      aria-hidden="true"
+                    />
+                  </summary>
+                  <div className="px-4 pb-4 pt-1 border-t border-slate-800/60 space-y-2.5">
+                    <div className="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                      <span>{opponent.name} full-match totals</span>
+                      <span>Near-court OCR: {trackedOppSets} sets</span>
+                    </div>
+                    <div className="grid grid-cols-4 gap-2 text-center">
+                      <div className="rounded-lg bg-slate-900 p-2">
+                        <div className="text-[11px] text-slate-400">Throws</div>
+                        <div className="font-mono font-bold text-white">{stOpp.throws}</div>
+                      </div>
+                      <div className="rounded-lg bg-slate-900 p-2">
+                        <div className="text-[11px] text-slate-400">Hits</div>
+                        <div className="font-mono font-bold text-emerald-400">{stOpp.hits}</div>
+                      </div>
+                      <div className="rounded-lg bg-slate-900 p-2">
+                        <div className="text-[11px] text-slate-400">Hit %</div>
+                        <div className="font-mono font-bold text-amber-300">
+                          {formatPct(stOpp.hitRate)}
                         </div>
-                        <div className="rounded-lg bg-slate-900 p-2">
-                          <div className="text-[11px] text-slate-400">Hits</div>
-                          <div className="font-mono font-bold text-emerald-400">{st.hits}</div>
-                        </div>
-                        <div className="rounded-lg bg-slate-900 p-2">
-                          <div className="text-[11px] text-slate-400">Hit %</div>
-                          <div className="font-mono font-bold text-amber-300">
-                            {formatPct(st.hitRate)}
-                          </div>
-                        </div>
-                        <div className="rounded-lg bg-slate-900 p-2">
-                          <div className="text-[11px] text-slate-400">Blk / Cat</div>
-                          <div className="font-mono font-bold text-cyan-300">
-                            {st.blocksMade}/{st.catchesMade}
-                          </div>
+                      </div>
+                      <div className="rounded-lg bg-slate-900 p-2">
+                        <div className="text-[11px] text-slate-400">Blk / Cat</div>
+                        <div className="font-mono font-bold text-cyan-300">
+                          {stOpp.blocksMade}/{stOpp.catchesMade}
                         </div>
                       </div>
                     </div>
-                  ))}
-                </div>
+                  </div>
+                </details>
 
                 {/* Validation badge */}
                 {m.validation && (
@@ -259,20 +325,21 @@ export function OverviewPage() {
         </div>
       </section>
 
-      {/* Quick Top Performers Preview */}
+      {/* Sweden Top Performers Preview */}
       <section className="space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-lg font-bold text-white">Top Tracked Players (Near-Court OCR)</h2>
+            <h2 className="text-lg font-bold text-white">Team {focusTeam.name} Players</h2>
             <p className="text-xs text-slate-400">
-              Click any player for their full career breakdown, shot map, and clickable film reel.
+              Click any player for career breakdown, court survival, shot map, and clickable film reel.
             </p>
           </div>
           <Link
             to="/players"
             className="inline-flex items-center gap-1 text-xs font-semibold text-amber-300 hover:text-amber-200"
           >
-            All {catalog.players.length} players <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            All {focusPlayersAll.length} {focusTeam.name} players{" "}
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
 
@@ -298,7 +365,7 @@ export function OverviewPage() {
                         {p.name}
                       </div>
                       <div className="text-[11px] text-slate-400">
-                        {team.name} · {p.setsTracked} near {p.setsTracked === 1 ? "set" : "sets"}
+                        {p.setsTracked} tracked {p.setsTracked === 1 ? "set" : "sets"}
                       </div>
                     </div>
                   </div>
@@ -310,13 +377,13 @@ export function OverviewPage() {
                   </div>
                 </div>
                 <div className="mt-3 pt-2.5 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-400 font-mono">
-                  <span className="inline-flex items-center gap-1">
-                    <Zap className="h-3 w-3 text-amber-400" aria-hidden="true" />
-                    Peak {p.peakSpeedMps > 0 ? `${p.peakSpeedMps.toFixed(0)} m/s` : "—"}
+                  <span className="inline-flex items-center gap-1 text-sky-300">
+                    <Clock className="h-3 w-3" aria-hidden="true" />
+                    {formatDurationMmSs(p.courtTimeSec)} ({formatPct(p.survivalPct)} alive)
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <Target className="h-3 w-3 text-cyan-400" aria-hidden="true" />
-                    BlkAg {p.blocksAgainst} · Cgt {p.caughtOut}
+                    <Zap className="h-3 w-3 text-amber-400" aria-hidden="true" />
+                    {p.peakSpeedMps > 0 ? `${p.peakSpeedMps.toFixed(0)} m/s` : "—"}
                   </span>
                 </div>
               </Link>

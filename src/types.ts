@@ -59,6 +59,7 @@ export interface MatchCatalogEntry {
 export interface Catalog {
   generatedAt: string;
   pipelineVersion: string;
+  focusTeamId?: string;
   tournaments: TournamentInfo[];
   teams: TeamInfo[];
   players: PlayerInfo[];
@@ -77,6 +78,17 @@ export interface LineupPlayer {
   playerId: string;
   name: string;
   jersey: string;
+  slot?: string;
+}
+
+export interface PlayerSetStint {
+  courtTimeSec: number;
+  setDurationSec: number;
+  survivalPct: number;
+  survived: boolean;
+  reentries: number;
+  stints: [number, number][];
+  side: "near" | "far";
 }
 
 export interface SetData {
@@ -86,11 +98,14 @@ export interface SetData {
   rushSec: number;
   endSec: number;
   durationSec: number;
+  playDurationSec?: number;
   nearTeamId: string;
   farTeamId: string;
   videoFile: string;
   notes: string;
   nearLineup: LineupPlayer[];
+  farLineup?: LineupPlayer[];
+  playerStints?: Record<string, PlayerSetStint>;
   teamStats: Record<string, TeamStatSummary>;
   viterbiHitsCount: number;
   unmatchedViterbiCount: number;
@@ -120,6 +135,7 @@ export interface ThrowEvent {
   normStartM: [number, number];
   normEndM: [number, number];
   notes: string;
+  humanVerified?: boolean;
 }
 
 export interface MatchData {
@@ -129,6 +145,7 @@ export interface MatchData {
   division: string;
   date: string;
   venue: string;
+  focusTeamId?: string;
   teamAId: string;
   teamBId: string;
   originalVideoUrl: string;
@@ -160,4 +177,10 @@ export interface AggregatedPlayerRow {
   peakSpeedMps: number;
   targetedCount: number;
   hitAgainstCount: number;
+  courtTimeSec: number;
+  totalSetDurationSec: number;
+  avgCourtTimeSec: number;
+  survivalPct: number;
+  survivedSets: number;
+  reentries: number;
 }
