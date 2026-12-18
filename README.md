@@ -30,59 +30,40 @@ During `npm run dev` and `npm run preview`, `localVideoRangePlugin` in [`vite.co
 
 Every player appearing across multiple matches in `public/data/catalog.json` and `public/data/matches/*.json` automatically rolls up into overall career totals and per-match splits on `/players/:playerId`.
 
-## Deploying Privately on GCP
+## Production Deployment (GCP Cloud Run + GCS)
 
-Recommended split keeps static hosting free and video streaming cheap with instant byte-range seeking:
+- **Live Unlisted URL:** `https://dodgeball-stats-266941426246.europe-north1.run.app`
+- **GCP Project:** `opendodgeball-stats` (`266941426246`, `europe-north1`, linked to `Dodgeball Billing Account`)
+- **Overlay Video Bucket:** `gs://opendodgeball-stats-videos` (`770.1 MB` across all 11 sets, `europe-north1`, CORS via [`gcs-cors.json`](gcs-cors.json))
+- **Static SPA Container:** Lightweight `nginx:1.27-alpine` image (`48.8 MB`, [`Dockerfile`](Dockerfile) + [`nginx.conf`](nginx.conf)) serving `dist/` with gzip, SPA rewrites, and `X-Robots-Tag: noindex, nofollow` + [`public/robots.txt`](public/robots.txt) while unlisted.
 
-1. **Overlay MP4s (`770.1 MB` across all 11 sets) -> Google Cloud Storage (GCS) bucket**
-2. **Static Web App (`dist/`, `< 1 MB`) -> Firebase Hosting** (already configured in [`firebase.json`](firebase.json))
-
-### Step 1: Upload Overlay MP4s to GCS
+### Redeploying the App
 
 ```bash
-# Example using your existing GCP project (or create a dedicated project)
-export GCP_PROJECT="sweden-dodgeball-wc2026"
-export VIDEO_BUCKET="opendodgeball-stats-videos"
+./scripts/deploy_gcp.sh
+```
 
-# Create bucket (europe-north1 for low latency in Sweden; or us-central1 for Always Free 100 GB/mo egress)
-gcloud storage buckets create "gs://${VIDEO_BUCKET}" \
-  --project="${GCP_PROJECT}" \
-  --location=europe-north1 \
-  --uniform-bucket-level-access
+### Uploading Additional Match Overlay Videos
 
-# Allow browser byte-range GET/HEAD requests
-gcloud storage buckets update "gs://${VIDEO_BUCKET}" --cors-file=gcs-cors.json
-
-# Allow unlisted direct object reads (keep bucket name unlisted while private)
-gcloud storage buckets add-iam-policy-binding "gs://${VIDEO_BUCKET}" \
-  --member=allUsers \
-  --role=roles/storage.objectViewer
-
-# Upload all 11 faststart overlay clips
+```bash
 gcloud storage cp \
-  /home/ckillander/Projects/Dodgeball/DodgeballVision/v2/outputs/bangkok_swe_eng/set*_verified.mp4 \
-  "gs://${VIDEO_BUCKET}/wc2026-swe-eng/"
+  --cache-control="public, max-age=86400" \
+  --content-type="video/mp4" \
+  /path/to/set*_verified.mp4 \
+  "gs://opendodgeball-stats-videos/<match-id>/"
 ```
 
-### Step 2: Build & Deploy Static App to Firebase Hosting
+When ready to go public later, remove `X-Robots-Tag: noindex, nofollow` from [`nginx.conf`](nginx.conf), update [`public/robots.txt`](public/robots.txt), and map a custom domain (`stats.swedenopendodgeball.com` or `stats.opendodgeball.com`) to the Cloud Run service.
 
-```bash
-VITE_VIDEO_BASE_URL="https://storage.googleapis.com/${VIDEO_BUCKET}" npm run build
-npx firebase-tools deploy --only hosting
-```
-
-When ready to go public later, attach a custom domain (`stats.swedenopendodgeball.com` or `stats.opendodgeball.com`) in Firebase Hosting with zero code changes.
-
-### Estimated Monthly GCP Cost (Private Showcase)
+### Estimated Monthly GCP Cost (Private Unlisted Showcase)
 
 | Component | Usage (1 match, 11 sets) | Estimated Monthly Cost |
 | :--- | :--- | :--- |
-| **Firebase Hosting** (`dist/` `~560 KB`) | Spark free tier (`10 GB` storage, `360 MB/day` transfer) | **0 SEK** (€0 / \$0) |
+| **Cloud Run** (`--min-instances=0`, `48.8 MB` image) | Free tier (`2 million` req/mo, `180000` vCPU-s/mo, `0.5 GB` Artifact Registry) | **0 SEK** (€0 / \$0) |
 | **GCS Storage** (`0.77 GB` Standard, `europe-north1`) | ~\$0.020/GB-month | **~0.16 SEK** (€0.014 / \$0.015) |
-| **GCS Egress** (`europe-north1` -> internet) | ~\$0.12/GB (~1.30 SEK/GB). Viewing 20 GB/month (~30 full match replays): | **~26 SEK** (€2.20 / \$2.40) |
-| **Alternative (`us-central1` Always Free)** | Up to `5 GB` storage + `100 GB/mo` North America/global free tier (subject to GCP free-tier eligibility) | **~0 SEK** (€0 / \$0) |
+| **GCS Egress** (`europe-north1` -> Sweden/Europe) | ~\$0.12/GB (~`1.30 SEK`/GB, ~`1 SEK` per full 11-set watchthrough) | **~5–26 SEK** (€0.45–€2.20 / \$0.50–\$2.40) |
 
-> **Cost note:** Keeping the site private/unlisted for team and coaching review will typically stay under **5–30 SEK/month** even in `europe-north1`. If you later open it publicly to high traffic, moving the MP4 bucket behind **Cloudflare R2** (`0 SEK` egress) only requires changing `VITE_VIDEO_BASE_URL` and rebuilding.
+> **Cost note:** Private team/coaching review stays under **5–30 SEK/month**. If you later open it publicly to high video traffic, moving the MP4 bucket to **Cloudflare R2** (`0 SEK` egress) only requires changing `VIDEO_BASE_URL` in [`scripts/deploy_gcp.sh`](scripts/deploy_gcp.sh) and redeploying.
 
 ## Scripts
 

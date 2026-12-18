@@ -1,0 +1,8 @@
+node_modules
+dist
+.git
+.env
+.env.*
+*.mp4
+*.tsbuildinfo
+.DS_Store
