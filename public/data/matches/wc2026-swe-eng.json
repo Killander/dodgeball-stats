@@ -5331,8 +5331,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Johansson",
-      "throwerPlayerId": "swe-50-johansson",
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
       "result": "Miss",
@@ -5354,7 +5354,7 @@
         16.83,
         7.31
       ],
-      "notes": "human_review: Johansson throw dodged by #22 O'Regan",
+      "notes": "human_review: Jonathan Bridger throw dodged by #22 O'Regan (Whisper heard Johansson, but #50 Trooper exited at 13:24 with 0 SWE catches)",
       "humanVerified": true
     },
     {
@@ -5592,8 +5592,8 @@
       "isNearThrow": true,
       "throwerName": "Adejunmobi",
       "throwerPlayerId": "eng-30-adejunmobi",
-      "targetName": "Sweden",
-      "targetPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 0.0,
@@ -5602,18 +5602,18 @@
         3.96
       ],
       "endCourtM": [
-        4.0,
-        4.5
+        0.83,
+        1.0
       ],
       "normStartM": [
         8.55,
         5.04
       ],
       "normEndM": [
-        14.0,
-        4.5
+        17.17,
+        8.0
       ],
-      "notes": "human_review: opening rush hit by #30 Adejunmobi (victim nickname 'Trooper' \u2014 confirm player name)",
+      "notes": "human_review: opening rush hit by #30 Adejunmobi on #50 Michael 'Trooper' Johansson",
       "humanVerified": true
     },
     {
