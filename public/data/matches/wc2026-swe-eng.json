@@ -17,20 +17,20 @@
   },
   "teamTotals": {
     "sweden": {
-      "throws": 139,
+      "throws": 140,
       "hits": 24,
       "blocksMade": 10,
       "catchesMade": 1,
-      "misses": 93,
-      "hitRate": 0.173
+      "misses": 94,
+      "hitRate": 0.171
     },
     "england": {
-      "throws": 156,
-      "hits": 39,
+      "throws": 158,
+      "hits": 41,
       "blocksMade": 17,
       "catchesMade": 5,
       "misses": 107,
-      "hitRate": 0.25
+      "hitRate": 0.259
     }
   },
   "sets": [
@@ -84,7 +84,44 @@
           "slot": "N6"
         }
       ],
-      "farLineup": [],
+      "farLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "F1"
+        },
+        {
+          "playerId": "swe-21-bostrom",
+          "name": "Bostrom",
+          "jersey": "21",
+          "slot": "F2"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "F3"
+        },
+        {
+          "playerId": "swe-32-bridger",
+          "name": "Bridger",
+          "jersey": "32",
+          "slot": "F4"
+        },
+        {
+          "playerId": "swe-87-wiechel",
+          "name": "Wiechel",
+          "jersey": "87",
+          "slot": "F5"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "F6"
+        }
+      ],
       "playerStints": {
         "eng-34-eng-34": {
           "courtTimeSec": 187.9,
@@ -169,6 +206,90 @@
             ]
           ],
           "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 7.6,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.04,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              7.6
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 154.6,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.822,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              154.6
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 22.4,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.119,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              22.4
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 76.3,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.406,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              76.3
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 187.9,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.999,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              187.9
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 161.5,
+          "setDurationSec": 188.0,
+          "survivalPct": 0.859,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              161.5
+            ]
+          ],
+          "side": "far"
         }
       },
       "teamStats": {
@@ -335,7 +456,44 @@
           "slot": "N6"
         }
       ],
-      "farLineup": [],
+      "farLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "F1"
+        },
+        {
+          "playerId": "swe-21-bostrom",
+          "name": "Bostrom",
+          "jersey": "21",
+          "slot": "F2"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "F3"
+        },
+        {
+          "playerId": "swe-32-bridger",
+          "name": "Bridger",
+          "jersey": "32",
+          "slot": "F4"
+        },
+        {
+          "playerId": "swe-87-wiechel",
+          "name": "Wiechel",
+          "jersey": "87",
+          "slot": "F5"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "F6"
+        }
+      ],
       "playerStints": {
         "eng-34-eng-34": {
           "courtTimeSec": 190.0,
@@ -420,16 +578,100 @@
             ]
           ],
           "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 33.1,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.174,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              33.1
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 190.0,
+          "setDurationSec": 190.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              190.0
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 143.6,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.756,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              143.6
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 88.3,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.465,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              88.3
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 48.3,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.254,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              48.3
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 175.5,
+          "setDurationSec": 190.0,
+          "survivalPct": 0.924,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              175.5
+            ]
+          ],
+          "side": "far"
         }
       },
       "teamStats": {
         "sweden": {
-          "throws": 12,
-          "hits": 2,
+          "throws": 13,
+          "hits": 3,
           "blocksMade": 0,
           "catchesMade": 0,
           "misses": 10,
-          "hitRate": 0.167
+          "hitRate": 0.231
         },
         "england": {
           "throws": 11,
@@ -565,7 +807,44 @@
           "slot": "N6"
         }
       ],
-      "farLineup": [],
+      "farLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "F1"
+        },
+        {
+          "playerId": "swe-21-bostrom",
+          "name": "Bostrom",
+          "jersey": "21",
+          "slot": "F2"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "F3"
+        },
+        {
+          "playerId": "swe-32-bridger",
+          "name": "Bridger",
+          "jersey": "32",
+          "slot": "F4"
+        },
+        {
+          "playerId": "swe-87-wiechel",
+          "name": "Wiechel",
+          "jersey": "87",
+          "slot": "F5"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "F6"
+        }
+      ],
       "playerStints": {
         "eng-34-eng-34": {
           "courtTimeSec": 212.0,
@@ -650,24 +929,116 @@
             ]
           ],
           "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 191.5,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.903,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.5
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 160.4,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.757,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              57.3
+            ],
+            [
+              108.9,
+              212.0
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 60.1,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.283,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              10.2
+            ],
+            [
+              145.3,
+              195.2
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 151.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.712,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              151.0
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-87-wiechel": {
+          "courtTimeSec": 13.2,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.062,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              13.2
+            ]
+          ],
+          "side": "far"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 97.0,
+          "setDurationSec": 212.0,
+          "survivalPct": 0.458,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              97.0
+            ]
+          ],
+          "side": "far"
         }
       },
       "teamStats": {
         "sweden": {
           "throws": 12,
-          "hits": 2,
-          "blocksMade": 0,
-          "catchesMade": 0,
-          "misses": 10,
-          "hitRate": 0.167
-        },
-        "england": {
-          "throws": 7,
           "hits": 1,
           "blocksMade": 0,
           "catchesMade": 0,
+          "misses": 11,
+          "hitRate": 0.083
+        },
+        "england": {
+          "throws": 9,
+          "hits": 3,
+          "blocksMade": 0,
+          "catchesMade": 0,
           "misses": 6,
-          "hitRate": 0.143
+          "hitRate": 0.333
         }
       },
       "viterbiHitsCount": 6,
@@ -2594,8 +2965,8 @@
       "isNearThrow": true,
       "throwerName": "Wiehl",
       "throwerPlayerId": "eng-42-wiehl",
-      "targetName": "SWE-F1",
-      "targetPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 23.5,
@@ -2629,8 +3000,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Holmes",
       "targetPlayerId": "eng-12-holmes",
       "result": "Miss",
@@ -2668,8 +3039,8 @@
       "isNearThrow": true,
       "throwerName": "Holmes",
       "throwerPlayerId": "eng-12-holmes",
-      "targetName": "SWE-F5",
-      "targetPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 15.7,
@@ -2689,8 +3060,8 @@
         15.82,
         2.83
       ],
-      "notes": "viterbi_hit(elim=140.5s,dt=4.9s,dpx=30)",
-      "humanVerified": false
+      "notes": "human_review: #12 Holmes hit Johansson (Olsson countered #12)",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s01-e04",
@@ -2703,8 +3074,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Holmes",
       "targetPlayerId": "eng-12-holmes",
       "result": "Hit",
@@ -2726,8 +3097,8 @@
         9.85,
         8.42
       ],
-      "notes": "viterbi_hit(elim=139.5s,dt=3.2s,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: confirmed Olsson counter hit on #12 Holmes",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s01-e05",
@@ -2740,8 +3111,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
       "result": "Hit",
@@ -2779,8 +3150,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F4",
-      "targetPlayerId": null,
+      "targetName": "Bridger",
+      "targetPlayerId": "swe-32-bridger",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 27.7,
@@ -2814,8 +3185,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Wiehl",
       "targetPlayerId": "eng-42-wiehl",
       "result": "Miss",
@@ -2853,8 +3224,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 27.6,
@@ -2888,8 +3259,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Wiehl",
       "targetPlayerId": "eng-42-wiehl",
       "result": "Miss",
@@ -2927,8 +3298,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F4",
-      "targetPlayerId": null,
+      "targetName": "Bridger",
+      "targetPlayerId": "swe-32-bridger",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 15.8,
@@ -2962,8 +3333,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
       "result": "Miss",
@@ -2999,8 +3370,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F5",
-      "throwerPlayerId": null,
+      "throwerName": "Wiechel",
+      "throwerPlayerId": "swe-87-wiechel",
       "targetName": "Zareh",
       "targetPlayerId": "eng-28-zareh",
       "result": "Hit",
@@ -3038,8 +3409,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 14.7,
@@ -3073,8 +3444,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Holmes",
       "targetPlayerId": "eng-12-holmes",
       "result": "Miss",
@@ -3112,8 +3483,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F5",
-      "targetPlayerId": null,
+      "targetName": "Wiechel",
+      "targetPlayerId": "swe-87-wiechel",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 14.6,
@@ -3147,8 +3518,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -3186,8 +3557,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 20.6,
@@ -3223,8 +3594,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F5",
-      "targetPlayerId": null,
+      "targetName": "Wiechel",
+      "targetPlayerId": "swe-87-wiechel",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 24.1,
@@ -3258,8 +3629,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Wiehl",
       "targetPlayerId": "eng-42-wiehl",
       "result": "Miss",
@@ -3297,8 +3668,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 14.2,
@@ -3332,8 +3703,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Hit",
@@ -3355,8 +3726,8 @@
         9.99,
         0.26
       ],
-      "notes": "viterbi_hit(elim=278.5s,dt=8.0s,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: confirmed Olsson hit (fumbled catch)",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s01-e22",
@@ -3369,8 +3740,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
       "result": "Hit",
@@ -3408,8 +3779,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 44.9,
@@ -3443,8 +3814,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -3482,8 +3853,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F3",
-      "targetPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 33.8,
@@ -3517,8 +3888,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F5",
-      "throwerPlayerId": null,
+      "throwerName": "Wiechel",
+      "throwerPlayerId": "swe-87-wiechel",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -3556,8 +3927,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F5",
-      "targetPlayerId": null,
+      "targetName": "Wiechel",
+      "targetPlayerId": "swe-87-wiechel",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 34.9,
@@ -3591,8 +3962,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F5",
-      "throwerPlayerId": null,
+      "throwerName": "Wiechel",
+      "throwerPlayerId": "swe-87-wiechel",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Hit",
@@ -3614,8 +3985,8 @@
         14.25,
         7.35
       ],
-      "notes": "set_end_hit(alive=1,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: confirmed Ludvig Wiechel hit on #34",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s02-e01",
@@ -3628,8 +3999,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Holmes",
       "targetPlayerId": "eng-12-holmes",
       "result": "Miss",
@@ -3667,8 +4038,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 36.1,
@@ -3702,8 +4073,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F1",
-      "throwerPlayerId": null,
+      "throwerName": "Khan",
+      "throwerPlayerId": "swe-38-khan",
       "targetName": "Zareh",
       "targetPlayerId": "eng-28-zareh",
       "result": "Miss",
@@ -3741,8 +4112,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F1",
-      "targetPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 29.0,
@@ -3778,8 +4149,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F5",
-      "targetPlayerId": null,
+      "targetName": "Wiechel",
+      "targetPlayerId": "swe-87-wiechel",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 18.7,
@@ -3813,8 +4184,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -3852,8 +4223,8 @@
       "isNearThrow": true,
       "throwerName": "Holmes",
       "throwerPlayerId": "eng-12-holmes",
-      "targetName": "SWE-F4",
-      "targetPlayerId": null,
+      "targetName": "Bridger",
+      "targetPlayerId": "swe-32-bridger",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 23.3,
@@ -3887,8 +4258,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F3",
-      "throwerPlayerId": null,
+      "throwerName": "Johansson",
+      "throwerPlayerId": "swe-50-johansson",
       "targetName": "Gillingham",
       "targetPlayerId": "eng-66-gillingham",
       "result": "Miss",
@@ -3926,8 +4297,8 @@
       "isNearThrow": true,
       "throwerName": "Zareh",
       "throwerPlayerId": "eng-28-zareh",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 17.1,
@@ -3961,8 +4332,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Zareh",
       "targetPlayerId": "eng-28-zareh",
       "result": "Hit",
@@ -3984,8 +4355,8 @@
         17.45,
         4.28
       ],
-      "notes": "viterbi_hit(elim=408.5s,dt=3.0s,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: Jonathan Bridger double-hit (hit #28 Zareh, deflected onto #22 O'Regan)",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s02-e11",
@@ -4000,8 +4371,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 36.6,
@@ -4035,8 +4406,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F3",
-      "throwerPlayerId": null,
+      "throwerName": "Johansson",
+      "throwerPlayerId": "swe-50-johansson",
       "targetName": "Gillingham",
       "targetPlayerId": "eng-66-gillingham",
       "result": "Miss",
@@ -4072,10 +4443,10 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
-      "targetName": "Skinner",
-      "targetPlayerId": "eng-2-skinner",
+      "throwerName": "Wiechel",
+      "throwerPlayerId": "swe-87-wiechel",
+      "targetName": "Gillingham",
+      "targetPlayerId": "eng-66-gillingham",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 30.3,
@@ -4095,8 +4466,8 @@
         17.42,
         1.82
       ],
-      "notes": "viterbi_hit(elim=438.5s,dt=2.2s,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: Ludvig Wiechel hit #66 Gillingham (far crossover corrected from Olsson->Skinner)",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s02-e14",
@@ -4111,8 +4482,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 27.9,
@@ -4148,8 +4519,8 @@
       "isNearThrow": true,
       "throwerName": "Holmes",
       "throwerPlayerId": "eng-12-holmes",
-      "targetName": "SWE-F3",
-      "targetPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 14.7,
@@ -4185,8 +4556,8 @@
       "isNearThrow": true,
       "throwerName": "Skinner",
       "throwerPlayerId": "eng-2-skinner",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 28.5,
@@ -4220,8 +4591,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -4257,8 +4628,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4294,8 +4665,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F3",
-      "throwerPlayerId": null,
+      "throwerName": "Johansson",
+      "throwerPlayerId": "swe-50-johansson",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4331,8 +4702,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -4368,8 +4739,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
       "targetPlayerId": "eng-34-eng-34",
       "result": "Miss",
@@ -4407,8 +4778,8 @@
       "isNearThrow": true,
       "throwerName": "Holmes",
       "throwerPlayerId": "eng-12-holmes",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 15.8,
@@ -4444,8 +4815,8 @@
       "isNearThrow": true,
       "throwerName": "Skinner",
       "throwerPlayerId": "eng-2-skinner",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 29.1,
@@ -4469,6 +4840,43 @@
       "humanVerified": false
     },
     {
+      "id": "wc2026-swe-eng-s02-e24",
+      "matchId": "wc2026-swe-eng",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 406.14,
+      "clipTimeSec": 84.14,
+      "endClipTimeSec": 84.99,
+      "teamId": "sweden",
+      "defTeamId": "england",
+      "isNearThrow": false,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
+      "targetName": "O'Regan",
+      "targetPlayerId": "eng-22-oregan",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 0.0,
+      "startCourtM": [
+        6.99,
+        3.38
+      ],
+      "endCourtM": [
+        16.56,
+        3.29
+      ],
+      "normStartM": [
+        6.99,
+        3.38
+      ],
+      "normEndM": [
+        16.56,
+        3.29
+      ],
+      "notes": "human_review: second victim of Bridger double-hit (deflected off #28 Zareh fumbled catch)",
+      "humanVerified": true
+    },
+    {
       "id": "wc2026-swe-eng-s04-e01",
       "matchId": "wc2026-swe-eng",
       "setNum": 4,
@@ -4479,8 +4887,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F5",
-      "throwerPlayerId": null,
+      "throwerName": "Wiechel",
+      "throwerPlayerId": "swe-87-wiechel",
       "targetName": "Zareh",
       "targetPlayerId": "eng-28-zareh",
       "result": "Miss",
@@ -4516,8 +4924,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F4",
-      "throwerPlayerId": null,
+      "throwerName": "Bridger",
+      "throwerPlayerId": "swe-32-bridger",
       "targetName": "Zareh",
       "targetPlayerId": "eng-28-zareh",
       "result": "Miss",
@@ -4555,8 +4963,8 @@
       "isNearThrow": true,
       "throwerName": "O'Regan",
       "throwerPlayerId": "eng-22-oregan",
-      "targetName": "SWE-F4",
-      "targetPlayerId": null,
+      "targetName": "Bridger",
+      "targetPlayerId": "swe-32-bridger",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 23.8,
@@ -4590,8 +4998,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Adejunmobi",
       "targetPlayerId": "eng-30-adejunmobi",
       "result": "Miss",
@@ -4627,8 +5035,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Adejunmobi",
       "targetPlayerId": "eng-30-adejunmobi",
       "result": "Miss",
@@ -4664,8 +5072,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4703,8 +5111,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F6",
-      "targetPlayerId": null,
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 15.4,
@@ -4740,8 +5148,8 @@
       "isNearThrow": true,
       "throwerName": "Skinner",
       "throwerPlayerId": "eng-2-skinner",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 23.0,
@@ -4775,8 +5183,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4812,8 +5220,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F6",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4849,8 +5257,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F1",
-      "throwerPlayerId": null,
+      "throwerName": "Khan",
+      "throwerPlayerId": "swe-38-khan",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
       "result": "Miss",
@@ -4886,11 +5294,11 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F1",
-      "throwerPlayerId": null,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
-      "result": "Hit",
+      "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 29.7,
       "startCourtM": [
@@ -4909,8 +5317,8 @@
         12.89,
         4.92
       ],
-      "notes": "viterbi_hit(elim=973.5s,dt=12.4s,dpx=0)",
-      "humanVerified": false
+      "notes": "human_review: Olsson throw missed both pos 3 & 4 (not a Hit by Khan)",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s04-e13",
@@ -4923,10 +5331,10 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F3",
-      "throwerPlayerId": null,
-      "targetName": "Adejunmobi",
-      "targetPlayerId": "eng-30-adejunmobi",
+      "throwerName": "Johansson",
+      "throwerPlayerId": "swe-50-johansson",
+      "targetName": "O'Regan",
+      "targetPlayerId": "eng-22-oregan",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 19.0,
@@ -4946,8 +5354,8 @@
         16.83,
         7.31
       ],
-      "notes": "",
-      "humanVerified": false
+      "notes": "human_review: Johansson throw dodged by #22 O'Regan",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s04-e14",
@@ -4962,8 +5370,8 @@
       "isNearThrow": true,
       "throwerName": "O'Regan",
       "throwerPlayerId": "eng-22-oregan",
-      "targetName": "SWE-F1",
-      "targetPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 34.8,
@@ -4997,8 +5405,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F1",
-      "throwerPlayerId": null,
+      "throwerName": "Khan",
+      "throwerPlayerId": "swe-38-khan",
       "targetName": "O'Regan",
       "targetPlayerId": "eng-22-oregan",
       "result": "Hit",
@@ -5020,8 +5428,8 @@
         10.39,
         4.12
       ],
-      "notes": "viterbi_hit(elim=989.5s,dt=9.8s,dpx=6)",
-      "humanVerified": false
+      "notes": "human_review: confirmed Adnan Khan hit on England pos 3",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s04-e16",
@@ -5036,8 +5444,8 @@
       "isNearThrow": true,
       "throwerName": "Zareh",
       "throwerPlayerId": "eng-28-zareh",
-      "targetName": "SWE-F3",
-      "targetPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 18.0,
@@ -5073,8 +5481,8 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "SWE-F2",
-      "targetPlayerId": null,
+      "targetName": "Bostrom",
+      "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 11.4,
@@ -5110,8 +5518,8 @@
       "isNearThrow": true,
       "throwerName": "ENG-34",
       "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "SWE-F1",
-      "targetPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 41.4,
@@ -5145,8 +5553,8 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "SWE-F2",
-      "throwerPlayerId": null,
+      "throwerName": "Bostrom",
+      "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Gillingham",
       "targetPlayerId": "eng-66-gillingham",
       "result": "Miss",
@@ -5170,6 +5578,80 @@
       ],
       "notes": "",
       "humanVerified": false
+    },
+    {
+      "id": "wc2026-swe-eng-s04-e20",
+      "matchId": "wc2026-swe-eng",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 799.0,
+      "clipTimeSec": 7.0,
+      "endClipTimeSec": 7.7,
+      "teamId": "england",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "Adejunmobi",
+      "throwerPlayerId": "eng-30-adejunmobi",
+      "targetName": "Sweden",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 0.0,
+      "startCourtM": [
+        9.45,
+        3.96
+      ],
+      "endCourtM": [
+        4.0,
+        4.5
+      ],
+      "normStartM": [
+        8.55,
+        5.04
+      ],
+      "normEndM": [
+        14.0,
+        4.5
+      ],
+      "notes": "human_review: opening rush hit by #30 Adejunmobi (victim nickname 'Trooper' \u2014 confirm player name)",
+      "humanVerified": true
+    },
+    {
+      "id": "wc2026-swe-eng-s04-e21",
+      "matchId": "wc2026-swe-eng",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 800.1,
+      "clipTimeSec": 8.1,
+      "endClipTimeSec": 9.3,
+      "teamId": "england",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "Gillingham",
+      "throwerPlayerId": "eng-66-gillingham",
+      "targetName": "Wiechel",
+      "targetPlayerId": "swe-87-wiechel",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 0.0,
+      "startCourtM": [
+        9.23,
+        6.8
+      ],
+      "endCourtM": [
+        1.24,
+        7.14
+      ],
+      "normStartM": [
+        8.77,
+        2.2
+      ],
+      "normEndM": [
+        16.76,
+        1.86
+      ],
+      "notes": "human_review: opening rush hit by #66 Gillingham on Ludvig Wiechel",
+      "humanVerified": true
     },
     {
       "id": "wc2026-swe-eng-s05-e01",

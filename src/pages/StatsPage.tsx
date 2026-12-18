@@ -608,11 +608,24 @@ export function StatsPage() {
       <div className="rounded-xl border border-sky-500/25 bg-sky-500/5 px-4 py-3 flex items-start gap-3 text-xs text-sky-200/90">
         <Info className="h-4 w-4 text-sky-400 shrink-0 mt-0.5" aria-hidden="true" />
         <p>
-          <strong>Tracking & Survival Time:</strong> Team totals cover <em>all 11 sets</em>.
-          Individual player rows and <strong>Time on Court / Survival %</strong> cover sets where
-          that team&apos;s lineup is verified (currently all 8 Half-2 near-court sets for{" "}
-          {focusTeam.name}; Half-1 far-court sets unlock automatically once pre-set lineups are
-          confirmed via the Review Queue).
+          <strong>Full-Match Tracking &amp; Survival Time:</strong> Team {focusTeam.name} individual
+          stats and <strong>Time on Court / Survival %</strong> now cover{" "}
+          <strong>
+            {
+              matches.reduce(
+                (acc, m) =>
+                  acc +
+                  m.sets.filter(
+                    (s) =>
+                      s.nearTeamId === focusTeamId ||
+                      (s.farTeamId === focusTeamId && (s.farLineup?.length ?? 0) > 0),
+                  ).length,
+                0,
+              )
+            }
+            /{matches.reduce((acc, m) => acc + m.sets.length, 0)} sets
+          </strong>{" "}
+          (near-court OCR + human-verified Half-1 far-side lineups and play corrections).
         </p>
       </div>
 
