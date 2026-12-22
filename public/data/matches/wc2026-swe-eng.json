@@ -4,11 +4,20 @@
   "title": "Sweden vs. England",
   "division": "Foam Men",
   "date": "2026-12-07",
-  "venue": "Court 2 \u2014 Union Hall, Bangkok",
+  "venue": "Ct 2 \u2014 Union Hall, Bangkok",
+  "courtName": "Ct 2",
+  "reviewStatus": "verified",
+  "officialResult": "L",
+  "officialScore": "6\u20137",
+  "viterbiMatched": 59,
+  "viterbiTotal": 78,
+  "sweNearOcrCoverage": 1.0,
+  "swedenBallShare": 0.536,
+  "queueFile": "/data/queues/wc2026-swe-eng.json",
   "focusTeamId": "sweden",
   "teamAId": "sweden",
   "teamBId": "england",
-  "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England",
+  "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England%2011:30%20-%2012:40",
   "pipelineVersion": "DodgeballVision v2.3",
   "court": {
     "lengthM": 18.0,
@@ -44,15 +53,11 @@
       "playDurationSec": 188.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
+      "winnerTeamId": "draw",
+      "swedenBallShare": 0.219,
       "videoFile": "set01_verified.mp4",
       "notes": "Half 1 Set 1 (England near white, Sweden far yellow)",
       "nearLineup": [
-        {
-          "playerId": "eng-34-eng-34",
-          "name": "ENG-34",
-          "jersey": "34",
-          "slot": "N1"
-        },
         {
           "playerId": "eng-42-wiehl",
           "name": "Wiehl",
@@ -93,7 +98,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "F2"
         },
@@ -123,20 +128,6 @@
         }
       ],
       "playerStints": {
-        "eng-34-eng-34": {
-          "courtTimeSec": 187.9,
-          "setDurationSec": 188.0,
-          "survivalPct": 0.999,
-          "survived": false,
-          "reentries": 0,
-          "stints": [
-            [
-              0.0,
-              187.9
-            ]
-          ],
-          "side": "near"
-        },
         "eng-42-wiehl": {
           "courtTimeSec": 160.5,
           "setDurationSec": 188.0,
@@ -416,15 +407,11 @@
       "playDurationSec": 190.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.367,
       "videoFile": "set02_verified.mp4",
       "notes": "Half 1 Set 2 (followed by 4.5-min scoreboard/ref delay at 524..785s)",
       "nearLineup": [
-        {
-          "playerId": "eng-34-eng-34",
-          "name": "ENG-34",
-          "jersey": "34",
-          "slot": "N1"
-        },
         {
           "playerId": "eng-2-skinner",
           "name": "Skinner",
@@ -465,7 +452,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "F2"
         },
@@ -495,20 +482,6 @@
         }
       ],
       "playerStints": {
-        "eng-34-eng-34": {
-          "courtTimeSec": 190.0,
-          "setDurationSec": 190.0,
-          "survivalPct": 1.0,
-          "survived": true,
-          "reentries": 0,
-          "stints": [
-            [
-              0.0,
-              190.0
-            ]
-          ],
-          "side": "near"
-        },
         "eng-2-skinner": {
           "courtTimeSec": 190.0,
           "setDurationSec": 190.0,
@@ -767,15 +740,11 @@
       "playDurationSec": 212.0,
       "nearTeamId": "england",
       "farTeamId": "sweden",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.15,
       "videoFile": "set04_verified.mp4",
       "notes": "Half 1 Set 3 (final set before halftime 1015..1295s)",
       "nearLineup": [
-        {
-          "playerId": "eng-34-eng-34",
-          "name": "ENG-34",
-          "jersey": "34",
-          "slot": "N1"
-        },
         {
           "playerId": "eng-2-skinner",
           "name": "Skinner",
@@ -816,7 +785,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "F2"
         },
@@ -846,20 +815,6 @@
         }
       ],
       "playerStints": {
-        "eng-34-eng-34": {
-          "courtTimeSec": 212.0,
-          "setDurationSec": 212.0,
-          "survivalPct": 1.0,
-          "survived": true,
-          "reentries": 0,
-          "stints": [
-            [
-              0.0,
-              212.0
-            ]
-          ],
-          "side": "near"
-        },
         "eng-2-skinner": {
           "courtTimeSec": 197.2,
           "setDurationSec": 212.0,
@@ -1112,6 +1067,8 @@
       "playDurationSec": 198.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.727,
       "videoFile": "set05_verified.mp4",
       "notes": "Half 2 Set 1 (sides swapped: Sweden near yellow, England far white)",
       "nearLineup": [
@@ -1141,7 +1098,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "N5"
         },
@@ -1342,6 +1299,8 @@
       "playDurationSec": 148.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.638,
       "videoFile": "set06_verified.mp4",
       "notes": "Half 2 Set 2",
       "nearLineup": [
@@ -1365,7 +1324,7 @@
         },
         {
           "playerId": "swe-89-hammarstrom",
-          "name": "Hammarstrom",
+          "name": "Hammarstr\u00f6m",
           "jersey": "89",
           "slot": "N4"
         },
@@ -1558,6 +1517,8 @@
       "playDurationSec": 164.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.708,
       "videoFile": "set07_verified.mp4",
       "notes": "Half 2 Set 3",
       "nearLineup": [
@@ -1593,7 +1554,7 @@
         },
         {
           "playerId": "swe-89-hammarstrom",
-          "name": "Hammarstrom",
+          "name": "Hammarstr\u00f6m",
           "jersey": "89",
           "slot": "N6"
         }
@@ -1788,6 +1749,8 @@
       "playDurationSec": 108.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.66,
       "videoFile": "set08_verified.mp4",
       "notes": "Half 2 Set 4 (followed by timeout 1988..2076s)",
       "nearLineup": [
@@ -1817,7 +1780,7 @@
         },
         {
           "playerId": "swe-89-hammarstrom",
-          "name": "Hammarstrom",
+          "name": "Hammarstr\u00f6m",
           "jersey": "89",
           "slot": "N5"
         },
@@ -2011,6 +1974,8 @@
       "playDurationSec": 212.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.622,
       "videoFile": "set09_verified.mp4",
       "notes": "Half 2 Set 5",
       "nearLineup": [
@@ -2040,7 +2005,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "N5"
         },
@@ -2241,6 +2206,8 @@
       "playDurationSec": 60.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.6,
       "videoFile": "set10_verified.mp4",
       "notes": "Half 2 Set 6 (fast 60s set)",
       "nearLineup": [
@@ -2258,7 +2225,7 @@
         },
         {
           "playerId": "swe-78-sjoberg",
-          "name": "Sjoberg",
+          "name": "Sj\u00f6berg",
           "jersey": "78",
           "slot": "N3"
         },
@@ -2270,7 +2237,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "N5"
         },
@@ -2464,6 +2431,8 @@
       "playDurationSec": 268.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.63,
       "videoFile": "set11_verified.mp4",
       "notes": "Half 2 Set 7",
       "nearLineup": [
@@ -2481,7 +2450,7 @@
         },
         {
           "playerId": "swe-78-sjoberg",
-          "name": "Sjoberg",
+          "name": "Sj\u00f6berg",
           "jersey": "78",
           "slot": "N3"
         },
@@ -2493,7 +2462,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "N5"
         },
@@ -2705,6 +2674,8 @@
       "playDurationSec": 213.0,
       "nearTeamId": "sweden",
       "farTeamId": "england",
+      "winnerTeamId": "england",
+      "swedenBallShare": 0.572,
       "videoFile": "set12_verified.mp4",
       "notes": "Half 2 Set 8 (final set of match; handshakes at 2912s)",
       "nearLineup": [
@@ -2722,7 +2693,7 @@
         },
         {
           "playerId": "swe-78-sjoberg",
-          "name": "Sjoberg",
+          "name": "Sj\u00f6berg",
           "jersey": "78",
           "slot": "N3"
         },
@@ -2734,7 +2705,7 @@
         },
         {
           "playerId": "swe-21-bostrom",
-          "name": "Bostrom",
+          "name": "Bostr\u00f6m",
           "jersey": "21",
           "slot": "N5"
         },
@@ -2987,7 +2958,9 @@
         8.34
       ],
       "notes": "viterbi_hit(elim=127.5s,dt=5.0s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e02",
@@ -3024,7 +2997,9 @@
         8.74
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e03",
@@ -3061,7 +3036,9 @@
         2.83
       ],
       "notes": "human_review: #12 Holmes hit Johansson (Olsson countered #12)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e04",
@@ -3098,7 +3075,9 @@
         8.42
       ],
       "notes": "human_review: confirmed Olsson counter hit on #12 Holmes",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e05",
@@ -3135,7 +3114,9 @@
         6.54
       ],
       "notes": "viterbi_hit(elim=150.5s,dt=2.3s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e06",
@@ -3149,7 +3130,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Bridger",
       "targetPlayerId": "swe-32-bridger",
       "result": "Miss",
@@ -3172,7 +3153,9 @@
         5.5
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e07",
@@ -3209,7 +3192,9 @@
         5.5
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e08",
@@ -3223,8 +3208,8 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "Bostrom",
+      "throwerPlayerId": null,
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -3246,7 +3231,9 @@
         7.82
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e09",
@@ -3283,7 +3270,9 @@
         1.16
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e10",
@@ -3320,7 +3309,9 @@
         5.7
       ],
       "notes": "viterbi_hit(elim=195.5s,dt=6.4s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e11",
@@ -3357,7 +3348,9 @@
         6.75
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s01-e12",
@@ -3394,7 +3387,9 @@
         2.89
       ],
       "notes": "viterbi_hit(elim=197.5s,dt=5.4s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s01-e13",
@@ -3431,7 +3426,9 @@
         1.03
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e14",
@@ -3468,7 +3465,9 @@
         9.11
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e15",
@@ -3505,7 +3504,9 @@
         3.55
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e16",
@@ -3518,10 +3519,10 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 45.2,
@@ -3542,7 +3543,9 @@
         0.19
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e17",
@@ -3556,8 +3559,8 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "Bostrom",
+      "throwerPlayerId": null,
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -3579,7 +3582,9 @@
         7.74
       ],
       "notes": "viterbi_hit(elim=242.5s,dt=2.9s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e18",
@@ -3593,7 +3598,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Wiechel",
       "targetPlayerId": "swe-87-wiechel",
       "result": "Miss",
@@ -3616,7 +3621,9 @@
         7.87
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e19",
@@ -3653,7 +3660,9 @@
         2.62
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e20",
@@ -3690,7 +3699,9 @@
         0.3
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e21",
@@ -3706,7 +3717,7 @@
       "throwerName": "Olsson",
       "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 34.7,
@@ -3727,7 +3738,9 @@
         0.26
       ],
       "notes": "human_review: confirmed Olsson hit (fumbled catch)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e22",
@@ -3764,7 +3777,9 @@
         6.75
       ],
       "notes": "viterbi_hit(elim=277.5s,dt=5.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e23",
@@ -3778,7 +3793,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Olsson",
       "targetPlayerId": "swe-96-olsson",
       "result": "Hit",
@@ -3801,7 +3816,9 @@
         2.14
       ],
       "notes": "viterbi_hit(elim=279.5s,dt=6.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e24",
@@ -3814,10 +3831,10 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 37.8,
@@ -3838,7 +3855,9 @@
         1.38
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e25",
@@ -3852,7 +3871,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Johansson",
       "targetPlayerId": "swe-50-johansson",
       "result": "Miss",
@@ -3875,7 +3894,9 @@
         -0.73
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e26",
@@ -3891,7 +3912,7 @@
       "throwerName": "Wiechel",
       "throwerPlayerId": "swe-87-wiechel",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 35.0,
@@ -3912,7 +3933,9 @@
         0.02
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e27",
@@ -3926,7 +3949,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Wiechel",
       "targetPlayerId": "swe-87-wiechel",
       "result": "Miss",
@@ -3949,7 +3972,9 @@
         4.1
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s01-e28",
@@ -3965,7 +3990,7 @@
       "throwerName": "Wiechel",
       "throwerPlayerId": "swe-87-wiechel",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 17.6,
@@ -3986,7 +4011,9 @@
         7.35
       ],
       "notes": "human_review: confirmed Ludvig Wiechel hit on #34",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e01",
@@ -4023,7 +4050,9 @@
         7.83
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e02",
@@ -4060,7 +4089,9 @@
         1.62
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e03",
@@ -4097,7 +4128,9 @@
         5.46
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e04",
@@ -4111,7 +4144,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Khan",
       "targetPlayerId": "swe-38-khan",
       "result": "Hit",
@@ -4134,7 +4167,9 @@
         7.9
       ],
       "notes": "viterbi_hit(elim=358.5s,dt=6.4s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e05",
@@ -4171,7 +4206,9 @@
         3.96
       ],
       "notes": "viterbi_hit(elim=368.5s,dt=7.4s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e06",
@@ -4208,7 +4245,9 @@
         -0.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e07",
@@ -4245,7 +4284,9 @@
         4.92
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e08",
@@ -4282,7 +4323,9 @@
         6.18
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e09",
@@ -4319,7 +4362,9 @@
         3.01
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e10",
@@ -4356,7 +4401,9 @@
         4.28
       ],
       "notes": "human_review: Jonathan Bridger double-hit (hit #28 Zareh, deflected onto #22 O'Regan)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e11",
@@ -4370,8 +4417,8 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "Bostrom",
+      "throwerPlayerId": null,
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -4393,7 +4440,9 @@
         7.77
       ],
       "notes": "viterbi_hit(elim=411.5s,dt=3.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e12",
@@ -4430,7 +4479,9 @@
         5.44
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e13",
@@ -4467,7 +4518,9 @@
         1.82
       ],
       "notes": "human_review: Ludvig Wiechel hit #66 Gillingham (far crossover corrected from Olsson->Skinner)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e14",
@@ -4481,8 +4534,8 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
-      "targetName": "Bostrom",
+      "throwerPlayerId": null,
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -4504,7 +4557,9 @@
         8.0
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e15",
@@ -4541,7 +4596,9 @@
         0.93
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e16",
@@ -4556,7 +4613,7 @@
       "isNearThrow": true,
       "throwerName": "Skinner",
       "throwerPlayerId": "eng-2-skinner",
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -4578,7 +4635,9 @@
         7.48
       ],
       "notes": "viterbi_hit(elim=469.5s,dt=10.3s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e17",
@@ -4594,7 +4653,7 @@
       "throwerName": "Olsson",
       "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 33.4,
@@ -4615,7 +4674,9 @@
         1.39
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s02-e18",
@@ -4652,7 +4713,9 @@
         5.43
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e19",
@@ -4689,7 +4752,9 @@
         5.76
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e20",
@@ -4705,7 +4770,7 @@
       "throwerName": "Olsson",
       "throwerPlayerId": "swe-96-olsson",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 39.3,
@@ -4726,7 +4791,9 @@
         -0.39
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e21",
@@ -4739,10 +4806,10 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-34",
-      "targetPlayerId": "eng-34-eng-34",
+      "targetPlayerId": null,
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 29.4,
@@ -4763,7 +4830,9 @@
         -0.39
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e22",
@@ -4800,7 +4869,9 @@
         1.03
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e23",
@@ -4837,7 +4908,9 @@
         1.57
       ],
       "notes": "viterbi_hit(elim=497.5s,dt=7.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s02-e24",
@@ -4874,7 +4947,9 @@
         3.29
       ],
       "notes": "human_review: second victim of Bridger double-hit (deflected off #28 Zareh fumbled catch)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e01",
@@ -4911,7 +4986,9 @@
         8.21
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e02",
@@ -4948,7 +5025,9 @@
         4.14
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e03",
@@ -4985,7 +5064,9 @@
         2.56
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e04",
@@ -4998,7 +5079,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Adejunmobi",
       "targetPlayerId": "eng-30-adejunmobi",
@@ -5022,7 +5103,9 @@
         6.64
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e05",
@@ -5059,7 +5142,9 @@
         4.49
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e06",
@@ -5096,7 +5181,9 @@
         3.19
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e07",
@@ -5133,7 +5220,9 @@
         0.18
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e08",
@@ -5148,7 +5237,7 @@
       "isNearThrow": true,
       "throwerName": "Skinner",
       "throwerPlayerId": "eng-2-skinner",
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -5170,7 +5259,9 @@
         4.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e09",
@@ -5183,7 +5274,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Skinner",
       "targetPlayerId": "eng-2-skinner",
@@ -5207,7 +5298,9 @@
         3.53
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s04-e10",
@@ -5244,7 +5337,9 @@
         3.69
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s04-e11",
@@ -5281,7 +5376,9 @@
         3.53
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s04-e12",
@@ -5318,7 +5415,9 @@
         4.92
       ],
       "notes": "human_review: Olsson throw missed both pos 3 & 4 (not a Hit by Khan)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e13",
@@ -5355,7 +5454,9 @@
         7.31
       ],
       "notes": "human_review: Jonathan Bridger throw dodged by #22 O'Regan (Whisper heard Johansson, but #50 Trooper exited at 13:24 with 0 SWE catches)",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e14",
@@ -5392,7 +5493,9 @@
         0.75
       ],
       "notes": "viterbi_hit(elim=984.5s,dt=5.6s,dpx=1)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e15",
@@ -5429,7 +5532,9 @@
         4.12
       ],
       "notes": "human_review: confirmed Adnan Khan hit on England pos 3",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e16",
@@ -5466,7 +5571,9 @@
         6.73
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e17",
@@ -5481,7 +5588,7 @@
       "isNearThrow": true,
       "throwerName": "Gillingham",
       "throwerPlayerId": "eng-66-gillingham",
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -5503,7 +5610,9 @@
         1.99
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e18",
@@ -5517,7 +5626,7 @@
       "defTeamId": "sweden",
       "isNearThrow": true,
       "throwerName": "ENG-34",
-      "throwerPlayerId": "eng-34-eng-34",
+      "throwerPlayerId": null,
       "targetName": "Khan",
       "targetPlayerId": "swe-38-khan",
       "result": "Miss",
@@ -5540,7 +5649,9 @@
         -0.67
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e19",
@@ -5553,7 +5664,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": false,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "Gillingham",
       "targetPlayerId": "eng-66-gillingham",
@@ -5577,7 +5688,9 @@
         7.14
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e20",
@@ -5614,7 +5727,9 @@
         8.0
       ],
       "notes": "human_review: opening rush hit by #30 Adejunmobi on #50 Michael 'Trooper' Johansson",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s04-e21",
@@ -5651,7 +5766,9 @@
         1.86
       ],
       "notes": "human_review: opening rush hit by #66 Gillingham on Ludvig Wiechel",
-      "humanVerified": true
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e01",
@@ -5688,7 +5805,9 @@
         4.28
       ],
       "notes": "viterbi_hit(elim=1309.5s,dt=2.8s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e02",
@@ -5725,7 +5844,9 @@
         8.14
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e03",
@@ -5762,7 +5883,9 @@
         4.92
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e04",
@@ -5799,7 +5922,9 @@
         7.04
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e05",
@@ -5836,7 +5961,9 @@
         8.26
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e06",
@@ -5873,7 +6000,9 @@
         4.25
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e07",
@@ -5910,7 +6039,9 @@
         -0.23
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e08",
@@ -5947,7 +6078,9 @@
         6.67
       ],
       "notes": "block_phys(d_end=0,ry=0.40,hold=4,defl=0,stop=1,reb=1,ang=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e09",
@@ -5984,7 +6117,9 @@
         6.26
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e10",
@@ -6021,7 +6156,9 @@
         4.0
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e11",
@@ -6058,7 +6195,9 @@
         5.3
       ],
       "notes": "block_phys(d_end=0,ry=0.81,hold=8,defl=1,stop=0,reb=1,ang=177)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e12",
@@ -6095,7 +6234,9 @@
         2.99
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e13",
@@ -6132,7 +6273,9 @@
         3.18
       ],
       "notes": "viterbi_hit(elim=1393.5s,dt=13.8s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e14",
@@ -6169,7 +6312,9 @@
         -0.4
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e15",
@@ -6206,7 +6351,9 @@
         8.34
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e16",
@@ -6243,7 +6390,9 @@
         5.05
       ],
       "notes": "viterbi_hit(elim=1412.5s,dt=7.9s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e17",
@@ -6280,7 +6429,9 @@
         3.13
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e18",
@@ -6317,7 +6468,9 @@
         0.98
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e19",
@@ -6354,7 +6507,9 @@
         -0.27
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e20",
@@ -6391,7 +6546,9 @@
         4.56
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e21",
@@ -6428,7 +6585,9 @@
         0.77
       ],
       "notes": "viterbi_hit(elim=1441.5s,dt=3.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e22",
@@ -6465,7 +6624,9 @@
         6.73
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e23",
@@ -6502,7 +6663,9 @@
         0.07
       ],
       "notes": "floor_bounce",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e24",
@@ -6539,7 +6702,9 @@
         3.89
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s05-e25",
@@ -6576,7 +6741,9 @@
         0.94
       ],
       "notes": "block_phys(d_end=48,ry=1.87,hold=10,defl=0,stop=1,reb=0,ang=52)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s05-e26",
@@ -6613,7 +6780,9 @@
         8.09
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e27",
@@ -6650,7 +6819,9 @@
         0.12
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e28",
@@ -6687,7 +6858,9 @@
         3.92
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e29",
@@ -6724,7 +6897,9 @@
         7.73
       ],
       "notes": "block_phys(d_end=0,ry=0.80,hold=2,defl=0,stop=1,reb=0,ang=177)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e30",
@@ -6761,7 +6936,9 @@
         1.6
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e31",
@@ -6798,7 +6975,9 @@
         7.55
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e32",
@@ -6835,7 +7014,9 @@
         8.01
       ],
       "notes": "viterbi_catch(t=1484.5s,dt=2.4s,d_end=24)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s05-e33",
@@ -6872,7 +7053,9 @@
         6.07
       ],
       "notes": "set_end_hit(alive=1,dpx=52)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e01",
@@ -6887,7 +7070,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F2",
       "throwerPlayerId": null,
-      "targetName": "Hammarstrom",
+      "targetName": "Hammarstr\u00f6m",
       "targetPlayerId": "swe-89-hammarstrom",
       "result": "Block",
       "isBlock": true,
@@ -6909,7 +7092,9 @@
         6.4
       ],
       "notes": "block_phys(d_end=0,ry=0.34,hold=8,defl=0,stop=0,reb=0,ang=33)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e02",
@@ -6946,7 +7131,9 @@
         1.87
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e03",
@@ -6983,7 +7170,9 @@
         8.67
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e04",
@@ -7020,7 +7209,9 @@
         2.21
       ],
       "notes": "viterbi_hit(elim=1562.5s,dt=2.5s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e05",
@@ -7057,7 +7248,9 @@
         8.1
       ],
       "notes": "viterbi_hit(elim=1565.5s,dt=4.1s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e06",
@@ -7094,7 +7287,9 @@
         8.44
       ],
       "notes": "viterbi_hit(elim=1566.5s,dt=4.0s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e07",
@@ -7131,7 +7326,9 @@
         2.52
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e08",
@@ -7168,7 +7365,9 @@
         5.07
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e09",
@@ -7205,7 +7404,9 @@
         4.75
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e10",
@@ -7242,7 +7443,9 @@
         8.26
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e11",
@@ -7279,7 +7482,9 @@
         3.88
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e12",
@@ -7316,7 +7521,9 @@
         3.38
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e13",
@@ -7353,7 +7560,9 @@
         5.33
       ],
       "notes": "block_phys(d_end=0,ry=0.23,hold=1,defl=0,stop=1,reb=1,ang=139)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e14",
@@ -7390,7 +7599,9 @@
         3.05
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e15",
@@ -7427,7 +7638,9 @@
         8.18
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s06-e16",
@@ -7464,7 +7677,9 @@
         0.51
       ],
       "notes": "block_phys(d_end=0,ry=0.50,hold=9,defl=1,stop=0,reb=1,ang=178)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e01",
@@ -7501,7 +7716,9 @@
         6.0
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e02",
@@ -7538,7 +7755,9 @@
         8.78
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e03",
@@ -7575,7 +7794,9 @@
         8.2
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e04",
@@ -7612,7 +7833,9 @@
         8.47
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e05",
@@ -7649,7 +7872,9 @@
         1.9
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e06",
@@ -7686,7 +7911,9 @@
         -0.16
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e07",
@@ -7723,7 +7950,9 @@
         8.89
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e08",
@@ -7760,7 +7989,9 @@
         8.69
       ],
       "notes": "viterbi_hit(elim=1735.5s,dt=3.7s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e09",
@@ -7797,7 +8028,9 @@
         7.99
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e10",
@@ -7834,7 +8067,9 @@
         5.45
       ],
       "notes": "viterbi_hit(elim=1748.5s,dt=2.8s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e11",
@@ -7871,7 +8106,9 @@
         0.71
       ],
       "notes": "viterbi_hit(elim=1755.5s,dt=6.5s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e12",
@@ -7908,7 +8145,9 @@
         4.35
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e13",
@@ -7945,7 +8184,9 @@
         5.35
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e14",
@@ -7982,7 +8223,9 @@
         9.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e15",
@@ -8019,7 +8262,9 @@
         7.36
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e16",
@@ -8032,7 +8277,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Hammarstrom",
+      "throwerName": "Hammarstr\u00f6m",
       "throwerPlayerId": "swe-89-hammarstrom",
       "targetName": "ENG-F3",
       "targetPlayerId": null,
@@ -8056,7 +8301,9 @@
         0.72
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e17",
@@ -8093,7 +8340,9 @@
         1.24
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e18",
@@ -8130,7 +8379,9 @@
         0.64
       ],
       "notes": "block_phys(d_end=3,ry=0.75,hold=0,defl=1,stop=0,reb=1,ang=122)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e19",
@@ -8167,7 +8418,9 @@
         8.39
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e20",
@@ -8204,7 +8457,9 @@
         8.34
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e21",
@@ -8241,7 +8496,9 @@
         2.91
       ],
       "notes": "viterbi_catch(t=1778.5s,dt=1.9s,d_end=31)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e22",
@@ -8278,7 +8535,9 @@
         7.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s07-e23",
@@ -8315,7 +8574,9 @@
         2.01
       ],
       "notes": "block_phys(d_end=0,ry=0.33,hold=3,defl=1,stop=0,reb=1,ang=135)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s07-e24",
@@ -8352,7 +8613,9 @@
         7.36
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s07-e25",
@@ -8389,7 +8652,9 @@
         7.85
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s07-e26",
@@ -8426,7 +8691,9 @@
         5.33
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s07-e27",
@@ -8463,7 +8730,9 @@
         6.28
       ],
       "notes": "viterbi_hit(elim=1850.5s,dt=7.7s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s07-e28",
@@ -8500,7 +8769,9 @@
         7.85
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s07-e29",
@@ -8513,7 +8784,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Hammarstrom",
+      "throwerName": "Hammarstr\u00f6m",
       "throwerPlayerId": "swe-89-hammarstrom",
       "targetName": "ENG-F2",
       "targetPlayerId": null,
@@ -8537,7 +8808,9 @@
         8.2
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s07-e30",
@@ -8552,7 +8825,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F3",
       "throwerPlayerId": null,
-      "targetName": "Hammarstrom",
+      "targetName": "Hammarstr\u00f6m",
       "targetPlayerId": "swe-89-hammarstrom",
       "result": "Hit",
       "isBlock": false,
@@ -8574,7 +8847,9 @@
         0.43
       ],
       "notes": "set_end_hit(alive=1,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s07-e31",
@@ -8589,7 +8864,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F2",
       "throwerPlayerId": null,
-      "targetName": "Hammarstrom",
+      "targetName": "Hammarstr\u00f6m",
       "targetPlayerId": "swe-89-hammarstrom",
       "result": "Miss",
       "isBlock": false,
@@ -8611,7 +8886,9 @@
         0.48
       ],
       "notes": "floor_bounce",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s08-e01",
@@ -8648,7 +8925,9 @@
         8.25
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s08-e02",
@@ -8685,7 +8964,9 @@
         6.77
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s08-e03",
@@ -8722,7 +9003,9 @@
         2.53
       ],
       "notes": "viterbi_hit(elim=1897.5s,dt=6.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e04",
@@ -8759,7 +9042,9 @@
         1.47
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e05",
@@ -8796,7 +9081,9 @@
         1.38
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e06",
@@ -8833,7 +9120,9 @@
         8.07
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e07",
@@ -8870,7 +9159,9 @@
         6.05
       ],
       "notes": "block_phys(d_end=0,ry=0.57,hold=5,defl=0,stop=1,reb=0,ang=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e08",
@@ -8907,7 +9198,9 @@
         0.35
       ],
       "notes": "viterbi_hit(elim=1920.5s,dt=2.2s,dpx=15)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e09",
@@ -8944,7 +9237,9 @@
         5.03
       ],
       "notes": "viterbi_catch(t=1930.5s,dt=10.8s,d_end=59)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e10",
@@ -8959,7 +9254,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F4",
       "throwerPlayerId": null,
-      "targetName": "Hammarstrom",
+      "targetName": "Hammarstr\u00f6m",
       "targetPlayerId": "swe-89-hammarstrom",
       "result": "Miss",
       "isBlock": false,
@@ -8981,7 +9276,9 @@
         5.25
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e11",
@@ -9018,7 +9315,9 @@
         7.57
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e12",
@@ -9055,7 +9354,9 @@
         -0.16
       ],
       "notes": "viterbi_hit(elim=1942.5s,dt=3.3s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e13",
@@ -9092,7 +9393,9 @@
         5.63
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s08-e14",
@@ -9129,7 +9432,9 @@
         1.35
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s08-e15",
@@ -9166,7 +9471,9 @@
         8.28
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e16",
@@ -9203,7 +9510,9 @@
         7.03
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e17",
@@ -9240,7 +9549,9 @@
         2.54
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e18",
@@ -9277,7 +9588,9 @@
         7.84
       ],
       "notes": "viterbi_catch(t=1963.5s,dt=4.8s,d_end=7)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e19",
@@ -9314,7 +9627,9 @@
         7.86
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s08-e20",
@@ -9351,7 +9666,9 @@
         0.15
       ],
       "notes": "block_phys(d_end=18,ry=0.83,hold=10,defl=0,stop=1,reb=1,ang=177)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s08-e21",
@@ -9388,7 +9705,9 @@
         -0.21
       ],
       "notes": "floor_bounce",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s08-e22",
@@ -9425,7 +9744,9 @@
         -0.19
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s09-e01",
@@ -9440,7 +9761,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F4",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -9462,7 +9783,9 @@
         7.2
       ],
       "notes": "viterbi_hit(elim=2102.5s,dt=5.0s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e02",
@@ -9499,7 +9822,9 @@
         3.95
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e03",
@@ -9536,7 +9861,9 @@
         5.95
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e04",
@@ -9573,7 +9900,9 @@
         1.02
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e05",
@@ -9610,7 +9939,9 @@
         8.29
       ],
       "notes": "viterbi_hit(elim=2118.5s,dt=6.7s,dpx=14)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e06",
@@ -9647,7 +9978,9 @@
         0.1
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e07",
@@ -9684,7 +10017,9 @@
         8.19
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e08",
@@ -9721,7 +10056,9 @@
         3.82
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e09",
@@ -9758,7 +10095,9 @@
         -0.06
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e10",
@@ -9795,7 +10134,9 @@
         6.51
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e11",
@@ -9832,7 +10173,9 @@
         7.75
       ],
       "notes": "viterbi_hit(elim=2135.5s,dt=5.9s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e12",
@@ -9869,7 +10212,9 @@
         4.95
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e13",
@@ -9906,7 +10251,9 @@
         -0.14
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e14",
@@ -9943,7 +10290,9 @@
         5.83
       ],
       "notes": "viterbi_hit(elim=2153.5s,dt=2.7s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e15",
@@ -9980,7 +10329,9 @@
         7.3
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e16",
@@ -10017,7 +10368,9 @@
         6.16
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e17",
@@ -10054,7 +10407,9 @@
         1.7
       ],
       "notes": "viterbi_hit(elim=2163.5s,dt=4.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e18",
@@ -10091,7 +10446,9 @@
         0.02
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e19",
@@ -10128,7 +10485,9 @@
         -0.19
       ],
       "notes": "viterbi_hit(elim=2174.5s,dt=2.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s09-e20",
@@ -10165,7 +10524,9 @@
         7.56
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e21",
@@ -10202,7 +10563,9 @@
         0.81
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e22",
@@ -10239,7 +10602,9 @@
         6.42
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e23",
@@ -10276,7 +10641,9 @@
         0.72
       ],
       "notes": "block_phys(d_end=0,ry=0.87,hold=8,defl=0,stop=1,reb=0,ang=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e24",
@@ -10313,7 +10680,9 @@
         0.56
       ],
       "notes": "block_phys(d_end=10,ry=-0.17,hold=10,defl=0,stop=1,reb=1,ang=54)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e25",
@@ -10350,7 +10719,9 @@
         7.62
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e26",
@@ -10387,7 +10758,9 @@
         8.07
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e27",
@@ -10424,7 +10797,9 @@
         1.11
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e28",
@@ -10461,7 +10836,9 @@
         7.75
       ],
       "notes": "block_phys(d_end=0,ry=0.14,hold=2,defl=0,stop=1,reb=0,ang=80)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e29",
@@ -10498,7 +10875,9 @@
         0.16
       ],
       "notes": "floor_bounce",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e30",
@@ -10535,7 +10914,9 @@
         7.98
       ],
       "notes": "block_phys(d_end=0,ry=0.32,hold=8,defl=0,stop=0,reb=1,ang=72)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e31",
@@ -10572,7 +10953,9 @@
         1.82
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e32",
@@ -10609,7 +10992,9 @@
         1.57
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e33",
@@ -10646,7 +11031,9 @@
         3.6
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s09-e34",
@@ -10683,7 +11070,9 @@
         2.87
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e01",
@@ -10698,7 +11087,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F4",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Hit",
       "isBlock": false,
@@ -10720,7 +11109,9 @@
         5.4
       ],
       "notes": "viterbi_hit(elim=2322.5s,dt=7.0s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e02",
@@ -10735,7 +11126,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F2",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -10757,7 +11148,9 @@
         7.06
       ],
       "notes": "viterbi_hit(elim=2323.5s,dt=4.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e03",
@@ -10794,7 +11187,9 @@
         3.64
       ],
       "notes": "block_phys(d_end=16,ry=0.66,hold=1,defl=0,stop=0,reb=1,ang=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e04",
@@ -10831,7 +11226,9 @@
         5.6
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s10-e05",
@@ -10868,7 +11265,9 @@
         5.43
       ],
       "notes": "viterbi_hit(elim=2334.5s,dt=10.9s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s10-e06",
@@ -10905,7 +11304,9 @@
         8.28
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e07",
@@ -10920,7 +11321,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F2",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Miss",
       "isBlock": false,
@@ -10942,7 +11343,9 @@
         6.22
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e08",
@@ -10979,7 +11382,9 @@
         8.21
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e09",
@@ -11016,7 +11421,9 @@
         8.32
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s10-e10",
@@ -11053,7 +11460,9 @@
         8.33
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s10-e11",
@@ -11090,7 +11499,9 @@
         6.9
       ],
       "notes": "block_phys(d_end=0,ry=0.78,hold=0,defl=0,stop=0,reb=1,ang=109)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e12",
@@ -11105,7 +11516,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F1",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Hit",
       "isBlock": false,
@@ -11127,7 +11538,9 @@
         7.8
       ],
       "notes": "viterbi_hit(elim=2361.5s,dt=7.2s,dpx=1)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e13",
@@ -11164,7 +11577,9 @@
         0.78
       ],
       "notes": "fullteam_catch(elim=2362.5s,dt=7.5s,d_end=9)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e14",
@@ -11201,7 +11616,9 @@
         3.81
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e15",
@@ -11238,7 +11655,9 @@
         6.62
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s10-e16",
@@ -11275,7 +11694,9 @@
         0.01
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s10-e17",
@@ -11312,7 +11733,9 @@
         0.03
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s10-e18",
@@ -11349,7 +11772,9 @@
         -0.45
       ],
       "notes": "set_end_hit(alive=1,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 3
     },
     {
       "id": "wc2026-swe-eng-s11-e01",
@@ -11386,7 +11811,9 @@
         1.62
       ],
       "notes": "viterbi_hit(elim=2402.5s,dt=5.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e02",
@@ -11399,7 +11826,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Bostrom",
+      "throwerName": "Bostr\u00f6m",
       "throwerPlayerId": "swe-21-bostrom",
       "targetName": "ENG-F1",
       "targetPlayerId": null,
@@ -11423,7 +11850,9 @@
         9.74
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e03",
@@ -11438,7 +11867,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F4",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -11460,7 +11889,9 @@
         8.08
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e04",
@@ -11497,7 +11928,9 @@
         8.7
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e05",
@@ -11534,7 +11967,9 @@
         6.04
       ],
       "notes": "viterbi_hit(elim=2424.5s,dt=11.3s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e06",
@@ -11571,7 +12006,9 @@
         0.17
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e07",
@@ -11608,7 +12045,9 @@
         8.13
       ],
       "notes": "block_phys(d_end=0,ry=0.59,hold=3,defl=0,stop=0,reb=1,ang=111)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e08",
@@ -11645,7 +12084,9 @@
         -0.05
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e09",
@@ -11682,7 +12123,9 @@
         8.06
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e10",
@@ -11719,7 +12162,9 @@
         2.29
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e11",
@@ -11732,7 +12177,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F6",
       "targetPlayerId": null,
@@ -11756,7 +12201,9 @@
         6.19
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e12",
@@ -11769,7 +12216,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F1",
       "targetPlayerId": null,
@@ -11793,7 +12240,9 @@
         2.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e13",
@@ -11830,7 +12279,9 @@
         8.55
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e14",
@@ -11867,7 +12318,9 @@
         -0.79
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e15",
@@ -11904,7 +12357,9 @@
         -0.03
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e16",
@@ -11941,7 +12396,9 @@
         0.62
       ],
       "notes": "block_phys(d_end=0,ry=0.91,hold=6,defl=0,stop=1,reb=1,ang=14)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e17",
@@ -11956,7 +12413,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F1",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Miss",
       "isBlock": false,
@@ -11978,7 +12435,9 @@
         4.66
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e18",
@@ -12015,7 +12474,9 @@
         5.1
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e19",
@@ -12052,7 +12513,9 @@
         9.22
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e20",
@@ -12065,7 +12528,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F1",
       "targetPlayerId": null,
@@ -12089,7 +12552,9 @@
         4.75
       ],
       "notes": "viterbi_hit(elim=2583.5s,dt=11.2s,dpx=1)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e21",
@@ -12126,7 +12591,9 @@
         8.17
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e22",
@@ -12163,7 +12630,9 @@
         1.86
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e23",
@@ -12200,7 +12669,9 @@
         8.67
       ],
       "notes": "block_phys(d_end=7,ry=0.57,hold=2,defl=0,stop=1,reb=1,ang=65)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e24",
@@ -12213,7 +12684,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F3",
       "targetPlayerId": null,
@@ -12237,7 +12708,9 @@
         8.67
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e25",
@@ -12274,7 +12747,9 @@
         5.82
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e26",
@@ -12311,7 +12786,9 @@
         2.99
       ],
       "notes": "viterbi_hit(elim=2609.5s,dt=6.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e27",
@@ -12326,7 +12803,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F5",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -12348,7 +12825,9 @@
         6.01
       ],
       "notes": "viterbi_hit(elim=2606.5s,dt=3.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e28",
@@ -12385,7 +12864,9 @@
         8.15
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e29",
@@ -12422,7 +12903,9 @@
         3.9
       ],
       "notes": "viterbi_hit(elim=2619.5s,dt=12.8s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e30",
@@ -12437,7 +12920,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F3",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Miss",
       "isBlock": false,
@@ -12459,7 +12942,9 @@
         0.9
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e31",
@@ -12496,7 +12981,9 @@
         8.52
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
     },
     {
       "id": "wc2026-swe-eng-s11-e32",
@@ -12509,7 +12996,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F5",
       "targetPlayerId": null,
@@ -12533,7 +13020,9 @@
         0.92
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e33",
@@ -12570,7 +13059,9 @@
         0.82
       ],
       "notes": "block_phys(d_end=0,ry=0.75,hold=6,defl=0,stop=0,reb=0,ang=27)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e34",
@@ -12585,7 +13076,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F5",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Hit",
       "isBlock": false,
@@ -12607,7 +13098,9 @@
         1.02
       ],
       "notes": "viterbi_hit(elim=2637.5s,dt=5.6s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e35",
@@ -12644,7 +13137,9 @@
         7.84
       ],
       "notes": "block_phys(d_end=19,ry=0.89,hold=7,defl=0,stop=0,reb=1,ang=173)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e36",
@@ -12681,7 +13176,9 @@
         7.43
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s11-e37",
@@ -12718,7 +13215,9 @@
         0.91
       ],
       "notes": "block_phys(d_end=0,ry=0.47,hold=8,defl=0,stop=1,reb=1,ang=160)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e01",
@@ -12731,7 +13230,7 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Sjoberg",
+      "throwerName": "Sj\u00f6berg",
       "throwerPlayerId": "swe-78-sjoberg",
       "targetName": "ENG-F4",
       "targetPlayerId": null,
@@ -12755,7 +13254,9 @@
         6.42
       ],
       "notes": "viterbi_hit(elim=2699.5s,dt=6.5s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e02",
@@ -12792,7 +13293,9 @@
         8.22
       ],
       "notes": "block_phys(d_end=0,ry=0.55,hold=4,defl=0,stop=1,reb=1,ang=60)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e03",
@@ -12807,7 +13310,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F6",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -12829,7 +13332,9 @@
         6.31
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 4
     },
     {
       "id": "wc2026-swe-eng-s12-e04",
@@ -12866,7 +13371,9 @@
         0.41
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 4
     },
     {
       "id": "wc2026-swe-eng-s12-e05",
@@ -12881,7 +13388,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F5",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Miss",
       "isBlock": false,
@@ -12903,7 +13410,9 @@
         6.88
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 4
     },
     {
       "id": "wc2026-swe-eng-s12-e06",
@@ -12940,7 +13449,9 @@
         0.07
       ],
       "notes": "viterbi_hit(elim=2726.5s,dt=10.5s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 4
     },
     {
       "id": "wc2026-swe-eng-s12-e07",
@@ -12977,7 +13488,9 @@
         4.98
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e08",
@@ -13014,7 +13527,9 @@
         0.7
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e09",
@@ -13051,7 +13566,9 @@
         5.55
       ],
       "notes": "block_phys(d_end=0,ry=0.34,hold=7,defl=0,stop=0,reb=1,ang=12)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e10",
@@ -13088,7 +13605,9 @@
         2.93
       ],
       "notes": "viterbi_catch(t=2767.5s,dt=6.8s,d_end=7)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e11",
@@ -13125,7 +13644,9 @@
         0.57
       ],
       "notes": "viterbi_hit(elim=2770.5s,dt=8.1s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e12",
@@ -13162,7 +13683,9 @@
         0.81
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e13",
@@ -13199,7 +13722,9 @@
         8.1
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e14",
@@ -13236,7 +13761,9 @@
         7.76
       ],
       "notes": "block_phys(d_end=11,ry=0.39,hold=9,defl=0,stop=0,reb=1,ang=170)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e15",
@@ -13273,7 +13800,9 @@
         1.79
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e16",
@@ -13288,7 +13817,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F3",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -13310,7 +13839,9 @@
         6.67
       ],
       "notes": "viterbi_hit(elim=2804.5s,dt=10.2s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e17",
@@ -13325,7 +13856,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F5",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Miss",
       "isBlock": false,
@@ -13347,7 +13878,9 @@
         4.61
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e18",
@@ -13384,7 +13917,9 @@
         4.62
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e19",
@@ -13421,7 +13956,9 @@
         9.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e20",
@@ -13458,7 +13995,9 @@
         3.27
       ],
       "notes": "viterbi_hit(elim=2839.5s,dt=13.4s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e21",
@@ -13495,7 +14034,9 @@
         8.39
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e22",
@@ -13510,7 +14051,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F3",
       "throwerPlayerId": null,
-      "targetName": "Bostrom",
+      "targetName": "Bostr\u00f6m",
       "targetPlayerId": "swe-21-bostrom",
       "result": "Hit",
       "isBlock": false,
@@ -13532,7 +14073,9 @@
         7.82
       ],
       "notes": "viterbi_hit(elim=2834.5s,dt=5.3s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e23",
@@ -13547,7 +14090,7 @@
       "isNearThrow": false,
       "throwerName": "ENG-F3",
       "throwerPlayerId": null,
-      "targetName": "Sjoberg",
+      "targetName": "Sj\u00f6berg",
       "targetPlayerId": "swe-78-sjoberg",
       "result": "Hit",
       "isBlock": false,
@@ -13569,7 +14112,9 @@
         7.12
       ],
       "notes": "viterbi_hit(elim=2853.5s,dt=9.8s,dpx=0)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e24",
@@ -13606,7 +14151,9 @@
         5.65
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e25",
@@ -13643,7 +14190,9 @@
         2.78
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e26",
@@ -13680,7 +14229,9 @@
         6.52
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e27",
@@ -13717,7 +14268,9 @@
         1.57
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e28",
@@ -13754,7 +14307,9 @@
         -0.8
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e29",
@@ -13791,7 +14346,9 @@
         3.24
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e30",
@@ -13828,7 +14385,9 @@
         0.65
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e31",
@@ -13865,7 +14424,9 @@
         1.01
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e32",
@@ -13902,7 +14463,9 @@
         0.65
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e33",
@@ -13939,7 +14502,9 @@
         1.34
       ],
       "notes": "",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     },
     {
       "id": "wc2026-swe-eng-s12-e34",
@@ -13976,7 +14541,9 @@
         0.94
       ],
       "notes": "set_end_hit(alive=1,dpx=16)",
-      "humanVerified": false
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
     }
   ]
 }

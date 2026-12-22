@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:38:58Z",
-  "pipelineVersion": "DodgeballVision v2.3",
+  "generatedAt": "2026-12-22T05:35:18Z",
+  "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
     {
@@ -24,9 +24,253 @@
       "short": "ENG",
       "primaryHex": "#f8fafc",
       "accentHex": "#dc2626"
+    },
+    {
+      "id": "hong-kong",
+      "name": "Hong Kong",
+      "short": "HKG",
+      "primaryHex": "#ef4444",
+      "accentHex": "#ffffff"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "short": "IND",
+      "primaryHex": "#fb923c",
+      "accentHex": "#2563eb"
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "short": "ITA",
+      "primaryHex": "#3b82f6",
+      "accentHex": "#16a34a"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "short": "JPN",
+      "primaryHex": "#e2e8f0",
+      "accentHex": "#1e293b"
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "short": "PUR",
+      "primaryHex": "#38bdf8",
+      "accentHex": "#dc2626"
     }
   ],
   "players": [
+    {
+      "id": "swe-11-lundholm",
+      "name": "Lundholm",
+      "jersey": "11",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-12-modin",
+      "name": "Modin",
+      "jersey": "12",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-16-ohrn",
+      "name": "\u00d6hrn",
+      "jersey": "16",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-17-gady",
+      "name": "Gady",
+      "jersey": "17",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-21-bostrom",
+      "name": "Bostr\u00f6m",
+      "jersey": "21",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-32-bridger",
+      "name": "Bridger",
+      "jersey": "32",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-38-khan",
+      "name": "Khan",
+      "jersey": "38",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-50-johansson",
+      "name": "Johansson",
+      "jersey": "50",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-52-chegini",
+      "name": "Chegini",
+      "jersey": "52",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's"
+      ]
+    },
+    {
+      "id": "swe-60-killander",
+      "name": "Killander",
+      "jersey": "60",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-66-rollfelt",
+      "name": "Rollfelt",
+      "jersey": "66",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-70-johansson",
+      "name": "Johansson",
+      "jersey": "70",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's"
+      ]
+    },
+    {
+      "id": "swe-71-aberg",
+      "name": "\u00c5berg",
+      "jersey": "71",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-72-eriksson",
+      "name": "Eriksson",
+      "jersey": "72",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's"
+      ]
+    },
+    {
+      "id": "swe-78-sjoberg",
+      "name": "Sj\u00f6berg",
+      "jersey": "78",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-86-uggla",
+      "name": "Uggla",
+      "jersey": "86",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-87-wiechel",
+      "name": "Wiechel",
+      "jersey": "87",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-88-wardrop",
+      "name": "Wardrop",
+      "jersey": "88",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-89-hammarstrom",
+      "name": "Hammarstr\u00f6m",
+      "jersey": "89",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-94-lindskog",
+      "name": "Lindskog",
+      "jersey": "94",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-95-lundgren",
+      "name": "Lundgren",
+      "jersey": "95",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Women's",
+        "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-96-olsson",
+      "name": "Olsson",
+      "jersey": "96",
+      "teamId": "sweden",
+      "divisions": [
+        "Foam Men's",
+        "Foam Mixed"
+      ]
+    },
     {
       "id": "eng-2-skinner",
       "name": "Skinner",
@@ -58,12 +302,6 @@
       "teamId": "england"
     },
     {
-      "id": "eng-34-eng-34",
-      "name": "ENG-34",
-      "jersey": "34",
-      "teamId": "england"
-    },
-    {
       "id": "eng-42-wiehl",
       "name": "Wiehl",
       "jersey": "42",
@@ -76,58 +314,76 @@
       "teamId": "england"
     },
     {
-      "id": "swe-12-modin",
-      "name": "Modin",
-      "jersey": "12",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f1",
+      "name": "JAP-F1",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-21-bostrom",
-      "name": "Bostrom",
-      "jersey": "21",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f2",
+      "name": "JAP-F2",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-32-bridger",
-      "name": "Bridger",
-      "jersey": "32",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f3",
+      "name": "JAP-F3",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-38-khan",
-      "name": "Khan",
-      "jersey": "38",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f4",
+      "name": "JAP-F4",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-50-johansson",
-      "name": "Johansson",
-      "jersey": "50",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f5",
+      "name": "JAP-F5",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-78-sjoberg",
-      "name": "Sjoberg",
-      "jersey": "78",
-      "teamId": "sweden"
+      "id": "jap-00-jap-f6",
+      "name": "JAP-F6",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-87-wiechel",
-      "name": "Wiechel",
-      "jersey": "87",
-      "teamId": "sweden"
+      "id": "jap-00-jap-n1",
+      "name": "JAP-N1",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-89-hammarstrom",
-      "name": "Hammarstrom",
-      "jersey": "89",
-      "teamId": "sweden"
+      "id": "jap-00-jap-n2",
+      "name": "JAP-N2",
+      "jersey": "",
+      "teamId": "japan"
     },
     {
-      "id": "swe-96-olsson",
-      "name": "Olsson",
-      "jersey": "96",
-      "teamId": "sweden"
+      "id": "jap-00-jap-n3",
+      "name": "JAP-N3",
+      "jersey": "",
+      "teamId": "japan"
+    },
+    {
+      "id": "jap-00-jap-n4",
+      "name": "JAP-N4",
+      "jersey": "",
+      "teamId": "japan"
+    },
+    {
+      "id": "jap-00-jap-n5",
+      "name": "JAP-N5",
+      "jersey": "",
+      "teamId": "japan"
+    },
+    {
+      "id": "jap-00-jap-n6",
+      "name": "JAP-N6",
+      "jersey": "",
+      "teamId": "japan"
     }
   ],
   "matches": [
@@ -137,11 +393,19 @@
       "title": "Sweden vs. England",
       "division": "Foam Men",
       "date": "2026-12-07",
-      "venue": "Court 2 \u2014 Union Hall, Bangkok",
+      "venue": "Ct 2 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 2",
+      "reviewStatus": "verified",
+      "officialResult": "L",
+      "officialScore": "6\u20137",
       "teamAId": "sweden",
       "teamBId": "england",
       "setsCount": 11,
       "totalThrows": 298,
+      "viterbiMatched": 59,
+      "viterbiTotal": 78,
+      "sweNearOcrCoverage": 1.0,
+      "swedenBallShare": 0.536,
       "teamTotals": {
         "sweden": {
           "throws": 140,
@@ -160,8 +424,9 @@
           "hitRate": 0.259
         }
       },
-      "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England",
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England%2011:30%20-%2012:40",
       "dataFile": "/data/matches/wc2026-swe-eng.json",
+      "queueFile": "/data/queues/wc2026-swe-eng.json",
       "validation": {
         "sets": [
           1,
@@ -174,6 +439,252 @@
         "set5ThrowF1": 0.95,
         "set5ThrowerIdAcc": 1.0
       }
+    },
+    {
+      "id": "wc2026-foam-women-eng",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. England",
+      "division": "Foam Women",
+      "date": "2026-12-07",
+      "venue": "Ct 1 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 1",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "6\u20138",
+      "teamAId": "sweden",
+      "teamBId": "england",
+      "setsCount": 13,
+      "totalThrows": 246,
+      "viterbiMatched": 28,
+      "viterbiTotal": 69,
+      "sweNearOcrCoverage": 1.0,
+      "swedenBallShare": 0.524,
+      "teamTotals": {
+        "sweden": {
+          "throws": 120,
+          "hits": 11,
+          "blocksMade": 11,
+          "catchesMade": 4,
+          "misses": 85,
+          "hitRate": 0.092
+        },
+        "england": {
+          "throws": 126,
+          "hits": 14,
+          "blocksMade": 20,
+          "catchesMade": 4,
+          "misses": 97,
+          "hitRate": 0.111
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=England%20vs%20Sweden%20[Foam%20Women]",
+      "dataFile": "/data/matches/wc2026-foam-women-eng.json",
+      "queueFile": "/data/queues/wc2026-foam-women-eng.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-hkg",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Hong Kong",
+      "division": "Foam Mixed",
+      "date": "2026-12-08",
+      "venue": "Ct 2 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 2",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "4\u20139",
+      "teamAId": "sweden",
+      "teamBId": "hong-kong",
+      "setsCount": 13,
+      "totalThrows": 346,
+      "viterbiMatched": 52,
+      "viterbiTotal": 67,
+      "sweNearOcrCoverage": 0.833,
+      "swedenBallShare": 0.396,
+      "teamTotals": {
+        "sweden": {
+          "throws": 176,
+          "hits": 18,
+          "blocksMade": 14,
+          "catchesMade": 2,
+          "misses": 129,
+          "hitRate": 0.102
+        },
+        "hong-kong": {
+          "throws": 170,
+          "hits": 35,
+          "blocksMade": 23,
+          "catchesMade": 7,
+          "misses": 120,
+          "hitRate": 0.206
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Hong%20Kong%20vs%20Sweden%20[Foam%20Mixed]",
+      "dataFile": "/data/matches/wc2026-foam-mixed-hkg.json",
+      "queueFile": "/data/queues/wc2026-foam-mixed-hkg.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-ind",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. India",
+      "division": "Foam Mixed",
+      "date": "2026-12-08",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "auto-draft",
+      "officialResult": "W",
+      "officialScore": "13\u20131",
+      "teamAId": "sweden",
+      "teamBId": "india",
+      "setsCount": 14,
+      "totalThrows": 175,
+      "viterbiMatched": 20,
+      "viterbiTotal": 107,
+      "sweNearOcrCoverage": 0.896,
+      "swedenBallShare": 0.532,
+      "teamTotals": {
+        "sweden": {
+          "throws": 84,
+          "hits": 12,
+          "blocksMade": 10,
+          "catchesMade": 3,
+          "misses": 64,
+          "hitRate": 0.143
+        },
+        "india": {
+          "throws": 91,
+          "hits": 10,
+          "blocksMade": 7,
+          "catchesMade": 1,
+          "misses": 70,
+          "hitRate": 0.11
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=India%20vs%20Sweden%20[Foam%20Mixed]",
+      "dataFile": "/data/matches/wc2026-foam-mixed-ind.json",
+      "queueFile": "/data/queues/wc2026-foam-mixed-ind.json"
+    },
+    {
+      "id": "wc2026-foam-women-ita",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Italy",
+      "division": "Foam Women",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "7\u20138",
+      "teamAId": "sweden",
+      "teamBId": "italy",
+      "setsCount": 13,
+      "totalThrows": 319,
+      "viterbiMatched": 33,
+      "viterbiTotal": 74,
+      "sweNearOcrCoverage": 0.972,
+      "swedenBallShare": 0.455,
+      "teamTotals": {
+        "sweden": {
+          "throws": 186,
+          "hits": 13,
+          "blocksMade": 22,
+          "catchesMade": 8,
+          "misses": 141,
+          "hitRate": 0.07
+        },
+        "italy": {
+          "throws": 133,
+          "hits": 16,
+          "blocksMade": 27,
+          "catchesMade": 8,
+          "misses": 90,
+          "hitRate": 0.12
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Italy%20vs%20Sweden%20[Foam%20Women]",
+      "dataFile": "/data/matches/wc2026-foam-women-ita.json",
+      "queueFile": "/data/queues/wc2026-foam-women-ita.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-jpn",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Japan",
+      "division": "Foam Mixed",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "5\u20137",
+      "teamAId": "sweden",
+      "teamBId": "japan",
+      "setsCount": 11,
+      "totalThrows": 270,
+      "viterbiMatched": 20,
+      "viterbiTotal": 53,
+      "sweNearOcrCoverage": 0.833,
+      "swedenBallShare": 0.46,
+      "teamTotals": {
+        "sweden": {
+          "throws": 151,
+          "hits": 5,
+          "blocksMade": 15,
+          "catchesMade": 3,
+          "misses": 112,
+          "hitRate": 0.033
+        },
+        "japan": {
+          "throws": 119,
+          "hits": 10,
+          "blocksMade": 29,
+          "catchesMade": 12,
+          "misses": 94,
+          "hitRate": 0.084
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Japan%20vs%20Sweden%20[Foam%20Mixed]",
+      "dataFile": "/data/matches/wc2026-foam-mixed-jpn.json",
+      "queueFile": "/data/queues/wc2026-foam-mixed-jpn.json"
+    },
+    {
+      "id": "wc2026-foam-men-pur",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Puerto Rico",
+      "division": "Foam Men",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "auto-draft",
+      "officialResult": "W",
+      "officialScore": "11\u20133",
+      "teamAId": "sweden",
+      "teamBId": "puerto-rico",
+      "setsCount": 14,
+      "totalThrows": 251,
+      "viterbiMatched": 25,
+      "viterbiTotal": 78,
+      "sweNearOcrCoverage": 0.861,
+      "swedenBallShare": 0.457,
+      "teamTotals": {
+        "sweden": {
+          "throws": 115,
+          "hits": 13,
+          "blocksMade": 17,
+          "catchesMade": 9,
+          "misses": 79,
+          "hitRate": 0.113
+        },
+        "puerto-rico": {
+          "throws": 136,
+          "hits": 13,
+          "blocksMade": 21,
+          "catchesMade": 4,
+          "misses": 102,
+          "hitRate": 0.096
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Puerto%20Rico%20vs%20Sweden%20[Foam%20Men]",
+      "dataFile": "/data/matches/wc2026-foam-men-pur.json",
+      "queueFile": "/data/queues/wc2026-foam-men-pur.json"
     }
   ]
 }

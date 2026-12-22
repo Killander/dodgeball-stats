@@ -13,6 +13,18 @@
   }
 }
 
+/* Native <dialog> modal scroll-lock and backdrop rules (modern-web-guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(2 6 23 / 0.78);
+  backdrop-filter: blur(4px);
+}
+
 /* Visually hidden live status announcements (never display: none) */
 .sr-status {
   position: absolute;

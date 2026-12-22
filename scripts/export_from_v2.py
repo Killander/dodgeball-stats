@@ -1,4 +1,10 @@
-"""Export DodgeballVision v2.3 match outputs into canonical static JSON for the web showcase.
+"""Export all 7 WDBF WC 2026 Bangkok Tier A Foam matches + Review Queues into static JSON.
+
+Reads DodgeballVision outputs via `wc2026_tier_a_foam_manifest.json`, merges verified
+Sweden players across divisions under canonical IDs (`swe-<jersey>-<surname>`), pulls
+per-set `winner_team` and `sweden_ball_share` from `wc2026_sweden.sqlite`, flags
+synchronized multi-ball throws (`<= 0.7 s`), and copies per-match `review_queue.json`
+files into `public/data/queues/<matchId>.json`.
 
 Usage:
   /home/ckillander/Projects/Dodgeball/DodgeballVision/ai_venv/bin/python scripts/export_from_v2.py
@@ -8,7 +14,9 @@ from __future__ import annotations
 import bisect
 import json
 import re
+import sqlite3
 import sys
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -18,23 +26,41 @@ from court import CourtGeometry  # noqa: E402
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_DIR / "public" / "data"
+MANIFEST_PATH = V2_DIR / "configs" / "wc2026_tier_a_foam_manifest.json"
+ROSTERS_WC2026 = V2_DIR / "configs" / "wc2026_sweden_rosters.json"
+SQLITE_PATH = V2_DIR / "outputs" / "canonical" / "wc2026_sweden.sqlite"
+
+TEAM_STYLES = {
+    "sweden": {"name": "Sweden", "short": "SWE", "primaryHex": "#facc15", "accentHex": "#005293"},
+    "england": {"name": "England", "short": "ENG", "primaryHex": "#f8fafc", "accentHex": "#dc2626"},
+    "hong-kong": {"name": "Hong Kong", "short": "HKG", "primaryHex": "#ef4444", "accentHex": "#ffffff"},
+    "india": {"name": "India", "short": "IND", "primaryHex": "#fb923c", "accentHex": "#2563eb"},
+    "italy": {"name": "Italy", "short": "ITA", "primaryHex": "#3b82f6", "accentHex": "#16a34a"},
+    "japan": {"name": "Japan", "short": "JPN", "primaryHex": "#e2e8f0", "accentHex": "#1e293b"},
+    "puerto-rico": {"name": "Puerto Rico", "short": "PUR", "primaryHex": "#38bdf8", "accentHex": "#dc2626"},
+}
+
+PLACEHOLDER_PREFIXES = ("SWE-", "ENG-", "HKG-", "IND-", "ITA-", "JPN-", "PUR-", "HON-", "PUE-", "RED-", "TEAL-", "UNKNOWN")
 
 
 def slugify(text: str) -> str:
     s = text.lower().strip()
-    s = s.replace("ö", "o").replace("ä", "a").replace("å", "a").replace("'", "")
-    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-    return s
+    s = s.replace("ö", "o").replace("ä", "a").replace("å", "a").replace("é", "e").replace("'", "")
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def is_placeholder(name: str) -> bool:
+    nm = str(name or "").strip().upper()
+    return (not nm) or nm.startswith(PLACEHOLDER_PREFIXES)
 
 
 def canonical_player_id(team_id: str, jersey: str, name: str) -> str:
     prefix = team_id[:3]
-    j = jersey.strip() if jersey else "00"
+    j = str(jersey).strip() if str(jersey).strip() else "00"
     return f"{prefix}-{j}-{slugify(name)}"
 
 
 def build_player_pos_lookup(players_json: dict) -> dict[str, tuple[list[float], list[tuple[float, float]]]]:
-    """Build sorted (times, [(x_m, y_m)]) arrays per track pid for O(log N) ground-plane lookup."""
     lookup: dict[str, tuple[list[float], list[tuple[float, float]]]] = {}
     for pid, pdata in players_json.get("players", {}).items():
         hist = pdata.get("history", [])
@@ -82,11 +108,9 @@ def build_momentum_timeline(
     team_a_name: str,
     team_b_name: str,
 ) -> list[dict]:
-    """Build a clean (teamA, teamB) active-player step series across the set."""
     start_s = float(set_info["start_sec"])
     end_s = float(set_info["end_sec"])
     near_name = set_info["near_team"]
-    far_name = set_info["far_team"]
 
     transitions: list[tuple[float, str, int, int]] = []
     state_re = re.compile(r"\((\d+),(\d+)\)->\((\d+),(\d+)\)")
@@ -109,9 +133,8 @@ def build_momentum_timeline(
         tb = nr if near_name == team_b_name else nf
         transitions.append((float(c["time_sec"]), "Catch", ta, tb))
 
-    # Also capture set-ending final Hit (1 -> 0) if present in events
     for ev in events:
-        if "set_end_hit" in ev.get("notes", ""):
+        if "set_end_hit" in str(ev.get("notes", "")):
             t_ev = float(ev["end_t"])
             last_a = transitions[-1][2] if transitions else 6
             last_b = transitions[-1][3] if transitions else 6
@@ -141,12 +164,10 @@ def compute_player_stints_for_side(
     team_name: str,
     slot_to_player: dict[str, dict],
 ) -> dict[str, dict]:
-    """Compute accurate active Time on Court and survival metrics for one side ('N' or 'F')."""
     rush_t = float(set_info["rush_sec"])
     end_t = float(set_info["end_sec"])
     dur = max(1.0, end_t - rush_t)
 
-    # Catch times by this team (allowing an eliminated teammate to re-enter)
     catch_times = [
         float(e["time_sec"]) - rush_t
         for e in ed["events"]
@@ -158,7 +179,7 @@ def compute_player_stints_for_side(
 
     set_end_victim = None
     for e in ed["events"]:
-        if "set_end_hit" in e.get("notes", "") and e.get("team") != team_name:
+        if "set_end_hit" in str(e.get("notes", "")) and e.get("team") != team_name:
             set_end_victim = e.get("target_id")
 
     out: dict[str, dict] = {}
@@ -186,7 +207,6 @@ def compute_player_stints_for_side(
         if cur is not None:
             raw.append([max(0.0, cur), min(dur, last_t)])
 
-        # Merge brief <= 8s tracker blinks (e.g. player momentarily occluded behind teammate/baseline)
         merged: list[list[float]] = []
         for a, b in raw:
             if merged and (a - merged[-1][1]) <= 8.0:
@@ -194,16 +214,10 @@ def compute_player_stints_for_side(
             else:
                 merged.append([a, b])
 
-        throws_rel = [
-            float(e["time_sec"]) - rush_t
-            for e in ed["events"]
-            if e.get("thrower_id") == pid
-        ]
-
+        throws_rel = [float(e["time_sec"]) - rush_t for e in ed["events"] if e.get("thrower_id") == pid]
         valid: list[list[float]] = []
         for idx, (a, b) in enumerate(merged):
             if idx == 0:
-                # Opening stint always starts at rush (t=0)
                 valid.append([0.0, b])
             else:
                 has_catch = any(0.0 <= (a - ct) <= 28.0 for ct in catch_times)
@@ -211,7 +225,6 @@ def compute_player_stints_for_side(
                 if has_catch or has_throw:
                     valid.append([a, b])
 
-        # If a player threw after their last tracked 'in' frame, extend to cover that throw
         if valid and throws_rel:
             max_th = max(throws_rel)
             if max_th > valid[-1][1]:
@@ -231,315 +244,532 @@ def compute_player_stints_for_side(
     return out
 
 
-def export_bangkok_swe_eng() -> None:
-    out_v2 = V2_DIR / "outputs" / "bangkok_swe_eng"
-    sets_cfg = json.loads((V2_DIR / "configs" / "bangkok_swe_eng_sets.json").read_text())
-    rosters_cfg = json.loads((V2_DIR / "configs" / "bangkok_rosters.json").read_text())
-    court = CourtGeometry.from_json(V2_DIR / "configs" / "bangkok_court2.json")
+def annotate_multi_ball_sync(events: list[dict], window_sec: float = 0.7) -> None:
+    by_set_team: dict[tuple[int, str], list[dict]] = defaultdict(list)
+    for ev in events:
+        by_set_team[(ev["setNum"], ev["teamId"])].append(ev)
 
-    overrides_path = out_v2 / "review_overrides.json"
-    overrides = json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
-    far_lineups_cfg: dict[str, list[dict]] = overrides.get("set_far_lineups", {})
-    near_lineups_override: dict[str, list[dict]] = overrides.get("set_near_lineups", {})
-    event_overrides: dict[str, dict] = overrides.get("event_overrides", {})
-    added_events_by_set: dict[str, list[dict]] = overrides.get("added_events_by_set", {})
+    for grp in by_set_team.values():
+        grp.sort(key=lambda e: e["timeSec"])
+        n = len(grp)
+        i = 0
+        while i < n:
+            j = i
+            while j + 1 < n and (grp[j + 1]["timeSec"] - grp[j]["timeSec"]) <= window_sec:
+                j += 1
+            size = j - i + 1
+            for k in range(i, j + 1):
+                grp[k]["isMultiBallSync"] = size >= 2
+                grp[k]["multiBallGroupSize"] = size
+            i = j + 1
 
-    match_id = "wc2026-swe-eng"
-    team_name_to_id = {"Sweden": "sweden", "England": "england"}
 
-    # Build canonical player registry from full rosters + verified near/far lineups
-    players_by_key: dict[tuple[str, str], dict] = {}  # (team_id, name_lower) -> player dict
-
-    def register_player(tid: str, name: str, jersey: str = "") -> dict:
-        key = (tid, name.lower())
-        if key not in players_by_key:
-            pid = canonical_player_id(tid, jersey, name)
-            players_by_key[key] = {
-                "id": pid,
-                "name": name,
-                "jersey": jersey,
-                "teamId": tid,
-            }
-        elif jersey and not players_by_key[key]["jersey"]:
-            players_by_key[key]["jersey"] = jersey
-        return players_by_key[key]
-
-    # Seed jersey lookup from official team rosters in bangkok_rosters.json
-    roster_jersey_lookup: dict[tuple[str, str], str] = {}
-    for tname, tid in team_name_to_id.items():
-        for entry in rosters_cfg.get("rosters", {}).get(tname, []):
-            if isinstance(entry, dict) and entry.get("name"):
-                roster_jersey_lookup[(tid, entry["name"].lower())] = str(entry.get("jersey", ""))
-
-    for s in sets_cfg:
-        sn = str(s["set_num"])
-        near_tid = team_name_to_id[s["near_team"]]
-        far_tid = team_name_to_id[s["far_team"]]
-        near_src = near_lineups_override.get(sn) or rosters_cfg["set_near_lineups"].get(sn, [])
-        for p in near_src:
-            if p.get("name"):
-                j = p.get("jersey") or roster_jersey_lookup.get((near_tid, p["name"].lower()), "")
-                register_player(near_tid, p["name"], str(j))
-        for p in far_lineups_cfg.get(sn, []):
-            if p.get("name") and not str(p["name"]).upper().startswith(("SWE-F", "ENG-F", "UNKNOWN")):
-                j = p.get("jersey") or roster_jersey_lookup.get((far_tid, p["name"].lower()), "")
-                register_player(far_tid, p["name"], str(j))
-
-    exported_sets = []
-    exported_events = []
-    team_totals = {
-        "sweden": {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
-        "england": {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
-    }
-
-    for s in sets_cfg:
-        sn = int(s["set_num"])
-        sn_key = str(sn)
-        ed = json.loads((out_v2 / f"set{sn:02d}_events.json").read_text())
-        players_path = out_v2 / f"set{sn:02d}_players.json"
-        players_json = json.loads(players_path.read_text()) if players_path.exists() else {}
-        pos_lookup = build_player_pos_lookup(players_json) if players_json else {}
-
-        near_id = team_name_to_id[s["near_team"]]
-        far_id = team_name_to_id[s["far_team"]]
-        start_s = float(s["start_sec"])
-
-        # Near lineup (slot N1..N6 -> canonical player)
-        near_src = near_lineups_override.get(sn_key) or rosters_cfg["set_near_lineups"].get(sn_key, [])
-        near_lineup = []
-        near_slot_map: dict[str, dict] = {}
-        for idx_p, p in enumerate(near_src, 1):
-            pobj = players_by_key[(near_id, p["name"].lower())]
-            slot = p.get("slot") or f"N{idx_p}"
-            near_slot_map[slot] = pobj
-            near_lineup.append({"playerId": pobj["id"], "name": pobj["name"], "jersey": pobj["jersey"], "slot": slot})
-        # Also match by player name from setXX_players.json in case slot order differs
-        for pid, pdata in players_json.get("players", {}).items():
-            if pid.startswith("N"):
-                pobj = players_by_key.get((near_id, str(pdata.get("name", "")).lower()))
-                if pobj:
-                    near_slot_map[pid] = pobj
-
-        # Optional verified Far lineup (slot F1..F6 -> canonical player)
-        far_lineup = []
-        far_slot_map: dict[str, dict] = {}
-        for idx_p, p in enumerate(far_lineups_cfg.get(sn_key, []), 1):
-            nm = (p.get("name") or "").strip()
-            if not nm or nm.upper().startswith(("SWE-F", "ENG-F", "UNKNOWN")):
-                continue
-            pobj = players_by_key.get((far_id, nm.lower()))
-            if not pobj:
-                continue
-            slot = p.get("slot") or f"F{idx_p}"
-            far_slot_map[slot] = pobj
-            far_lineup.append({"playerId": pobj["id"], "name": pobj["name"], "jersey": pobj["jersey"], "slot": slot})
-
-        # Merge events + optional human-reviewed additions & overrides
-        set_events_raw = list(ed["events"]) + list(added_events_by_set.get(sn_key, []))
-        set_team_counts = {
-            "sweden": {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
-            "england": {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
+def load_sqlite_meta() -> tuple[dict, dict, dict]:
+    """Return (matches_meta, sets_winner, sets_ball_share) keyed by manifest match_id."""
+    matches_meta: dict[str, dict] = {}
+    sets_winner: dict[tuple[str, int], str] = {}
+    sets_ball_share: dict[tuple[str, int], float] = {}
+    if not SQLITE_PATH.exists():
+        return matches_meta, sets_winner, sets_ball_share
+    conn = sqlite3.connect(str(SQLITE_PATH))
+    cur = conn.cursor()
+    for mid, court_s, date_s, off_res, off_score in cur.execute(
+        "SELECT match_id, court, date, official_result, official_score FROM matches"
+    ):
+        matches_meta[mid] = {
+            "court": court_s or "Ct ?",
+            "date": date_s or "2026-12-07",
+            "officialResult": off_res or "",
+            "officialScore": off_score or "",
         }
+    for mid, sn, winner in cur.execute("SELECT match_id, set_num, winner_team FROM sets"):
+        if winner:
+            sets_winner[(mid, int(sn))] = winner
+    for mid, sn, bshare in cur.execute(
+        "SELECT match_id, set_num, ROUND(AVG(sweden_ball_share), 3) FROM court_samples GROUP BY match_id, set_num"
+    ):
+        if bshare is not None:
+            sets_ball_share[(mid, int(sn))] = float(bshare)
+    conn.close()
+    return matches_meta, sets_winner, sets_ball_share
 
-        for idx, ev in enumerate(set_events_raw, 1):
-            ev_id = f"{match_id}-s{sn:02d}-e{idx:02d}"
-            ov = event_overrides.get(ev_id, {})
-            if ov.get("delete"):
+
+def export_all_matches() -> None:
+    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    wc_rosters = json.loads(ROSTERS_WC2026.read_text(encoding="utf-8"))
+    sqlite_matches, sqlite_winners, sqlite_ball_shares = load_sqlite_meta()
+
+    # Build canonical Sweden jersey -> canonical player record across ALL Foam divisions
+    swe_by_jersey: dict[str, dict] = {}
+    swe_surname_to_jersey: dict[str, str] = {"browall": "94", "lindskog": "94"}
+    for div_id in ("foam-men", "foam-women", "foam-mixed"):
+        div_info = wc_rosters.get("divisions", {}).get(div_id, {})
+        for p in div_info.get("players", []):
+            j = str(int(p["jersey"])) if str(p["jersey"]).isdigit() else str(p["jersey"]).strip()
+            sname = str(p["surname"])
+            sname_ascii = str(p.get("surname_ascii", sname))
+            if j not in swe_by_jersey:
+                swe_by_jersey[j] = {
+                    "id": canonical_player_id("sweden", j, sname),
+                    "name": sname,
+                    "jersey": j,
+                    "teamId": "sweden",
+                    "divisions": [div_info["division_label"].replace("Foam / ", "Foam ")],
+                }
+            else:
+                lbl = div_info["division_label"].replace("Foam / ", "Foam ")
+                if lbl not in swe_by_jersey[j]["divisions"]:
+                    swe_by_jersey[j]["divisions"].append(lbl)
+            swe_surname_to_jersey[sname.lower()] = j
+            swe_surname_to_jersey[sname_ascii.lower()] = j
+
+    # Global verified players catalog (zero placeholder IDs!)
+    catalog_players: dict[str, dict] = {p["id"]: p for p in swe_by_jersey.values()}
+    used_teams: set[str] = set()
+    catalog_matches: list[dict] = []
+
+    (DATA_DIR / "matches").mkdir(parents=True, exist_ok=True)
+    (DATA_DIR / "queues").mkdir(parents=True, exist_ok=True)
+
+    tot_sets_all = 0
+    tot_events_all = 0
+
+    for entry in manifest:
+        manifest_mid = entry["match_id"]
+        # Preserve legacy URL/GCS folder for verified Sweden vs England baseline
+        web_mid = entry.get("legacy_ev_prefix", manifest_mid)
+        is_verified = entry.get("status") == "done_v2.3"
+        review_status = "verified" if is_verified else "auto-draft"
+
+        out_dir = Path(entry["outputs_dir"])
+        sets_cfg = json.loads(Path(entry["sets_json"]).read_text(encoding="utf-8"))
+        court = CourtGeometry.from_json(entry["court_json"])
+        rosters_cfg = (
+            json.loads(Path(entry["rosters_json"]).read_text(encoding="utf-8"))
+            if entry.get("rosters_json") and Path(entry["rosters_json"]).exists()
+            else {}
+        )
+
+        team_a_name = entry["team_a"]
+        team_b_name = entry["team_b"]
+        team_a_id = slugify(team_a_name)
+        team_b_id = slugify(team_b_name)
+        used_teams.add(team_a_id)
+        used_teams.add(team_b_id)
+        team_name_to_id = {team_a_name: team_a_id, team_b_name: team_b_id}
+
+        overrides_path = out_dir / "review_overrides.json"
+        overrides = json.loads(overrides_path.read_text(encoding="utf-8")) if overrides_path.exists() else {}
+        far_lineups_cfg: dict[str, list[dict]] = overrides.get("set_far_lineups", {})
+        near_lineups_override: dict[str, list[dict]] = overrides.get("set_near_lineups", {})
+        event_overrides: dict[str, dict] = overrides.get("event_overrides", {})
+        added_events_by_set: dict[str, list[dict]] = overrides.get("added_events_by_set", {})
+
+        # Resolve per-match player lookup (Sweden merges globally by jersey; opponents stay scoped)
+        match_players_by_key: dict[tuple[str, str], dict] = {}
+        div_id = entry["division"]
+        div_swe_by_surname: dict[str, dict] = {}
+        for p in wc_rosters.get("divisions", {}).get(div_id, {}).get("players", []):
+            j = str(int(p["jersey"])) if str(p["jersey"]).isdigit() else str(p["jersey"]).strip()
+            pobj = swe_by_jersey[j]
+            div_swe_by_surname[p["surname"].lower()] = pobj
+            div_swe_by_surname[p.get("surname_ascii", p["surname"]).lower()] = pobj
+            match_players_by_key[("sweden", p["surname"].lower())] = pobj
+            match_players_by_key[("sweden", p.get("surname_ascii", p["surname"]).lower())] = pobj
+            if j == "94":
+                div_swe_by_surname["browall"] = pobj
+                match_players_by_key[("sweden", "browall")] = pobj
+
+        opp_jersey_lookup: dict[str, str] = {}
+        for r_item in rosters_cfg.get("rosters", {}).get(team_b_name, []):
+            if isinstance(r_item, dict) and r_item.get("name"):
+                opp_jersey_lookup[r_item["name"].lower()] = str(r_item.get("jersey", ""))
+
+        def resolve_verified_player(tid: str, name: str, jersey: str = "") -> dict | None:
+            nm = str(name or "").strip()
+            if is_placeholder(nm):
+                return None
+            j_clean = str(int(jersey)) if str(jersey).strip().isdigit() else str(jersey).strip()
+            if tid == "sweden":
+                if j_clean and j_clean in swe_by_jersey:
+                    return swe_by_jersey[j_clean]
+                nm_lc = nm.lower()
+                if nm_lc in div_swe_by_surname:
+                    return div_swe_by_surname[nm_lc]
+                if nm_lc in swe_surname_to_jersey:
+                    return swe_by_jersey[swe_surname_to_jersey[nm_lc]]
+                # Match surname token for full names
+                for tok in nm_lc.split():
+                    if tok in div_swe_by_surname:
+                        return div_swe_by_surname[tok]
+                return None
+            # Opponent player (only add verified/named opponents)
+            key = (tid, nm.lower())
+            if key not in match_players_by_key:
+                j_use = j_clean or opp_jersey_lookup.get(nm.lower(), "")
+                pid = canonical_player_id(tid, j_use, nm)
+                pobj = {"id": pid, "name": nm, "jersey": j_use, "teamId": tid}
+                match_players_by_key[key] = pobj
+                catalog_players[pid] = pobj
+            return match_players_by_key[key]
+
+        exported_sets = []
+        exported_events = []
+        team_totals = {
+            team_a_id: {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
+            team_b_id: {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
+        }
+        v_matched_tot = 0
+        v_total_tot = 0
+        swe_near_total = 0
+        swe_near_named = 0
+        set_ball_shares: list[float] = []
+
+        for s in sets_cfg:
+            sn = int(s["set_num"])
+            sn_key = str(sn)
+            ev_path = out_dir / f"set{sn:02d}_events.json"
+            if not ev_path.exists():
                 continue
+            ed = json.loads(ev_path.read_text(encoding="utf-8"))
+            players_path = out_dir / f"set{sn:02d}_players.json"
+            players_json = json.loads(players_path.read_text(encoding="utf-8")) if players_path.exists() else {}
+            pos_lookup = build_player_pos_lookup(players_json) if players_json else {}
 
-            att_id = team_name_to_id[ov.get("team", ev["team"])]
-            def_id = "england" if att_id == "sweden" else "sweden"
-            is_near_throw = (att_id == near_id)
+            near_id = team_name_to_id[s["near_team"]]
+            far_id = team_name_to_id[s["far_team"]]
+            start_s = float(s["start_sec"])
 
-            thrower_name = ov.get("thrower", ev["thrower"])
-            target_name = ov.get("target", ev.get("target") or "")
-            thrower_slot = ev.get("thrower_id")
-            target_slot = ev.get("target_id")
-
-            # Resolve canonical thrower ID (near OCR OR verified far slot OR explicit override name)
-            thrower_pid = None
-            pobj = players_by_key.get((att_id, str(thrower_name).lower()))
-            if pobj:
-                thrower_pid = pobj["id"]
-                thrower_name = pobj["name"]
-            elif not is_near_throw and thrower_slot in far_slot_map:
-                pobj = far_slot_map[thrower_slot]
-                thrower_pid = pobj["id"]
-                thrower_name = pobj["name"]
-
-            # Resolve canonical target ID
-            target_pid = None
-            pobj_t = players_by_key.get((def_id, str(target_name).lower()))
-            if pobj_t:
-                target_pid = pobj_t["id"]
-                target_name = pobj_t["name"]
-            elif is_near_throw and target_slot in far_slot_map:
-                pobj_t = far_slot_map[target_slot]
-                target_pid = pobj_t["id"]
-                target_name = pobj_t["name"]
-
-            # Ground-plane court coordinates: prefer tracked player foot homography (zero 3D height parallax)
-            t_sec = float(ev["time_sec"])
-            end_t = float(ev.get("end_t", t_sec + 0.4))
-            res_str = ov.get("result", ev.get("result", "Miss"))
-            is_block = bool(ov.get("isBlock", ev.get("is_block", res_str == "Block")))
-
-            s_ground = lookup_player_ground_m(pos_lookup, thrower_slot, t_sec)
-            if s_ground is not None:
-                sx_m, sy_m = s_ground
-            elif "start_px" in ev:
-                sx_m, sy_m = court.px1080_to_m(float(ev["start_px"][0]), float(ev["start_px"][1]))
+            # Near lineup
+            near_slot_map: dict[str, dict] = {}
+            near_lineup = []
+            near_ov_src = near_lineups_override.get(sn_key) or rosters_cfg.get("set_near_lineups", {}).get(sn_key, [])
+            if near_ov_src:
+                for idx_p, p in enumerate(near_ov_src, 1):
+                    pobj = resolve_verified_player(near_id, p.get("name", ""), str(p.get("jersey", "")))
+                    slot = p.get("slot") or f"N{idx_p}"
+                    if pobj:
+                        near_slot_map[slot] = pobj
+                        near_lineup.append({"playerId": pobj["id"], "name": pobj["name"], "jersey": pobj["jersey"], "slot": slot})
             else:
-                sx_m, sy_m = (14.0 if is_near_throw else 4.0), 4.5
+                for pid in sorted(k for k in players_json.get("players", {}) if k.startswith("N")):
+                    pdata = players_json["players"][pid]
+                    pobj = resolve_verified_player(near_id, pdata.get("name", ""), str(pdata.get("jersey", "")))
+                    if pobj:
+                        near_slot_map[pid] = pobj
+                        near_lineup.append({"playerId": pobj["id"], "name": pobj["name"], "jersey": pobj["jersey"], "slot": pid})
+                    else:
+                        near_lineup.append({"playerId": "", "name": pdata.get("name", pid), "jersey": "", "slot": pid})
 
-            use_target_ground = (
-                res_str in ("Hit", "Block", "Catch")
-                or float(ev.get("target_dist_px", 999.0)) <= 55.0
-            )
-            e_ground = (
-                lookup_player_ground_m(pos_lookup, target_slot, end_t)
-                if use_target_ground
-                else None
-            )
-            if e_ground is not None:
-                ex_m, ey_m = e_ground
-            elif "end_px" in ev:
-                ex_m, ey_m = court.px1080_to_m(float(ev["end_px"][0]), float(ev["end_px"][1]))
-            else:
-                ex_m, ey_m = (4.0 if is_near_throw else 14.0), 4.5
+            # Sync slot_map by exact name in players_json if override list existed
+            for pid, pdata in players_json.get("players", {}).items():
+                if pid.startswith("N") and pid not in near_slot_map:
+                    pobj = resolve_verified_player(near_id, pdata.get("name", ""), str(pdata.get("jersey", "")))
+                    if pobj:
+                        near_slot_map[pid] = pobj
 
-            sx_m = round(max(-1.0, min(court.length_m + 1.0, sx_m)), 2)
-            sy_m = round(max(-0.8, min(court.width_m + 0.8, sy_m)), 2)
-            ex_m = round(max(-1.0, min(court.length_m + 1.0, ex_m)), 2)
-            ey_m = round(max(-0.8, min(court.width_m + 0.8, ey_m)), 2)
+            if near_id == "sweden":
+                swe_near_total += 6
+                swe_near_named += sum(1 for lp in near_lineup if lp.get("playerId"))
 
-            if is_near_throw:
-                norm_s = [round(court.length_m - sx_m, 2), round(court.width_m - sy_m, 2)]
-                norm_e = [round(court.length_m - ex_m, 2), round(court.width_m - ey_m, 2)]
-            else:
-                norm_s = [sx_m, sy_m]
-                norm_e = [ex_m, ey_m]
+            # Far lineup (only if verified override exists)
+            far_lineup = []
+            far_slot_map: dict[str, dict] = {}
+            for idx_p, p in enumerate(far_lineups_cfg.get(sn_key, []), 1):
+                pobj = resolve_verified_player(far_id, p.get("name", ""), str(p.get("jersey", "")))
+                if not pobj:
+                    continue
+                slot = p.get("slot") or f"F{idx_p}"
+                far_slot_map[slot] = pobj
+                far_lineup.append({"playerId": pobj["id"], "name": pobj["name"], "jersey": pobj["jersey"], "slot": slot})
 
-            set_team_counts[att_id]["throws"] += 1
-            if res_str == "Hit":
-                set_team_counts[att_id]["hits"] += 1
-            elif res_str == "Block":
-                set_team_counts[def_id]["blocksMade"] += 1
-            elif res_str == "Catch":
-                set_team_counts[def_id]["catchesMade"] += 1
-                if is_block:
+            set_events_raw = list(ed["events"]) + list(added_events_by_set.get(sn_key, []))
+            set_team_counts = {
+                team_a_id: {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
+                team_b_id: {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0},
+            }
+
+            set_exported_events = []
+            for idx, ev in enumerate(set_events_raw, 1):
+                ev_id = f"{web_mid}-s{sn:02d}-e{idx:02d}"
+                ov = event_overrides.get(ev_id, {})
+                if ov.get("delete"):
+                    continue
+
+                att_id = team_name_to_id[ov.get("team", ev["team"])]
+                def_id = team_b_id if att_id == team_a_id else team_a_id
+                is_near_throw = att_id == near_id
+
+                thrower_name = ov.get("thrower", ev["thrower"])
+                target_name = ov.get("target", ev.get("target") or "")
+                thrower_slot = ev.get("thrower_id")
+                target_slot = ev.get("target_id")
+
+                pobj = resolve_verified_player(att_id, thrower_name)
+                if not pobj and not is_near_throw and thrower_slot in far_slot_map:
+                    pobj = far_slot_map[thrower_slot]
+                if not pobj and is_near_throw and thrower_slot in near_slot_map:
+                    pobj = near_slot_map[thrower_slot]
+                thrower_pid = pobj["id"] if pobj else None
+                if pobj:
+                    thrower_name = pobj["name"]
+
+                pobj_t = resolve_verified_player(def_id, target_name)
+                if not pobj_t and is_near_throw and target_slot in far_slot_map:
+                    pobj_t = far_slot_map[target_slot]
+                if not pobj_t and not is_near_throw and target_slot in near_slot_map:
+                    pobj_t = near_slot_map[target_slot]
+                target_pid = pobj_t["id"] if pobj_t else None
+                if pobj_t:
+                    target_name = pobj_t["name"]
+
+                t_sec = float(ev["time_sec"])
+                end_t = float(ev.get("end_t", t_sec + 0.4))
+                res_str = ov.get("result", ev.get("result", "Miss"))
+                is_block = bool(ov.get("isBlock", ev.get("is_block", res_str == "Block")))
+
+                s_ground = lookup_player_ground_m(pos_lookup, thrower_slot, t_sec)
+                if s_ground is not None:
+                    sx_m, sy_m = s_ground
+                elif "start_px" in ev:
+                    sx_m, sy_m = court.px1080_to_m(float(ev["start_px"][0]), float(ev["start_px"][1]))
+                else:
+                    sx_m, sy_m = (14.0 if is_near_throw else 4.0), 4.5
+
+                use_target_ground = res_str in ("Hit", "Block", "Catch") or float(ev.get("target_dist_px", 999.0)) <= 55.0
+                e_ground = lookup_player_ground_m(pos_lookup, target_slot, end_t) if use_target_ground else None
+                if e_ground is not None:
+                    ex_m, ey_m = e_ground
+                elif "end_px" in ev:
+                    ex_m, ey_m = court.px1080_to_m(float(ev["end_px"][0]), float(ev["end_px"][1]))
+                else:
+                    ex_m, ey_m = (4.0 if is_near_throw else 14.0), 4.5
+
+                sx_m = round(max(-1.0, min(court.length_m + 1.0, sx_m)), 2)
+                sy_m = round(max(-0.8, min(court.width_m + 0.8, sy_m)), 2)
+                ex_m = round(max(-1.0, min(court.length_m + 1.0, ex_m)), 2)
+                ey_m = round(max(-0.8, min(court.width_m + 0.8, ey_m)), 2)
+
+                if is_near_throw:
+                    norm_s = [round(court.length_m - sx_m, 2), round(court.width_m - sy_m, 2)]
+                    norm_e = [round(court.length_m - ex_m, 2), round(court.width_m - ey_m, 2)]
+                else:
+                    norm_s = [sx_m, sy_m]
+                    norm_e = [ex_m, ey_m]
+
+                set_team_counts[att_id]["throws"] += 1
+                if res_str == "Hit":
+                    set_team_counts[att_id]["hits"] += 1
+                elif res_str == "Block":
                     set_team_counts[def_id]["blocksMade"] += 1
-            else:
-                set_team_counts[att_id]["misses"] += 1
+                elif res_str == "Catch":
+                    set_team_counts[def_id]["catchesMade"] += 1
+                    if is_block:
+                        set_team_counts[def_id]["blocksMade"] += 1
+                else:
+                    set_team_counts[att_id]["misses"] += 1
 
-            exported_events.append(
+                set_exported_events.append(
+                    {
+                        "id": ev_id,
+                        "matchId": web_mid,
+                        "setNum": sn,
+                        "half": int(s["half"]),
+                        "timeSec": round(t_sec, 2),
+                        "clipTimeSec": round(max(0.0, t_sec - start_s), 2),
+                        "endClipTimeSec": round(max(0.0, end_t - start_s), 2),
+                        "teamId": att_id,
+                        "defTeamId": def_id,
+                        "isNearThrow": is_near_throw,
+                        "throwerName": thrower_name,
+                        "throwerPlayerId": thrower_pid,
+                        "targetName": target_name,
+                        "targetPlayerId": target_pid,
+                        "result": res_str,
+                        "isBlock": is_block,
+                        "peakSpeedMps": round(float(ev.get("peak_speed_mps", 0.0)), 1),
+                        "startCourtM": [sx_m, sy_m],
+                        "endCourtM": [ex_m, ey_m],
+                        "normStartM": norm_s,
+                        "normEndM": norm_e,
+                        "notes": ov.get("notes", ev.get("notes", "")),
+                        "humanVerified": bool(ov or ev.get("human_added")),
+                    }
+                )
+
+            annotate_multi_ball_sync(set_exported_events)
+            exported_events.extend(set_exported_events)
+
+            set_team_stats = {}
+            for tid, st in set_team_counts.items():
+                set_team_stats[tid] = {
+                    **st,
+                    "hitRate": round(st["hits"] / st["throws"], 3) if st["throws"] > 0 else 0.0,
+                }
+                for k in ("throws", "hits", "blocksMade", "catchesMade", "misses"):
+                    team_totals[tid][k] += st[k]
+
+            player_stints = compute_player_stints_for_side(s, ed, players_json, "N", s["near_team"], near_slot_map)
+            if far_slot_map:
+                player_stints.update(compute_player_stints_for_side(s, ed, players_json, "F", s["far_team"], far_slot_map))
+
+            momentum = build_momentum_timeline(
+                s, set_events_raw, ed.get("viterbi_hits", []), ed.get("viterbi_catches", []), team_a_name, team_b_name
+            )
+            vh = len(ed.get("viterbi_hits", []))
+            um = len(ed.get("unmatched_viterbi_hits", []))
+            v_total_tot += vh
+            v_matched_tot += vh - um
+
+            w_name = sqlite_winners.get((manifest_mid, sn), "")
+            winner_tid = team_name_to_id.get(w_name) if w_name else ("draw" if w_name == "Draw" else None)
+            if w_name == "Draw":
+                winner_tid = "draw"
+            bshare = sqlite_ball_shares.get((manifest_mid, sn))
+            if bshare is not None:
+                set_ball_shares.append(bshare)
+
+            play_dur = round(max(1.0, float(s["end_sec"]) - float(s["rush_sec"])), 1)
+            exported_sets.append(
                 {
-                    "id": ev_id,
-                    "matchId": match_id,
                     "setNum": sn,
                     "half": int(s["half"]),
-                    "timeSec": round(t_sec, 2),
-                    "clipTimeSec": round(max(0.0, t_sec - start_s), 2),
-                    "endClipTimeSec": round(max(0.0, end_t - start_s), 2),
-                    "teamId": att_id,
-                    "defTeamId": def_id,
-                    "isNearThrow": is_near_throw,
-                    "throwerName": thrower_name,
-                    "throwerPlayerId": thrower_pid,
-                    "targetName": target_name,
-                    "targetPlayerId": target_pid,
-                    "result": res_str,
-                    "isBlock": is_block,
-                    "peakSpeedMps": round(float(ev.get("peak_speed_mps", 0.0)), 1),
-                    "startCourtM": [sx_m, sy_m],
-                    "endCourtM": [ex_m, ey_m],
-                    "normStartM": norm_s,
-                    "normEndM": norm_e,
-                    "notes": ov.get("notes", ev.get("notes", "")),
-                    "humanVerified": bool(ov or ev.get("human_added")),
+                    "startSec": start_s,
+                    "rushSec": float(s["rush_sec"]),
+                    "endSec": float(s["end_sec"]),
+                    "durationSec": int(s["duration_sec"]),
+                    "playDurationSec": play_dur,
+                    "nearTeamId": near_id,
+                    "farTeamId": far_id,
+                    "winnerTeamId": winner_tid,
+                    "swedenBallShare": bshare,
+                    "videoFile": f"set{sn:02d}_verified.mp4",
+                    "notes": s.get("notes", ""),
+                    "nearLineup": near_lineup,
+                    "farLineup": far_lineup,
+                    "playerStints": player_stints,
+                    "teamStats": set_team_stats,
+                    "viterbiHitsCount": vh,
+                    "unmatchedViterbiCount": um,
+                    "momentum": momentum,
                 }
             )
 
-        set_team_stats = {}
-        for tid, st in set_team_counts.items():
-            set_team_stats[tid] = {
-                **st,
-                "hitRate": round(st["hits"] / st["throws"], 3) if st["throws"] > 0 else 0.0,
+        for tid, tot in team_totals.items():
+            tot["hitRate"] = round(tot["hits"] / tot["throws"], 3) if tot["throws"] > 0 else 0.0
+
+        # Export per-match review queue JSON
+        queue_file_rel = None
+        src_q = (
+            out_dir / "wc2026_swe_eng_review_queue.json"
+            if is_verified
+            else out_dir / "review_queue.json"
+        )
+        if src_q.exists():
+            q_payload = json.loads(src_q.read_text(encoding="utf-8"))
+            q_payload["matchId"] = web_mid
+            dst_q = DATA_DIR / "queues" / f"{web_mid}.json"
+            dst_q.write_text(json.dumps(q_payload, separators=(",", ":")) + "\n", encoding="utf-8")
+            queue_file_rel = f"/data/queues/{web_mid}.json"
+
+        meta_sq = sqlite_matches.get(manifest_mid, {})
+        court_name = meta_sq.get("court", "Ct ?")
+        match_date = meta_sq.get("date", "2026-12-07")
+        avg_ball_share = round(sum(set_ball_shares) / len(set_ball_shares), 3) if set_ball_shares else None
+        ocr_cov = round(swe_near_named / swe_near_total, 3) if swe_near_total > 0 else 0.0
+
+        v_query = Path(entry["video_path"]).stem.replace(" ", "%20")
+        orig_url = f"https://drive.google.com/drive/search?q={v_query}"
+
+        match_payload = {
+            "id": web_mid,
+            "tournamentId": "wc2026-bangkok",
+            "title": f"{team_a_name} vs. {team_b_name}",
+            "division": entry["division_label"],
+            "date": match_date,
+            "venue": f"{court_name} — Union Hall, Bangkok",
+            "courtName": court_name,
+            "reviewStatus": review_status,
+            "officialResult": meta_sq.get("officialResult", ""),
+            "officialScore": meta_sq.get("officialScore", ""),
+            "viterbiMatched": v_matched_tot,
+            "viterbiTotal": v_total_tot,
+            "sweNearOcrCoverage": ocr_cov,
+            "swedenBallShare": avg_ball_share,
+            "queueFile": queue_file_rel,
+            "focusTeamId": "sweden",
+            "teamAId": team_a_id,
+            "teamBId": team_b_id,
+            "originalVideoUrl": orig_url,
+            "pipelineVersion": entry.get("pipeline_version", "DodgeballVision v2.4"),
+            "court": {
+                "lengthM": court.length_m,
+                "widthM": court.width_m,
+                "attackLineOffsetM": court.attack_line_offset_m,
+            },
+            "teamTotals": team_totals,
+            "sets": exported_sets,
+            "events": exported_events,
+        }
+        (DATA_DIR / "matches" / f"{web_mid}.json").write_text(
+            json.dumps(match_payload, indent=2) + "\n", encoding="utf-8"
+        )
+
+        cat_entry = {
+            "id": web_mid,
+            "tournamentId": "wc2026-bangkok",
+            "title": f"{team_a_name} vs. {team_b_name}",
+            "division": entry["division_label"],
+            "date": match_date,
+            "venue": f"{court_name} — Union Hall, Bangkok",
+            "courtName": court_name,
+            "reviewStatus": review_status,
+            "officialResult": meta_sq.get("officialResult", ""),
+            "officialScore": meta_sq.get("officialScore", ""),
+            "teamAId": team_a_id,
+            "teamBId": team_b_id,
+            "setsCount": len(exported_sets),
+            "totalThrows": len(exported_events),
+            "viterbiMatched": v_matched_tot,
+            "viterbiTotal": v_total_tot,
+            "sweNearOcrCoverage": ocr_cov,
+            "swedenBallShare": avg_ball_share,
+            "teamTotals": team_totals,
+            "originalVideoUrl": orig_url,
+            "dataFile": f"/data/matches/{web_mid}.json",
+            "queueFile": queue_file_rel,
+        }
+        if is_verified:
+            cat_entry["validation"] = {
+                "sets": [1, 5],
+                "set1ThrowF1": 0.98,
+                "set1HitF1": 1.00,
+                "set1OutcomeAcc": 1.00,
+                "set1ThrowerIdAcc": 1.00,
+                "set5ThrowF1": 0.95,
+                "set5ThrowerIdAcc": 1.00,
             }
-            for k in ("throws", "hits", "blocksMade", "catchesMade", "misses"):
-                team_totals[tid][k] += st[k]
-
-        # Compute accurate Time on Court & Survival metrics for Near (and Far if lineup verified)
-        player_stints = compute_player_stints_for_side(
-            s, ed, players_json, "N", s["near_team"], near_slot_map
-        )
-        if far_slot_map:
-            far_stints = compute_player_stints_for_side(
-                s, ed, players_json, "F", s["far_team"], far_slot_map
-            )
-            player_stints.update(far_stints)
-
-        momentum = build_momentum_timeline(
-            s, set_events_raw, ed.get("viterbi_hits", []), ed.get("viterbi_catches", []), "Sweden", "England"
-        )
-        play_dur = round(max(1.0, float(s["end_sec"]) - float(s["rush_sec"])), 1)
-        exported_sets.append(
-            {
-                "setNum": sn,
-                "half": int(s["half"]),
-                "startSec": start_s,
-                "rushSec": float(s["rush_sec"]),
-                "endSec": float(s["end_sec"]),
-                "durationSec": int(s["duration_sec"]),
-                "playDurationSec": play_dur,
-                "nearTeamId": near_id,
-                "farTeamId": far_id,
-                "videoFile": f"set{sn:02d}_verified.mp4",
-                "notes": s.get("notes", ""),
-                "nearLineup": near_lineup,
-                "farLineup": far_lineup,
-                "playerStints": player_stints,
-                "teamStats": set_team_stats,
-                "viterbiHitsCount": len(ed.get("viterbi_hits", [])),
-                "unmatchedViterbiCount": len(ed.get("unmatched_viterbi_hits", [])),
-                "momentum": momentum,
-            }
+        catalog_matches.append(cat_entry)
+        tot_sets_all += len(exported_sets)
+        tot_events_all += len(exported_events)
+        print(
+            f"  {web_mid:24s} [{review_status:10s}] {court_name} | sets={len(exported_sets):2d} "
+            f"events={len(exported_events):3d} viterbi={v_matched_tot}/{v_total_tot} "
+            f"swe_id={ocr_cov*100:.1f}% ball_share={avg_ball_share} queue={'yes' if queue_file_rel else 'no'}"
         )
 
-    for tid, tot in team_totals.items():
-        tot["hitRate"] = round(tot["hits"] / tot["throws"], 3) if tot["throws"] > 0 else 0.0
-
-    # Canonical sorted player list
+    teams_list = [
+        {"id": tid, **TEAM_STYLES.get(tid, {"name": tid.title(), "short": tid[:3].upper(), "primaryHex": "#cbd5e1", "accentHex": "#334155"})}
+        for tid in sorted(used_teams, key=lambda x: (0 if x == "sweden" else 1, x))
+    ]
     players_list = sorted(
-        players_by_key.values(),
-        key=lambda p: (p["teamId"], int(p["jersey"]) if p["jersey"].isdigit() else 999, p["name"]),
+        catalog_players.values(),
+        key=lambda p: (0 if p["teamId"] == "sweden" else 1, p["teamId"], int(p["jersey"]) if str(p["jersey"]).isdigit() else 999, p["name"]),
     )
-
-    match_payload = {
-        "id": match_id,
-        "tournamentId": "wc2026-bangkok",
-        "title": "Sweden vs. England",
-        "division": "Foam Men",
-        "date": "2026-12-07",
-        "venue": "Court 2 — Union Hall, Bangkok",
-        "focusTeamId": "sweden",
-        "teamAId": "sweden",
-        "teamBId": "england",
-        "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England",
-        "pipelineVersion": "DodgeballVision v2.3",
-        "court": {
-            "lengthM": court.length_m,
-            "widthM": court.width_m,
-            "attackLineOffsetM": court.attack_line_offset_m,
-        },
-        "teamTotals": team_totals,
-        "sets": exported_sets,
-        "events": exported_events,
-    }
 
     catalog = {
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "pipelineVersion": "DodgeballVision v2.3",
+        "pipelineVersion": "DodgeballVision v2.4",
         "focusTeamId": "sweden",
         "tournaments": [
             {
@@ -549,47 +779,16 @@ def export_bangkok_swe_eng() -> None:
                 "dates": "2026-12-07 to 2026-12-12",
             }
         ],
-        "teams": [
-            {"id": "sweden", "name": "Sweden", "short": "SWE", "primaryHex": "#facc15", "accentHex": "#005293"},
-            {"id": "england", "name": "England", "short": "ENG", "primaryHex": "#f8fafc", "accentHex": "#dc2626"},
-        ],
+        "teams": teams_list,
         "players": players_list,
-        "matches": [
-            {
-                "id": match_id,
-                "tournamentId": "wc2026-bangkok",
-                "title": "Sweden vs. England",
-                "division": "Foam Men",
-                "date": "2026-12-07",
-                "venue": "Court 2 — Union Hall, Bangkok",
-                "teamAId": "sweden",
-                "teamBId": "england",
-                "setsCount": len(exported_sets),
-                "totalThrows": len(exported_events),
-                "teamTotals": team_totals,
-                "originalVideoUrl": match_payload["originalVideoUrl"],
-                "dataFile": f"/data/matches/{match_id}.json",
-                "validation": {
-                    "sets": [1, 5],
-                    "set1ThrowF1": 0.98,
-                    "set1HitF1": 1.00,
-                    "set1OutcomeAcc": 1.00,
-                    "set1ThrowerIdAcc": 1.00,
-                    "set5ThrowF1": 0.95,
-                    "set5ThrowerIdAcc": 1.00,
-                },
-            }
-        ],
+        "matches": catalog_matches,
     }
-
-    (DATA_DIR / "matches").mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
-    (DATA_DIR / "matches" / f"{match_id}.json").write_text(json.dumps(match_payload, indent=2) + "\n", encoding="utf-8")
     print(
-        f"Exported {len(exported_sets)} sets, {len(exported_events)} events, "
-        f"{len(players_list)} canonical players to {DATA_DIR}"
+        f"\nExported {len(catalog_matches)} matches, {tot_sets_all} sets, {tot_events_all} events, "
+        f"{len(players_list)} verified players, {len(teams_list)} teams to {DATA_DIR}"
     )
 
 
 if __name__ == "__main__":
-    export_bangkok_swe_eng()
+    export_all_matches()

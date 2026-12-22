@@ -4,5 +4,6 @@ dist
 .env
 .env.*
 *.mp4
+.local_submissions
 *.tsbuildinfo
 .DS_Store

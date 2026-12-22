@@ -11,8 +11,12 @@
     "export-data": "/home/ckillander/Projects/Dodgeball/DodgeballVision/ai_venv/bin/python scripts/export_from_v2.py"
   },
   "dependencies": {
+    "@google-cloud/storage": "^9.1.0",
     "clsx": "^2.1.1",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
     "lucide-react": "^0.475.0",
+    "multer": "^2.5.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.1.5"

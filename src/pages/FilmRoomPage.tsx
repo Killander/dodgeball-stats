@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
+  CheckCircle2,
+  Clock,
   ExternalLink,
   FastForward,
   Film,
+  Flag,
   ListVideo,
+  Mic,
   Pause,
   Play,
   Rewind,
@@ -21,6 +25,7 @@ import {
   RESULT_META,
 } from "../lib/data";
 import { MomentumChart } from "../components/MomentumChart";
+import { QuickFeedbackDialog } from "../components/QuickFeedbackDialog";
 
 const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5];
 
@@ -47,6 +52,11 @@ export function FilmRoomPage() {
   const [reelMode, setReelMode] = useState(false);
   const [reelIndex, setReelIndex] = useState(0);
 
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [feedbackEvent, setFeedbackEvent] = useState<ThrowEvent | null>(null);
+  const [feedbackClipSec, setFeedbackClipSec] = useState(0);
+  const [toast, setToast] = useState<string | null>(null);
+
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const pendingSeekRef = useRef<number | null>(
     initialTimeParam !== null && !Number.isNaN(Number(initialTimeParam))
@@ -54,7 +64,6 @@ export function FilmRoomPage() {
       : null,
   );
 
-  // Sync URL query params into state when navigating from Stats / Players / ShotMap
   useEffect(() => {
     const spSet = Number(searchParams.get("set") || "0");
     const isChangingSet = spSet > 0 && spSet !== selectedSetNum;
@@ -76,6 +85,8 @@ export function FilmRoomPage() {
   }, [searchParams, selectedSetNum]);
 
   useEffect(() => {
+    setVideoError(false);
+    setReelMode(false);
     loadCatalog()
       .then(async (cat) => {
         setCatalog(cat);
@@ -88,6 +99,12 @@ export function FilmRoomPage() {
       })
       .catch((e) => setError(String(e)));
   }, [matchIdParam]);
+
+  useEffect(() => {
+    if (!toast) return;
+    const id = window.setTimeout(() => setToast(null), 5000);
+    return () => window.clearTimeout(id);
+  }, [toast]);
 
   const currentSet = useMemo(() => {
     if (!match) return null;
@@ -123,12 +140,24 @@ export function FilmRoomPage() {
     }
   }, []);
 
+  const handleSelectMatch = (newMatchId: string) => {
+    setReelMode(false);
+    setVideoError(false);
+    setTeamFilter("all");
+    setPlayerFilter("all");
+    setResultFilter("all");
+    setCurrentClipSec(0);
+    setSelectedSetNum(1);
+    setSearchParams({ match: newMatchId, set: "1" }, { replace: true });
+  };
+
   const handleSelectSet = (sn: number) => {
     setReelMode(false);
     setVideoError(false);
     setSelectedSetNum(sn);
     setCurrentClipSec(0);
     const next = new URLSearchParams(searchParams);
+    next.set("match", match?.id || matchIdParam);
     next.set("set", String(sn));
     next.delete("t");
     const nextSet = match?.sets.find((s) => s.setNum === sn);
@@ -144,7 +173,13 @@ export function FilmRoomPage() {
     setSearchParams(next, { replace: true });
   };
 
-  // Auto-step Filtered Highlight Reel
+  const openFeedback = (ev: ThrowEvent | null, clipSec?: number) => {
+    videoRef.current?.pause();
+    setFeedbackEvent(ev);
+    setFeedbackClipSec(clipSec ?? (ev ? ev.clipTimeSec : currentClipSec));
+    setFeedbackOpen(true);
+  };
+
   useEffect(() => {
     if (!reelMode || filteredEvents.length === 0) return;
     const ev = filteredEvents[reelIndex];
@@ -176,7 +211,9 @@ export function FilmRoomPage() {
   };
 
   if (error) {
-    return <div className="p-6 rounded-xl border border-red-800 bg-red-950/40 text-red-200">{error}</div>;
+    return (
+      <div className="p-6 rounded-xl border border-red-800 bg-red-950/40 text-red-200">{error}</div>
+    );
   }
   if (!catalog || !match || !currentSet) {
     return <div className="py-16 text-center text-slate-400">Loading Film Room...</div>;
@@ -187,8 +224,8 @@ export function FilmRoomPage() {
   const teamB = teamMap.get(match.teamBId)!;
   const nearTeam = teamMap.get(currentSet.nearTeamId)!;
   const videoSrc = getVideoUrl(match.id, currentSet.videoFile);
+  const isVerified = match.reviewStatus === "verified";
 
-  // Active event highlight based on video playhead
   const activeEventId =
     filteredEvents.find(
       (ev) => currentClipSec >= ev.clipTimeSec - 0.6 && currentClipSec <= ev.endClipTimeSec + 2.0,
@@ -196,20 +233,65 @@ export function FilmRoomPage() {
 
   return (
     <div className="space-y-5">
-      {/* Header + Set Selector */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
+      {toast && (
+        <div
+          role="status"
+          className="fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-950/95 px-4 py-3 text-xs font-medium text-emerald-200 shadow-xl"
+        >
+          <CheckCircle2 className="h-4 w-4 text-emerald-400" aria-hidden="true" />
+          <span>{toast}</span>
+        </div>
+      )}
+
+      {/* Header + Match Selector */}
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div className="space-y-1">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-slate-400">
             <span>{match.division}</span>
             <span>·</span>
             <span>{match.date}</span>
             <span>·</span>
-            <span>{match.venue}</span>
+            <span>{match.courtName}</span>
+            <span
+              className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-sans font-semibold ${
+                isVerified
+                  ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-300"
+                  : "border-amber-500/40 bg-amber-500/15 text-amber-300"
+              }`}
+            >
+              {isVerified ? (
+                <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+              ) : (
+                <Clock className="h-3 w-3" aria-hidden="true" />
+              )}
+              {isVerified ? "Verified" : "Auto-Draft"}
+            </span>
           </div>
-          <h1 className="text-2xl font-bold text-white mt-0.5">{match.title} — Film Room</h1>
+          <h1 className="text-2xl font-bold text-white">{match.title} — Film Room</h1>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <select
+            aria-label="Select match"
+            value={match.id}
+            onChange={(e) => handleSelectMatch(e.target.value)}
+            className="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-100"
+          >
+            {catalog.matches.map((m) => (
+              <option key={m.id} value={m.id}>
+                {m.title} — {m.division} [{m.reviewStatus === "verified" ? "Verified" : "Auto-Draft"}]
+              </option>
+            ))}
+          </select>
+
+          <Link
+            to={`/annotate?match=${match.id}&set=${currentSet.setNum}`}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-sky-500/40 bg-sky-950/60 px-3 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-900/60"
+          >
+            <Mic className="h-3.5 w-3.5" aria-hidden="true" />
+            Open in Annotate
+          </Link>
+
           <a
             href={match.originalVideoUrl}
             target="_blank"
@@ -217,7 +299,7 @@ export function FilmRoomPage() {
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-slate-800 transition-colors"
           >
             <ExternalLink className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
-            Original Un-Annotated Video (Google Drive)
+            Original (Drive)
           </a>
         </div>
       </div>
@@ -259,7 +341,6 @@ export function FilmRoomPage() {
 
       {/* Main Split: Video + Synced Event Feed */}
       <div className="grid xl:grid-cols-12 gap-5 items-start">
-        {/* Left: Video Player + Controls + Momentum Chart */}
         <div className="xl:col-span-8 space-y-4">
           <div className="rounded-2xl border border-slate-800 bg-black overflow-hidden shadow-2xl">
             <div className="relative aspect-video bg-slate-950">
@@ -267,12 +348,12 @@ export function FilmRoomPage() {
                 <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center space-y-3">
                   <Film className="h-10 w-10 text-slate-600" aria-hidden="true" />
                   <div className="text-sm font-semibold text-slate-200">
-                    Overlay video not available yet for Set {String(currentSet.setNum).padStart(2, "0")}
+                    Overlay video not available yet for Set{" "}
+                    {String(currentSet.setNum).padStart(2, "0")}
                   </div>
                   <p className="text-xs text-slate-400 max-w-md">
-                    Expected <code className="text-amber-300">{videoSrc}</code>. If running in
-                    production, configure <code className="text-amber-300">VITE_VIDEO_BASE_URL</code>{" "}
-                    to your GCP Cloud Storage bucket or watch the original video on Google Drive.
+                    Expected <code className="text-amber-300">{videoSrc}</code>. Try retrying or
+                    open the original video on Google Drive.
                   </p>
                   <button
                     type="button"
@@ -345,11 +426,19 @@ export function FilmRoomPage() {
                 </div>
               </div>
 
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="font-mono text-slate-400">
                   Clip {formatMmSsPrecise(currentClipSec)} · Match{" "}
                   {formatMmSs(currentSet.startSec + currentClipSec)}
                 </span>
+                <button
+                  type="button"
+                  onClick={() => openFeedback(null, currentClipSec)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/40 bg-rose-500/15 px-3 py-1.5 font-semibold text-rose-200 hover:bg-rose-500/25"
+                >
+                  <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                  Report / Voice Note
+                </button>
                 <button
                   type="button"
                   onClick={startReel}
@@ -362,12 +451,12 @@ export function FilmRoomPage() {
                 >
                   {reelMode ? (
                     <>
-                      <Pause className="h-3.5 w-3.5" aria-hidden="true" /> Stop Reel ({reelIndex + 1}/
+                      <Pause className="h-3.5 w-3.5" aria-hidden="true" /> Stop ({reelIndex + 1}/
                       {filteredEvents.length})
                     </>
                   ) : (
                     <>
-                      <ListVideo className="h-3.5 w-3.5" aria-hidden="true" /> Play Filtered Reel (
+                      <ListVideo className="h-3.5 w-3.5" aria-hidden="true" /> Reel (
                       {filteredEvents.length})
                     </>
                   )}
@@ -376,7 +465,6 @@ export function FilmRoomPage() {
             </div>
           </div>
 
-          {/* Live Momentum Chart */}
           <MomentumChart
             setData={currentSet}
             teamA={teamA}
@@ -385,24 +473,33 @@ export function FilmRoomPage() {
             onSeekClip={seekAndPlay}
           />
 
-          {/* Verified Starting Lineups (Near OCR + Optional Verified Far) */}
+          {/* Starting Lineups */}
           <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 space-y-2.5 text-xs">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-semibold text-slate-300 mr-1">
                 {nearTeam.name} Near Lineup (OCR):
               </span>
-              {currentSet.nearLineup.map((lp) => (
-                <Link
-                  key={lp.playerId}
-                  to={`/players/${lp.playerId}`}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
-                >
-                  <span className="font-mono text-amber-400">#{lp.jersey}</span>
-                  <span>{lp.name}</span>
-                </Link>
-              ))}
+              {currentSet.nearLineup.map((lp, idx) =>
+                lp.playerId ? (
+                  <Link
+                    key={`${lp.playerId}-${idx}`}
+                    to={`/players/${lp.playerId}`}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
+                  >
+                    <span className="font-mono text-amber-400">#{lp.jersey}</span>
+                    <span>{lp.name}</span>
+                  </Link>
+                ) : (
+                  <span
+                    key={`${lp.name}-${idx}`}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-slate-700 bg-slate-950/60 px-2.5 py-1 text-slate-400"
+                  >
+                    {lp.name}
+                  </span>
+                ),
+              )}
             </div>
-            {(currentSet.farLineup?.length ?? 0) > 0 && (
+            {(currentSet.farLineup?.length ?? 0) > 0 ? (
               <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
                 <span className="font-semibold text-slate-300 mr-1">
                   {teamMap.get(currentSet.farTeamId)?.name} Far Lineup (Verified):
@@ -418,12 +515,24 @@ export function FilmRoomPage() {
                   </Link>
                 ))}
               </div>
+            ) : (
+              <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2 text-slate-400">
+                <span>
+                  {teamMap.get(currentSet.farTeamId)?.name} far lineup not mapped yet.
+                </span>
+                <Link
+                  to={`/annotate?match=${match.id}&set=${currentSet.setNum}`}
+                  className="text-sky-300 font-semibold hover:text-sky-200"
+                >
+                  Click 1–6 lineup →
+                </Link>
+              </div>
             )}
           </div>
         </div>
 
-        {/* Right: Synced Filterable Play-by-Play Feed */}
-        <aside className="xl:col-span-4 rounded-2xl border border-slate-800 bg-slate-900/60 flex flex-col xl:max-h-[760px]">
+        {/* Right: Synced Play-by-Play Feed */}
+        <aside className="xl:col-span-4 rounded-2xl border border-slate-800 bg-slate-900/60 flex flex-col xl:max-h-[780px]">
           <div className="p-4 border-b border-slate-800 space-y-3">
             <div className="flex items-center justify-between">
               <h2 className="font-semibold text-white text-sm">
@@ -478,11 +587,13 @@ export function FilmRoomPage() {
                 className="rounded-lg border border-slate-700 bg-slate-950 px-2 py-1.5 text-slate-200"
               >
                 <option value="all">All Players</option>
-                {[...currentSet.nearLineup, ...(currentSet.farLineup ?? [])].map((lp) => (
-                  <option key={lp.playerId} value={lp.playerId}>
-                    #{lp.jersey} {lp.name}
-                  </option>
-                ))}
+                {[...currentSet.nearLineup, ...(currentSet.farLineup ?? [])]
+                  .filter((lp) => lp.playerId)
+                  .map((lp) => (
+                    <option key={lp.playerId} value={lp.playerId}>
+                      #{lp.jersey} {lp.name}
+                    </option>
+                  ))}
               </select>
             </div>
           </div>
@@ -498,54 +609,80 @@ export function FilmRoomPage() {
                 const team = teamMap.get(ev.teamId)!;
                 const meta = RESULT_META[ev.result];
                 return (
-                  <button
+                  <div
                     key={ev.id}
-                    type="button"
-                    onClick={() => {
-                      setReelMode(false);
-                      seekAndPlay(Math.max(0, ev.clipTimeSec - 2.0));
-                    }}
-                    className={`w-full text-left px-4 py-3 flex items-center justify-between gap-3 transition-colors ${
+                    className={`flex items-center justify-between gap-2 px-3 py-2.5 transition-colors ${
                       isActive
                         ? "bg-amber-400/15 border-l-2 border-amber-400"
                         : "hover:bg-slate-800/60 border-l-2 border-transparent"
                     }`}
                   >
-                    <div className="min-w-0 space-y-0.5">
-                      <div className="flex items-center gap-2 text-xs">
-                        <span
-                          className="h-2 w-2 rounded-full shrink-0"
-                          style={{ backgroundColor: team.primaryHex }}
-                        />
-                        <span className="font-mono text-slate-400">{formatMmSs(ev.timeSec)}</span>
-                        <span className="font-semibold text-white truncate">
-                          {ev.throwerName}
-                        </span>
-                        <span className="text-slate-500">-&gt;</span>
-                        <span className="text-slate-300 truncate">{ev.targetName || "?"}</span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setReelMode(false);
+                        seekAndPlay(Math.max(0, ev.clipTimeSec - 2.0));
+                      }}
+                      className="flex-1 min-w-0 text-left flex items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0 space-y-0.5">
+                        <div className="flex items-center gap-2 text-xs">
+                          <span
+                            className="h-2 w-2 rounded-full shrink-0"
+                            style={{ backgroundColor: team.primaryHex }}
+                          />
+                          <span className="font-mono text-slate-400">{formatMmSs(ev.timeSec)}</span>
+                          <span className="font-semibold text-white truncate">
+                            {ev.throwerName}
+                          </span>
+                          <span className="text-slate-500">→</span>
+                          <span className="text-slate-300 truncate">{ev.targetName || "?"}</span>
+                        </div>
+                        <div className="flex items-center gap-2 text-[11px] font-mono text-slate-500 pl-4">
+                          <span>clip {formatMmSsPrecise(ev.clipTimeSec)}</span>
+                          <span>·</span>
+                          <span>{ev.peakSpeedMps.toFixed(0)} m/s</span>
+                        </div>
                       </div>
-                      <div className="flex items-center gap-2 text-[11px] font-mono text-slate-500 pl-4">
-                        <span>clip {formatMmSsPrecise(ev.clipTimeSec)}</span>
-                        <span>·</span>
-                        <span>{ev.peakSpeedMps.toFixed(0)} m/s</span>
-                      </div>
-                    </div>
 
-                    <div className="flex items-center gap-2 shrink-0">
-                      <span
-                        className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${meta.badge}`}
-                      >
-                        {ev.result}
-                      </span>
-                      <Play className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
-                    </div>
-                  </button>
+                      <div className="flex items-center gap-1.5 shrink-0">
+                        <span
+                          className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${meta.badge}`}
+                        >
+                          {ev.result}
+                        </span>
+                        <Play className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
+                      </div>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => openFeedback(ev, ev.clipTimeSec)}
+                      title={`Flag play at ${formatMmSsPrecise(ev.clipTimeSec)}`}
+                      aria-label={`Flag ${ev.throwerName} ${ev.result} at ${formatMmSsPrecise(ev.clipTimeSec)}`}
+                      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-700/70 bg-slate-950/80 text-slate-400 hover:border-rose-400/60 hover:text-rose-300"
+                    >
+                      <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                    </button>
+                  </div>
                 );
               })
             )}
           </div>
         </aside>
       </div>
+
+      <QuickFeedbackDialog
+        open={feedbackOpen}
+        onClose={() => setFeedbackOpen(false)}
+        matchId={match.id}
+        matchTitle={match.title}
+        setNum={currentSet.setNum}
+        clipTimeSec={feedbackClipSec}
+        matchTimeSec={currentSet.startSec + feedbackClipSec}
+        event={feedbackEvent}
+        onSubmitted={(id) => setToast(`Feedback saved (${id})!`)}
+      />
     </div>
   );
 }

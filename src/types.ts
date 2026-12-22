@@ -1,5 +1,7 @@
 export type EventResult = "Hit" | "Block" | "Catch" | "Miss";
 
+export type ReviewStatus = "verified" | "auto-draft";
+
 export interface TeamInfo {
   id: string;
   name: string;
@@ -13,6 +15,7 @@ export interface PlayerInfo {
   name: string;
   jersey: string;
   teamId: string;
+  divisions?: string[];
 }
 
 export interface TournamentInfo {
@@ -38,13 +41,22 @@ export interface MatchCatalogEntry {
   division: string;
   date: string;
   venue: string;
+  courtName: string;
+  reviewStatus: ReviewStatus;
+  officialResult?: string;
+  officialScore?: string;
   teamAId: string;
   teamBId: string;
   setsCount: number;
   totalThrows: number;
+  viterbiMatched?: number;
+  viterbiTotal?: number;
+  sweNearOcrCoverage?: number;
+  swedenBallShare?: number | null;
   teamTotals: Record<string, TeamStatSummary>;
   originalVideoUrl: string;
   dataFile: string;
+  queueFile?: string;
   validation?: {
     sets: number[];
     set1ThrowF1: number;
@@ -101,6 +113,8 @@ export interface SetData {
   playDurationSec?: number;
   nearTeamId: string;
   farTeamId: string;
+  winnerTeamId?: string | null;
+  swedenBallShare?: number | null;
   videoFile: string;
   notes: string;
   nearLineup: LineupPlayer[];
@@ -129,6 +143,8 @@ export interface ThrowEvent {
   targetPlayerId: string | null;
   result: EventResult;
   isBlock: boolean;
+  isMultiBallSync?: boolean;
+  multiBallGroupSize?: number;
   peakSpeedMps: number;
   startCourtM: [number, number];
   endCourtM: [number, number];
@@ -145,6 +161,15 @@ export interface MatchData {
   division: string;
   date: string;
   venue: string;
+  courtName: string;
+  reviewStatus: ReviewStatus;
+  officialResult?: string;
+  officialScore?: string;
+  viterbiMatched?: number;
+  viterbiTotal?: number;
+  sweNearOcrCoverage?: number;
+  swedenBallShare?: number | null;
+  queueFile?: string;
   focusTeamId?: string;
   teamAId: string;
   teamBId: string;
@@ -183,4 +208,106 @@ export interface AggregatedPlayerRow {
   survivalPct: number;
   survivedSets: number;
   reentries: number;
+}
+
+export interface ReviewRosterEntry {
+  jersey: string;
+  name: string;
+}
+
+export interface LineupSlotPayload {
+  slot: string;
+  boxNumber: number;
+  suggestedName: string;
+  suggestedJersey: string;
+  confidence: string;
+}
+
+export interface ReviewQuickAction {
+  id: string;
+  label: string;
+}
+
+export interface ReviewQueueItem {
+  id: string;
+  type: "lineup" | "unmatched_hit" | "ambiguous_id" | "far_crossover" | "borderline_outcome" | string;
+  category: string;
+  priority: "high" | "medium" | "low" | string;
+  setNum: number;
+  half: number;
+  side?: "near" | "far";
+  team?: string;
+  timeSec: number;
+  clipStartSec: number;
+  clipEndSec: number;
+  eventId?: string | null;
+  title: string;
+  question: string;
+  imageDataUrl?: string;
+  slots?: LineupSlotPayload[];
+  preFilled?: boolean;
+  aiGuess?: {
+    team?: string;
+    victimTeam?: string;
+    thrower?: string;
+    throwerSlot?: string;
+    target?: string;
+    targetSlot?: string;
+    state?: string;
+    result?: string;
+    candidates?: string[];
+  };
+  quickActions?: ReviewQuickAction[];
+}
+
+export interface ReviewQueuePayload {
+  schema: string;
+  version: number;
+  matchId: string;
+  matchTitle: string;
+  focusTeam: string;
+  videoHint: string;
+  generatedAt: string;
+  roster: ReviewRosterEntry[];
+  opponentRoster?: ReviewRosterEntry[];
+  summary: {
+    totalItems: number;
+    lineupsNeedingInput: number;
+    lineupsPreFilled: number;
+    unmatchedHits: number;
+    ambiguousIds: number;
+    farCrossovers: number;
+    borderlineOutcomes: number;
+  };
+  items: ReviewQueueItem[];
+}
+
+export interface VoiceClipDraft {
+  id: string;
+  setNum: number;
+  clipTimeSec: number;
+  matchTimeSec: number;
+  durationSec: number;
+  mmss: string;
+  note: string;
+  queueItemId?: string | null;
+  eventId?: string | null;
+  blob?: Blob;
+  objectUrl?: string;
+  mimeType?: string;
+  ext?: string;
+  kind: "voice" | "marker";
+}
+
+export interface SubmissionSummary {
+  id: string;
+  savedAt: string;
+  matchId: string;
+  setNum: number | null;
+  authorName: string;
+  source: string;
+  clipCount: number;
+  lineupCount: number;
+  responseCount: number;
+  notePreview: string;
 }

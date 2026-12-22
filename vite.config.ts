@@ -3,10 +3,16 @@ import path from "node:path";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 
+const V2_OUT = "/home/ckillander/Projects/Dodgeball/DodgeballVision/v2/outputs";
+
 const LOCAL_VIDEO_ROOTS: Record<string, string> = {
-  "wc2026-swe-eng":
-    process.env.LOCAL_WC2026_VIDEOS ||
-    "/home/ckillander/Projects/Dodgeball/DodgeballVision/v2/outputs/bangkok_swe_eng",
+  "wc2026-swe-eng": process.env.LOCAL_WC2026_VIDEOS || `${V2_OUT}/bangkok_swe_eng`,
+  "wc2026-foam-women-eng": `${V2_OUT}/wc2026_ct1_foam_women_eng`,
+  "wc2026-foam-mixed-hkg": `${V2_OUT}/wc2026_ct2_foam_mixed_hkg`,
+  "wc2026-foam-mixed-ind": `${V2_OUT}/wc2026_ct3_foam_mixed_ind`,
+  "wc2026-foam-women-ita": `${V2_OUT}/wc2026_ct3_foam_women_ita`,
+  "wc2026-foam-mixed-jpn": `${V2_OUT}/wc2026_ct3_foam_mixed_jpn`,
+  "wc2026-foam-men-pur": `${V2_OUT}/wc2026_ct3_foam_men_pur`,
 };
 
 /** Serve local rendered MP4s with HTTP 206 byte-range support during dev/preview without bundling them into dist/. */
@@ -38,7 +44,9 @@ function localVideoRangePlugin(): Plugin {
         return;
       }
       const start = Number(m[1]);
-      const end = m[2] ? Math.min(Number(m[2]), total - 1) : Math.min(start + 4 * 1024 * 1024 - 1, total - 1);
+      const end = m[2]
+        ? Math.min(Number(m[2]), total - 1)
+        : Math.min(start + 4 * 1024 * 1024 - 1, total - 1);
       if (start >= total || end < start) {
         res.statusCode = 416;
         res.setHeader("Content-Range", `bytes */${total}`);
@@ -82,6 +90,11 @@ function localVideoRangePlugin(): Plugin {
 
 export default defineConfig({
   plugins: [react(), localVideoRangePlugin()],
+  server: {
+    proxy: {
+      "/api": "http://127.0.0.1:8080",
+    },
+  },
   build: {
     outDir: "dist",
     sourcemap: false,
