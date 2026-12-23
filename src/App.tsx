@@ -10,13 +10,13 @@ export function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route index element={<StatsPage />} />
-          <Route path="stats" element={<StatsPage />} />
+          <Route index element={<Navigate to="/stats" replace />} />
+          <Route path="stats/*" element={<StatsPage />} />
           <Route path="film" element={<FilmRoomPage />} />
           <Route path="annotate" element={<AnnotatePage />} />
-          <Route path="players" element={<PlayersPage />} />
+          <Route path="players" element={<Navigate to="/stats/players" replace />} />
           <Route path="players/:playerId" element={<PlayersPage />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<Navigate to="/stats" replace />} />
         </Route>
       </Routes>
     </BrowserRouter>

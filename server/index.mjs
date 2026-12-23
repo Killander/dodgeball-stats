@@ -284,6 +284,7 @@ app.post(
         }
 
         savedClips.push({
+          clientClipId: meta.clientClipId ? String(meta.clientClipId).slice(0, 64) : null,
           file: relPath,
           mimeType: f.mimetype || "audio/webm",
           sizeBytes: f.size,

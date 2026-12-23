@@ -50,6 +50,7 @@ export async function submitFeedback(input: SubmitPayloadInput): Promise<SubmitR
   const markers = (input.clips || [])
     .filter((c) => c.kind === "marker")
     .map((m) => ({
+      clientClipId: m.id,
       setNum: m.setNum,
       clipTimeSec: m.clipTimeSec,
       matchTimeSec: m.matchTimeSec,
@@ -60,6 +61,7 @@ export async function submitFeedback(input: SubmitPayloadInput): Promise<SubmitR
     }));
 
   const clipsMeta = voiceClips.map((c) => ({
+    clientClipId: c.id,
     setNum: c.setNum,
     clipTimeSec: c.clipTimeSec,
     matchTimeSec: c.matchTimeSec,

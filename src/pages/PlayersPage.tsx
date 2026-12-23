@@ -209,7 +209,7 @@ export function PlayersPage() {
   if (!player || !career) {
     return (
       <div className="space-y-4">
-        <Link to="/players" className="inline-flex items-center gap-1.5 text-sm text-amber-300">
+        <Link to="/stats/players" className="inline-flex items-center gap-1.5 text-sm text-amber-300">
           <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Back to Players
         </Link>
         <div className="p-6 rounded-xl border border-slate-800 bg-slate-900 text-slate-300">
@@ -501,7 +501,7 @@ export function PlayersPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Link
-          to="/players"
+          to="/stats/players"
           className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-amber-300"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" /> All Players

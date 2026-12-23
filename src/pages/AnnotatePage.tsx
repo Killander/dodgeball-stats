@@ -30,12 +30,19 @@ import type {
 import { fetchSubmissions, loadSavedAuthor, saveAuthor, submitFeedback } from "../lib/api";
 import { REACTION_OFFSET_SEC, VoiceClipRecorder } from "../lib/audioRecorder";
 import { formatMmSs, formatMmSsPrecise, getVideoUrl, loadCatalog, loadMatch } from "../lib/data";
+import { handleDialogBackdropClick } from "../lib/dialog";
 import { buildZipBytes } from "../lib/zip";
 
 type SourceMode = "hosted" | "local";
 type PanelTab = "queue" | "timeline";
 
 const SPEEDS = [0.5, 0.75, 1, 1.5];
+
+function isTextInputTarget(el: EventTarget | null): boolean {
+  if (!(el instanceof HTMLElement)) return false;
+  const tag = el.tagName;
+  return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable;
+}
 
 export function AnnotatePage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -86,8 +93,20 @@ export function AnnotatePage() {
   const [recentSubs, setRecentSubs] = useState<SubmissionSummary[]>([]);
   const [loadingSubs, setLoadingSubs] = useState(false);
 
+  // Duplicate-prevention state (tracks only edited/confirmed lineups + uploaded snapshots)
+  const [dirtyLineupIds, setDirtyLineupIds] = useState<Set<string>>(() => new Set());
+  const [uploadedLineupSnapshots, setUploadedLineupSnapshots] = useState<Record<string, string>>(
+    {},
+  );
+  const [uploadedResponseSnapshots, setUploadedResponseSnapshots] = useState<
+    Record<string, string>
+  >({});
+  const [lastSubmittedNote, setLastSubmittedNote] = useState("");
+  const [uploadConfirmOpen, setUploadConfirmOpen] = useState(false);
+
   const playerWrapRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  const confirmDialogRef = useRef<HTMLDialogElement | null>(null);
   const recorderRef = useRef<VoiceClipRecorder | null>(null);
   const timerRef = useRef<number | null>(null);
   const recMetaRef = useRef<{ setNum: number; clipSec: number; matchSec: number; wasPlaying: boolean; queueItemId: string | null } | null>(null);
@@ -116,12 +135,26 @@ export function AnnotatePage() {
       .catch((e) => setSubmitError(String(e)));
   }, []);
 
+  useEffect(() => {
+    const dialog = confirmDialogRef.current;
+    if (!dialog) return;
+    if (uploadConfirmOpen && !dialog.open) {
+      dialog.showModal();
+    } else if (!uploadConfirmOpen && dialog.open) {
+      dialog.close("");
+    }
+  }, [uploadConfirmOpen]);
+
   // Load hosted match + its review queue whenever selectedMatchId changes
   useEffect(() => {
     if (!catalog || sourceMode !== "hosted") return;
     const entry = catalog.matches.find((m) => m.id === selectedMatchId);
     if (!entry) return;
     let cancelled = false;
+    setDirtyLineupIds(new Set());
+    setUploadedLineupSnapshots({});
+    setUploadedResponseSnapshots({});
+    setLastSubmittedNote("");
     loadMatch(entry.id, entry.dataFile)
       .then((m) => {
         if (cancelled) return;
@@ -294,11 +327,10 @@ export function AnnotatePage() {
     }
   }, []);
 
-  // Desktop keyboard shortcuts (paused whenever typing in input/textarea/select)
+  // Desktop keyboard shortcuts (paused whenever typing in input/textarea/select or dialog open)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (uploadConfirmOpen || isTextInputTarget(e.target)) return;
       const v = videoRef.current;
 
       if (e.code === "KeyV") {
@@ -310,8 +342,15 @@ export function AnnotatePage() {
       }
       if (e.code === "Space" && v) {
         e.preventDefault();
-        if (v.paused) v.play().catch(() => {});
-        else v.pause();
+        e.stopPropagation();
+        if (!e.repeat) {
+          const active = document.activeElement;
+          if (active instanceof HTMLElement && (active.tagName === "VIDEO" || active.tagName === "BUTTON")) {
+            active.blur();
+          }
+          if (v.paused) v.play().catch(() => {});
+          else v.pause();
+        }
       } else if ((e.code === "KeyJ" || e.code === "ArrowLeft") && v) {
         e.preventDefault();
         v.currentTime = Math.max(0, v.currentTime - (e.shiftKey ? 0.25 : 3));
@@ -345,20 +384,25 @@ export function AnnotatePage() {
     };
 
     const onKeyUp = (e: KeyboardEvent) => {
+      if (uploadConfirmOpen || isTextInputTarget(e.target)) return;
+      if (e.code === "Space") {
+        // Suppress Chromium/Firefox native <video controls> & <button> activation on keyup
+        e.preventDefault();
+        e.stopPropagation();
+        return;
+      }
       if (e.code !== "KeyV") return;
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       e.preventDefault();
       void stopRec();
     };
 
-    window.addEventListener("keydown", onKeyDown);
-    window.addEventListener("keyup", onKeyUp);
+    window.addEventListener("keydown", onKeyDown, { capture: true });
+    window.addEventListener("keyup", onKeyUp, { capture: true });
     return () => {
-      window.removeEventListener("keydown", onKeyDown);
-      window.removeEventListener("keyup", onKeyUp);
+      window.removeEventListener("keydown", onKeyDown, { capture: true });
+      window.removeEventListener("keyup", onKeyUp, { capture: true });
     };
-  }, [startRec, stopRec, toggleFullscreen, queue, activeQueueItem, jumpToQueueItem]);
+  }, [uploadConfirmOpen, startRec, stopRec, toggleFullscreen, queue, activeQueueItem, jumpToQueueItem]);
 
   const addMarker = () => {
     const v = videoRef.current;
@@ -392,6 +436,11 @@ export function AnnotatePage() {
   };
 
   const setLineupSlot = (itemId: string, slot: string, value: string) => {
+    setDirtyLineupIds((prev) => {
+      const next = new Set(prev);
+      next.add(itemId);
+      return next;
+    });
     setLineupSelections((prev) => ({
       ...prev,
       [itemId]: { ...(prev[itemId] || {}), [slot]: value },
@@ -399,6 +448,13 @@ export function AnnotatePage() {
   };
 
   const markQueueAction = (item: ReviewQueueItem, actionId: string, advance = true) => {
+    if (item.type === "lineup") {
+      setDirtyLineupIds((prev) => {
+        const next = new Set(prev);
+        next.add(item.id);
+        return next;
+      });
+    }
     setQueueResponses((prev) => ({
       ...prev,
       [item.id]: {
@@ -437,33 +493,121 @@ export function AnnotatePage() {
     }
   };
 
-  const handleSubmit = async () => {
-    const confirmedCount = Object.values(queueResponses).filter((r) => r.status === "done").length;
-    if (clips.length === 0 && confirmedCount === 0 && Object.keys(lineupSelections).length === 0 && !sessionNote.trim()) {
-      setSubmitError("Record a voice note, fill in a lineup, or answer at least one queue card before submitting.");
-      return;
+  const pendingClips = useMemo(() => clips.filter((c) => !c.uploaded), [clips]);
+  const uploadedClips = useMemo(() => clips.filter((c) => c.uploaded), [clips]);
+
+  const pendingLineups = useMemo(() => {
+    const out: Record<string, Record<string, string>> = {};
+    for (const [id, val] of Object.entries(lineupSelections)) {
+      if (!dirtyLineupIds.has(id)) continue;
+      if (JSON.stringify(val) !== uploadedLineupSnapshots[id]) {
+        out[id] = val;
+      }
     }
+    return out;
+  }, [lineupSelections, dirtyLineupIds, uploadedLineupSnapshots]);
+
+  const pendingResponses = useMemo(() => {
+    const out: Record<string, { status: string; action?: string; note?: string; updatedAt: string }> = {};
+    for (const [id, val] of Object.entries(queueResponses)) {
+      if (JSON.stringify(val) !== uploadedResponseSnapshots[id]) {
+        out[id] = val;
+      }
+    }
+    return out;
+  }, [queueResponses, uploadedResponseSnapshots]);
+
+  const pendingNote = sessionNote.trim() !== lastSubmittedNote ? sessionNote.trim() : "";
+  const pendingCount =
+    pendingClips.length +
+    Object.keys(pendingLineups).length +
+    Object.keys(pendingResponses).length +
+    (pendingNote ? 1 : 0);
+
+  const clearUploadedClips = () => {
+    setClips((prev) => {
+      for (const c of prev) {
+        if (c.uploaded && c.objectUrl) URL.revokeObjectURL(c.objectUrl);
+      }
+      return prev.filter((c) => !c.uploaded);
+    });
+    flashToast("Cleared uploaded clips from timeline");
+  };
+
+  const executeUpload = async () => {
     setSubmitting(true);
     setSubmitError(null);
     saveAuthor(authorName);
+    const clipsToSend = pendingClips;
+    const clipIds = new Set(clipsToSend.map((c) => c.id));
+    const lineupsToSend = pendingLineups;
+    const responsesToSend = pendingResponses;
+    const noteToSend = pendingNote;
+
     try {
       const resp = await submitFeedback({
         matchId: sourceMode === "hosted" ? selectedMatchId : "local-video",
         setNum: sourceMode === "hosted" ? selectedSetNum : null,
         authorName,
         source: "annotate",
-        note: sessionNote.trim(),
-        lineupSelections,
-        queueResponses,
-        clips,
+        note: noteToSend,
+        lineupSelections: lineupsToSend,
+        queueResponses: responsesToSend,
+        clips: clipsToSend,
       });
-      flashToast(`Submitted to team queue (${resp.submissionId}) · ${resp.clipCount} clip(s)`);
+
+      setClips((prev) =>
+        prev.map((c) => (clipIds.has(c.id) ? { ...c, uploaded: true } : c)),
+      );
+      setUploadedLineupSnapshots((prev) => {
+        const next = { ...prev };
+        for (const [id, val] of Object.entries(lineupsToSend)) {
+          next[id] = JSON.stringify(val);
+        }
+        return next;
+      });
+      setUploadedResponseSnapshots((prev) => {
+        const next = { ...prev };
+        for (const [id, val] of Object.entries(responsesToSend)) {
+          next[id] = JSON.stringify(val);
+        }
+        return next;
+      });
+      if (noteToSend !== "" || sessionNote.trim() === "") {
+        setLastSubmittedNote(sessionNote.trim());
+      }
+
+      flashToast(
+        `Uploaded ${resp.clipCount} new clip(s) (${resp.submissionId}) — marked as Uploaded ✓`,
+      );
       if (recentOpen) void loadRecent();
     } catch (err) {
       setSubmitError(err instanceof Error ? err.message : "Failed to submit");
     } finally {
       setSubmitting(false);
     }
+  };
+
+  const handleSubmit = () => {
+    setSubmitError(null);
+    if (pendingCount === 0) {
+      const hadUploads =
+        uploadedClips.length > 0 ||
+        Object.keys(uploadedLineupSnapshots).length > 0 ||
+        Object.keys(uploadedResponseSnapshots).length > 0;
+      setSubmitError(
+        hadUploads
+          ? "Everything in this session is already uploaded. Record a new clip or update a queue item before submitting again."
+          : "Record a voice note, fill in a lineup, or answer at least one queue card before submitting.",
+      );
+      return;
+    }
+
+    if (uploadedClips.length > 0) {
+      setUploadConfirmOpen(true);
+      return;
+    }
+    void executeUpload();
   };
 
   const handleDownloadZip = async () => {
@@ -857,12 +1001,21 @@ export function AnnotatePage() {
 
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="text-xs font-mono text-slate-400">
-                {clips.filter((c) => c.kind === "voice").length} voice clips ·{" "}
-                {clips.filter((c) => c.kind === "marker").length} markers ·{" "}
-                {Object.keys(lineupSelections).length} lineups · {doneCount} queue done
+                {pendingClips.length} new · {uploadedClips.length} uploaded ·{" "}
+                {Object.keys(pendingLineups).length} lineup(s) · {doneCount} queue done
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
+                {uploadedClips.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={clearUploadedClips}
+                    className="inline-flex items-center gap-1 rounded-lg border border-emerald-500/35 bg-emerald-950/40 px-3 py-2 text-xs font-medium text-emerald-200 hover:bg-emerald-900/50"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                    Clear uploaded ({uploadedClips.length})
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => {
@@ -884,12 +1037,16 @@ export function AnnotatePage() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => void handleSubmit()}
+                  onClick={handleSubmit}
                   disabled={submitting || recording}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
                 >
                   <Send className="h-3.5 w-3.5" aria-hidden="true" />
-                  {submitting ? "Uploading..." : "Submit to Team Queue"}
+                  {submitting
+                    ? "Uploading..."
+                    : uploadedClips.length > 0 && pendingClips.length > 0
+                      ? `Submit ${pendingClips.length} New`
+                      : "Submit to Team Queue"}
                 </button>
               </div>
             </div>
@@ -1186,6 +1343,20 @@ export function AnnotatePage() {
               )
             ) : (
               <div className="flex-1 overflow-y-auto divide-y divide-slate-800/70 thin-scroll">
+                {uploadedClips.length > 0 && (
+                  <div className="px-3 py-2 bg-emerald-950/20 flex items-center justify-between gap-2 text-[11px]">
+                    <span className="text-emerald-300 font-medium">
+                      {uploadedClips.length} clip(s) uploaded this session
+                    </span>
+                    <button
+                      type="button"
+                      onClick={clearUploadedClips}
+                      className="font-semibold text-emerald-200 hover:text-white underline"
+                    >
+                      Clear uploaded ({uploadedClips.length})
+                    </button>
+                  </div>
+                )}
                 {clips.length === 0 ? (
                   <div className="p-8 text-center text-xs text-slate-400">
                     No voice clips or markers recorded yet. Press &amp; hold{" "}
@@ -1196,29 +1367,40 @@ export function AnnotatePage() {
                   </div>
                 ) : (
                   clips.map((c, idx) => (
-                    <div key={c.id} className="p-3 space-y-2 text-xs">
+                    <div
+                      key={c.id}
+                      className={`p-3 space-y-2 text-xs ${c.uploaded ? "bg-emerald-950/10" : ""}`}
+                    >
                       <div className="flex items-center justify-between gap-2">
-                        <button
-                          type="button"
-                          onClick={() => {
-                            if (sourceMode === "hosted" && c.setNum && c.setNum !== selectedSetNum) {
-                              pendingSeekRef.current = { sec: c.clipTimeSec, autoPlay: true };
-                              setSelectedSetNum(c.setNum);
-                            } else if (videoRef.current) {
-                              videoRef.current.currentTime = c.clipTimeSec;
-                              videoRef.current.play().catch(() => {});
-                            }
-                          }}
-                          className="font-mono text-amber-300 hover:text-amber-200 font-semibold"
-                        >
-                          #{idx + 1} · S{String(c.setNum).padStart(2, "0")} {c.mmss}
-                          {c.kind === "voice" ? ` (${c.durationSec.toFixed(1)}s)` : " [marker]"}
-                        </button>
+                        <div className="flex items-center gap-2 min-w-0">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (sourceMode === "hosted" && c.setNum && c.setNum !== selectedSetNum) {
+                                pendingSeekRef.current = { sec: c.clipTimeSec, autoPlay: true };
+                                setSelectedSetNum(c.setNum);
+                              } else if (videoRef.current) {
+                                videoRef.current.currentTime = c.clipTimeSec;
+                                videoRef.current.play().catch(() => {});
+                              }
+                            }}
+                            className="font-mono text-amber-300 hover:text-amber-200 font-semibold truncate"
+                          >
+                            #{idx + 1} · S{String(c.setNum).padStart(2, "0")} {c.mmss}
+                            {c.kind === "voice" ? ` (${c.durationSec.toFixed(1)}s)` : " [marker]"}
+                          </button>
+                          {c.uploaded && (
+                            <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-300 shrink-0">
+                              <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                              Uploaded ✓
+                            </span>
+                          )}
+                        </div>
                         <button
                           type="button"
                           onClick={() => removeClip(c.id)}
                           aria-label={`Remove clip ${idx + 1}`}
-                          className="text-slate-500 hover:text-rose-400"
+                          className="text-slate-500 hover:text-rose-400 shrink-0"
                         >
                           <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                         </button>
@@ -1243,6 +1425,60 @@ export function AnnotatePage() {
           </aside>
         )}
       </div>
+
+      {/* Duplicate-Prevention Confirmation Dialog */}
+      <dialog
+        ref={confirmDialogRef}
+        id="upload-new-only-dialog"
+        closedby="any"
+        aria-labelledby="upload-confirm-title"
+        onClick={(e) => handleDialogBackdropClick(e, () => setUploadConfirmOpen(false))}
+        onClose={(e) => {
+          e.currentTarget.returnValue = "";
+          setUploadConfirmOpen(false);
+        }}
+        className="m-auto w-[min(92vw,460px)] rounded-2xl border border-slate-700 bg-slate-900 p-0 text-slate-100 shadow-2xl"
+      >
+        <div className="p-5 space-y-4">
+          <div className="space-y-1.5">
+            <h2 id="upload-confirm-title" className="text-base font-bold text-white">
+              Upload New Items Only?
+            </h2>
+            <p className="text-xs leading-relaxed text-slate-300">
+              <strong>{uploadedClips.length}</strong> clip(s) were already uploaded earlier in this
+              session. Submitting now will upload <strong>ONLY</strong> your{" "}
+              <strong>{pendingClips.length}</strong> new clip(s)/marker(s)
+              {Object.keys(pendingLineups).length > 0
+                ? `, ${Object.keys(pendingLineups).length} updated lineup(s)`
+                : ""}
+              {Object.keys(pendingResponses).length > 0
+                ? `, ${Object.keys(pendingResponses).length} queue response(s)`
+                : ""}
+              {pendingNote ? ", and your updated session note" : ""} so nothing is duplicated.
+            </p>
+          </div>
+          <div className="flex items-center justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => setUploadConfirmOpen(false)}
+              className="rounded-lg border border-slate-700 bg-slate-800 px-3.5 py-2 text-xs font-medium text-slate-200 hover:bg-slate-700"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              autoFocus
+              onClick={() => {
+                setUploadConfirmOpen(false);
+                void executeUpload();
+              }}
+              className="rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
+            >
+              Send Only New
+            </button>
+          </div>
+        </div>
+      </dialog>
     </div>
   );
 }

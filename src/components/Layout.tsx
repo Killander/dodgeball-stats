@@ -1,23 +1,20 @@
-import { useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
-import { BarChart3, Film, HelpCircle, Mic } from "lucide-react";
-import { MethodologyDialog } from "./MethodologyDialog";
+import { BarChart3, Film, Mic } from "lucide-react";
 
 const NAV_ITEMS = [
-  { to: "/", label: "Stats", icon: BarChart3, matchPaths: ["/", "/stats", "/players"] },
+  { to: "/stats", label: "Stats", icon: BarChart3, matchPaths: ["/", "/stats", "/players"] },
   { to: "/film", label: "Film Room", icon: Film, matchPaths: ["/film"] },
   { to: "/annotate", label: "Annotate", icon: Mic, matchPaths: ["/annotate"] },
 ];
 
 export function Layout() {
   const location = useLocation();
-  const [showMethod, setShowMethod] = useState(false);
 
   return (
     <div className="min-h-dvh flex flex-col bg-slate-950 text-slate-100">
       <header className="sticky top-0 z-30 border-b border-slate-800/90 bg-slate-950/90 backdrop-blur-md">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-          <NavLink to="/" className="flex items-center gap-3 shrink-0 group">
+          <NavLink to="/stats" className="flex items-center gap-3 shrink-0 group">
             <div className="h-9 w-9 rounded-lg bg-gradient-to-br from-amber-400 to-yellow-600 text-slate-950 font-extrabold text-sm flex items-center justify-center shadow-lg shadow-amber-500/20">
               DV
             </div>
@@ -54,17 +51,6 @@ export function Layout() {
                 );
               })}
             </nav>
-
-            <button
-              type="button"
-              onClick={() => setShowMethod(true)}
-              aria-label="How stats work"
-              title="How stats work"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700/80 bg-slate-900 px-2.5 py-2 text-xs font-medium text-slate-300 hover:border-amber-400/60 hover:text-amber-200 transition-colors shrink-0"
-            >
-              <HelpCircle className="h-4 w-4" aria-hidden="true" />
-              <span className="hidden md:inline">How Stats Work</span>
-            </button>
           </div>
         </div>
       </header>
@@ -81,8 +67,6 @@ export function Layout() {
           <span className="font-mono">WDBF World Championship 2026 · Bangkok</span>
         </div>
       </footer>
-
-      <MethodologyDialog open={showMethod} onClose={() => setShowMethod(false)} />
     </div>
   );
 }

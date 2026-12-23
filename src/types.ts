@@ -297,6 +297,7 @@ export interface VoiceClipDraft {
   mimeType?: string;
   ext?: string;
   kind: "voice" | "marker";
+  uploaded?: boolean;
 }
 
 export interface SubmissionSummary {
