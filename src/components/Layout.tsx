@@ -23,7 +23,7 @@ export function Layout() {
                 OpenDodgeball Stats
               </div>
               <div className="text-[11px] font-mono text-amber-400/90">
-                WC 2026 · DodgeballVision v2.4 (v2 Preview)
+                WC 2026 · DodgeballVision v2.4
               </div>
             </div>
           </NavLink>

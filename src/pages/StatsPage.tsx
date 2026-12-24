@@ -268,16 +268,12 @@ export function StatsPage() {
     }));
   }, [filteredEvents]);
 
-  const ballAndSurvival = useMemo(() => {
-    const shares = overviewSetRows
-      .map((r) => r.set.swedenBallShare)
-      .filter((v): v is number => typeof v === "number");
-    const avgShare = shares.length > 0 ? shares.reduce((a, b) => a + b, 0) / shares.length : null;
+  const survivalStats = useMemo(() => {
     const totCourt = playerRows.reduce((acc, r) => acc + r.courtTimeSec, 0);
     const totDur = playerRows.reduce((acc, r) => acc + r.totalSetDurationSec, 0);
     const avgSurv = totDur > 0 ? totCourt / totDur : null;
     const setsWon = overviewSetRows.filter((r) => r.set.winnerTeamId === focusTeamId).length;
-    return { avgShare, avgSurv, setsWon, setsTotal: overviewSetRows.length };
+    return { avgSurv, setsWon, setsTotal: overviewSetRows.length };
   }, [overviewSetRows, playerRows, focusTeamId]);
 
   const quickLeaders = useMemo(() => {
@@ -535,19 +531,6 @@ export function StatsPage() {
       ),
     },
     {
-      key: "ballShare",
-      label: "Ball %",
-      align: "right",
-      sortable: true,
-      type: "number",
-      sortValue: (r) => r.set.swedenBallShare ?? 0,
-      render: (r) => (
-        <span className="font-mono text-cyan-200">
-          {typeof r.set.swedenBallShare === "number" ? formatPct(r.set.swedenBallShare) : "—"}
-        </span>
-      ),
-    },
-    {
       key: "focus",
       label: `${focusTeam.short} (H/Th)`,
       align: "right",
@@ -610,7 +593,7 @@ export function StatsPage() {
             {showOpponents ? "WC 2026 Statistics (All Teams)" : `Team ${focusTeam.name} Statistics`}
           </h1>
           <p className="text-sm text-slate-400 mt-0.5">
-            {catalog.matches.length} Tier A Foam matches · {totalSetsCount} sets · {totalThrowsCount}{" "}
+            {catalog.matches.length} WC 2026 matches · {totalSetsCount} sets · {totalThrowsCount}{" "}
             tracked throws
           </p>
         </div>
@@ -886,10 +869,10 @@ export function StatsPage() {
 
             <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 flex flex-col justify-between gap-3">
               <div className="flex items-center justify-between">
-                <h2 className="text-sm font-bold text-white">Ball Control &amp; Survival</h2>
+                <h2 className="text-sm font-bold text-white">Survival &amp; Tracked Sets</h2>
                 <Link
                   to="/stats/methodology"
-                  aria-label="Explain ball control and survival metrics"
+                  aria-label="Explain survival and set tracking metrics"
                   className="text-sky-300 hover:text-sky-200"
                 >
                   <HelpCircle className="h-4 w-4" aria-hidden="true" />
@@ -897,20 +880,20 @@ export function StatsPage() {
               </div>
               <div className="grid grid-cols-2 gap-2.5 text-center">
                 <div className="rounded-lg bg-slate-950/80 p-2.5">
-                  <div className="text-[11px] text-slate-400">SWE Ball Share</div>
-                  <div className="font-mono text-lg font-bold text-cyan-300">
-                    {ballAndSurvival.avgShare !== null ? formatPct(ballAndSurvival.avgShare) : "—"}
-                  </div>
-                  <div className="text-[11px] font-mono text-slate-500">
-                    {ballAndSurvival.setsWon}/{ballAndSurvival.setsTotal} sets won*
-                  </div>
-                </div>
-                <div className="rounded-lg bg-slate-950/80 p-2.5">
                   <div className="text-[11px] text-slate-400">Avg Survival</div>
                   <div className="font-mono text-lg font-bold text-sky-300">
-                    {ballAndSurvival.avgSurv !== null ? formatPct(ballAndSurvival.avgSurv) : "—"}
+                    {survivalStats.avgSurv !== null ? formatPct(survivalStats.avgSurv) : "—"}
                   </div>
                   <div className="text-[11px] font-mono text-slate-500">tracked stints</div>
+                </div>
+                <div className="rounded-lg bg-slate-950/80 p-2.5">
+                  <div className="text-[11px] text-slate-400">Sets Tracked</div>
+                  <div className="font-mono text-lg font-bold text-cyan-300">
+                    {survivalStats.setsTotal}
+                  </div>
+                  <div className="text-[11px] font-mono text-slate-500">
+                    {survivalStats.setsWon} SWE won*
+                  </div>
                 </div>
               </div>
             </div>

@@ -3,7 +3,6 @@ import { Link, useSearchParams } from "react-router-dom";
 import {
   CheckCircle2,
   Clock,
-  ExternalLink,
   FastForward,
   Film,
   Flag,
@@ -291,16 +290,6 @@ export function FilmRoomPage() {
             <Mic className="h-3.5 w-3.5" aria-hidden="true" />
             Open in Annotate
           </Link>
-
-          <a
-            href={match.originalVideoUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-slate-800 transition-colors"
-          >
-            <ExternalLink className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
-            Original (Drive)
-          </a>
         </div>
       </div>
 
@@ -352,8 +341,8 @@ export function FilmRoomPage() {
                     {String(currentSet.setNum).padStart(2, "0")}
                   </div>
                   <p className="text-xs text-slate-400 max-w-md">
-                    Expected <code className="text-amber-300">{videoSrc}</code>. Try retrying or
-                    open the original video on Google Drive.
+                    Expected <code className="text-amber-300">{videoSrc}</code>. Try retrying in a
+                    moment.
                   </p>
                   <button
                     type="button"

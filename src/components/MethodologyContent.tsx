@@ -82,11 +82,12 @@ export function MethodologyContent() {
         </div>
         <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
           <h3 className="text-xs font-semibold uppercase tracking-wide text-cyan-300">
-            Ball Control Share
+            Ball Control Share (Paused)
           </h3>
           <p className="mt-1.5 text-xs text-slate-300 leading-relaxed">
-            Mean fraction of detected balls located on Sweden&apos;s half across 1 s court samples
-            during live play (ignoring balls mid-flight).
+            Temporarily hidden while we calibrate near-court vs. far-court perspective bias (near
+            balls appear ~3× larger in pixels than far balls, skewing raw counts toward the near
+            side).
           </p>
         </div>
       </section>
