@@ -313,6 +313,7 @@ export function StatsPage() {
 
   const totalSetsCount = catalog.matches.reduce((a, m) => a + m.setsCount, 0);
   const totalThrowsCount = catalog.matches.reduce((a, m) => a + m.totalThrows, 0);
+  const draftCount = catalog.matches.filter((m) => m.reviewStatus !== "verified").length;
 
   const selectedMatchObj = catalog.matches.find((m) => m.id === selectedMatchId) || null;
 
@@ -1010,12 +1011,20 @@ export function StatsPage() {
             <Info className="h-4 w-4 text-sky-400 shrink-0 mt-0.5" aria-hidden="true" />
             <p>
               <strong>Data Maturity:</strong> <strong>Sweden vs. England (Foam Men)</strong> is{" "}
-              <strong>Verified</strong> against voice annotations; the 6 newer matches are{" "}
-              <strong>Auto-Draft</strong> (Half-1 far-side Sweden players need lineup clicks on{" "}
-              <Link to="/annotate" className="underline text-amber-300 hover:text-amber-200">
-                Annotate
-              </Link>
-              ).{" "}
+              <strong>Verified</strong> against voice annotations
+              {draftCount > 0 ? (
+                <>
+                  ; the {draftCount} other {draftCount === 1 ? "match is" : "matches are"}{" "}
+                  <strong>Auto-Draft</strong> (Half-1 far-side Sweden players need lineup clicks
+                  on{" "}
+                  <Link to="/annotate" className="underline text-amber-300 hover:text-amber-200">
+                    Annotate
+                  </Link>
+                  ).
+                </>
+              ) : (
+                "."
+              )}{" "}
               <Link
                 to="/stats/methodology"
                 className="underline text-sky-300 hover:text-sky-200"

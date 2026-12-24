@@ -108,9 +108,8 @@ export function MethodologyContent() {
             First automated AI pass with zero manual editing yet. Near-court Sweden jerseys are
             auto-read via RapidOCR + local VLM fallback (~83–100% coverage).{" "}
             <strong>Half-1 far-side Sweden players</strong> remain unnamed until someone confirms
-            their 1–6 rush-lineup card on the <strong>Annotate</strong> page. Court 3 source videos
-            are 30 fps frame-doubled, so fast cross-court throws have lower recall until tuned on
-            human-annotated sets.
+            their 1–6 rush-lineup card on the <strong>Annotate</strong> page. 30 fps frame-doubled
+            courts (when enabled) have lower fast-throw recall until tuned on human-annotated sets.
           </p>
         </div>
       </section>

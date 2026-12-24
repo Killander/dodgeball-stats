@@ -11,6 +11,7 @@ Usage:
 """
 from __future__ import annotations
 
+import argparse
 import bisect
 import json
 import re
@@ -29,6 +30,12 @@ DATA_DIR = REPO_DIR / "public" / "data"
 MANIFEST_PATH = V2_DIR / "configs" / "wc2026_tier_a_foam_manifest.json"
 ROSTERS_WC2026 = V2_DIR / "configs" / "wc2026_sweden_rosters.json"
 SQLITE_PATH = V2_DIR / "outputs" / "canonical" / "wc2026_sweden.sqlite"
+
+PUBLISHED_MATCH_IDS = (
+    "wc2026-swe-eng",
+    "wc2026-foam-women-eng",
+    "wc2026-foam-mixed-hkg",
+)
 
 TEAM_STYLES = {
     "sweden": {"name": "Sweden", "short": "SWE", "primaryHex": "#facc15", "accentHex": "#005293"},
@@ -294,7 +301,7 @@ def load_sqlite_meta() -> tuple[dict, dict, dict]:
     return matches_meta, sets_winner, sets_ball_share
 
 
-def export_all_matches() -> None:
+def export_all_matches(only_ids: set[str] | None = None) -> None:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     wc_rosters = json.loads(ROSTERS_WC2026.read_text(encoding="utf-8"))
     sqlite_matches, sqlite_winners, sqlite_ball_shares = load_sqlite_meta()
@@ -333,11 +340,15 @@ def export_all_matches() -> None:
 
     tot_sets_all = 0
     tot_events_all = 0
+    exported_web_mids: set[str] = set()
 
     for entry in manifest:
         manifest_mid = entry["match_id"]
         # Preserve legacy URL/GCS folder for verified Sweden vs England baseline
         web_mid = entry.get("legacy_ev_prefix", manifest_mid)
+        if only_ids is not None and web_mid not in only_ids:
+            continue
+        exported_web_mids.add(web_mid)
         is_verified = entry.get("status") == "done_v2.3"
         review_status = "verified" if is_verified else "auto-draft"
 
@@ -758,6 +769,13 @@ def export_all_matches() -> None:
             f"swe_id={ocr_cov*100:.1f}% ball_share={avg_ball_share} queue={'yes' if queue_file_rel else 'no'}"
         )
 
+    # Prune stale match/queue JSON files for hidden matches (reversible with --all)
+    for subdir in ("matches", "queues"):
+        for stale in (DATA_DIR / subdir).glob("*.json"):
+            if stale.stem not in exported_web_mids:
+                stale.unlink()
+                print(f"  pruned stale {subdir}/{stale.name}")
+
     teams_list = [
         {"id": tid, **TEAM_STYLES.get(tid, {"name": tid.title(), "short": tid[:3].upper(), "primaryHex": "#cbd5e1", "accentHex": "#334155"})}
         for tid in sorted(used_teams, key=lambda x: (0 if x == "sweden" else 1, x))
@@ -791,4 +809,15 @@ def export_all_matches() -> None:
 
 
 if __name__ == "__main__":
-    export_all_matches()
+    ap = argparse.ArgumentParser(description="Export WC 2026 DodgeballVision outputs to public/data.")
+    group = ap.add_mutually_exclusive_group()
+    group.add_argument("--all", action="store_true", help="Export all matches in the manifest.")
+    group.add_argument("--only", help="Comma-separated web match IDs to export.")
+    args = ap.parse_args()
+    if args.all:
+        only_ids = None
+    elif args.only:
+        only_ids = {s.strip() for s in args.only.split(",") if s.strip()}
+    else:
+        only_ids = set(PUBLISHED_MATCH_IDS)
+    export_all_matches(only_ids=only_ids)
