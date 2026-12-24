@@ -27,7 +27,10 @@ from court import CourtGeometry  # noqa: E402
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_DIR / "public" / "data"
-MANIFEST_PATH = V2_DIR / "configs" / "wc2026_tier_a_foam_manifest.json"
+MANIFEST_PATHS = (
+    V2_DIR / "configs" / "wc2026_tier_a_foam_manifest.json",
+    V2_DIR / "configs" / "wc2026_tier_a_cloth_manifest.json",
+)
 ROSTERS_WC2026 = V2_DIR / "configs" / "wc2026_sweden_rosters.json"
 SQLITE_PATH = V2_DIR / "outputs" / "canonical" / "wc2026_sweden.sqlite"
 
@@ -35,19 +38,24 @@ PUBLISHED_MATCH_IDS = (
     "wc2026-swe-eng",
     "wc2026-foam-women-eng",
     "wc2026-foam-mixed-hkg",
+    "wc2026-cloth-mixed-fra",
 )
 
 TEAM_STYLES = {
     "sweden": {"name": "Sweden", "short": "SWE", "primaryHex": "#facc15", "accentHex": "#005293"},
     "england": {"name": "England", "short": "ENG", "primaryHex": "#f8fafc", "accentHex": "#dc2626"},
     "hong-kong": {"name": "Hong Kong", "short": "HKG", "primaryHex": "#ef4444", "accentHex": "#ffffff"},
+    "france": {"name": "France", "short": "FRA", "primaryHex": "#2563eb", "accentHex": "#ef4444"},
     "india": {"name": "India", "short": "IND", "primaryHex": "#fb923c", "accentHex": "#2563eb"},
     "italy": {"name": "Italy", "short": "ITA", "primaryHex": "#3b82f6", "accentHex": "#16a34a"},
     "japan": {"name": "Japan", "short": "JPN", "primaryHex": "#e2e8f0", "accentHex": "#1e293b"},
     "puerto-rico": {"name": "Puerto Rico", "short": "PUR", "primaryHex": "#38bdf8", "accentHex": "#dc2626"},
 }
 
-PLACEHOLDER_PREFIXES = ("SWE-", "ENG-", "HKG-", "IND-", "ITA-", "JPN-", "PUR-", "HON-", "PUE-", "RED-", "TEAL-", "UNKNOWN")
+PLACEHOLDER_PREFIXES = (
+    "SWE-", "ENG-", "HKG-", "FRA-", "IND-", "ITA-", "JPN-", "PUR-",
+    "HON-", "PUE-", "RED-", "TEAL-", "UNKNOWN",
+)
 
 
 def slugify(text: str) -> str:
@@ -302,15 +310,33 @@ def load_sqlite_meta() -> tuple[dict, dict, dict]:
 
 
 def export_all_matches(only_ids: set[str] | None = None) -> None:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    manifest: list[dict] = []
+    for mp in MANIFEST_PATHS:
+        if mp.exists():
+            manifest.extend(json.loads(mp.read_text(encoding="utf-8")))
     wc_rosters = json.loads(ROSTERS_WC2026.read_text(encoding="utf-8"))
     sqlite_matches, sqlite_winners, sqlite_ball_shares = load_sqlite_meta()
 
-    # Build canonical Sweden jersey -> canonical player record across ALL Foam divisions
+    # Build canonical Sweden jersey -> canonical player record across ALL Foam & Cloth divisions.
+    # Foam divisions run first so full surnames (#52 Chegini, #72 Eriksson, #86 Uggla, #78 Sjöberg) win.
     swe_by_jersey: dict[str, dict] = {}
-    swe_surname_to_jersey: dict[str, str] = {"browall": "94", "lindskog": "94"}
-    for div_id in ("foam-men", "foam-women", "foam-mixed"):
+    swe_surname_to_jersey: dict[str, str] = {
+        "browall": "94",
+        "lindskog": "94",
+        "emilia": "52",
+        "lina": "72",
+        "sigrid": "86",
+        "cj": "78",
+        "picasso": "2",
+        "santi": "2",
+    }
+    for div_id in ("foam-men", "foam-women", "foam-mixed", "cloth-mixed", "cloth-men"):
         div_info = wc_rosters.get("divisions", {}).get(div_id, {})
+        lbl = (
+            div_info.get("division_label", div_id)
+            .replace("Foam / ", "Foam ")
+            .replace("Cloth / ", "Cloth ")
+        )
         for p in div_info.get("players", []):
             j = str(int(p["jersey"])) if str(p["jersey"]).isdigit() else str(p["jersey"]).strip()
             sname = str(p["surname"])
@@ -321,14 +347,14 @@ def export_all_matches(only_ids: set[str] | None = None) -> None:
                     "name": sname,
                     "jersey": j,
                     "teamId": "sweden",
-                    "divisions": [div_info["division_label"].replace("Foam / ", "Foam ")],
+                    "divisions": [lbl],
                 }
             else:
-                lbl = div_info["division_label"].replace("Foam / ", "Foam ")
                 if lbl not in swe_by_jersey[j]["divisions"]:
                     swe_by_jersey[j]["divisions"].append(lbl)
-            swe_surname_to_jersey[sname.lower()] = j
-            swe_surname_to_jersey[sname_ascii.lower()] = j
+            swe_surname_to_jersey.setdefault(sname.lower(), j)
+            swe_surname_to_jersey.setdefault(sname_ascii.lower(), j)
+            swe_surname_to_jersey.setdefault(str(p.get("name", "")).strip().lower(), j)
 
     # Global verified players catalog (zero placeholder IDs!)
     catalog_players: dict[str, dict] = {p["id"]: p for p in swe_by_jersey.values()}
@@ -383,13 +409,17 @@ def export_all_matches(only_ids: set[str] | None = None) -> None:
         for p in wc_rosters.get("divisions", {}).get(div_id, {}).get("players", []):
             j = str(int(p["jersey"])) if str(p["jersey"]).isdigit() else str(p["jersey"]).strip()
             pobj = swe_by_jersey[j]
-            div_swe_by_surname[p["surname"].lower()] = pobj
-            div_swe_by_surname[p.get("surname_ascii", p["surname"]).lower()] = pobj
-            match_players_by_key[("sweden", p["surname"].lower())] = pobj
-            match_players_by_key[("sweden", p.get("surname_ascii", p["surname"]).lower())] = pobj
+            for alias_tok in (p["surname"], p.get("surname_ascii", p["surname"]), p.get("name", ""), pobj["name"]):
+                al = str(alias_tok or "").strip().lower()
+                if al:
+                    div_swe_by_surname[al] = pobj
+                    match_players_by_key[("sweden", al)] = pobj
             if j == "94":
                 div_swe_by_surname["browall"] = pobj
                 match_players_by_key[("sweden", "browall")] = pobj
+            if j == "2":
+                div_swe_by_surname["picasso"] = pobj
+                match_players_by_key[("sweden", "picasso")] = pobj
 
         opp_jersey_lookup: dict[str, str] = {}
         for r_item in rosters_cfg.get("rosters", {}).get(team_b_name, []):

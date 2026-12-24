@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:24:47Z",
+  "generatedAt": "2026-12-24T04:22:49Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -26,6 +26,13 @@
       "accentHex": "#dc2626"
     },
     {
+      "id": "france",
+      "name": "France",
+      "short": "FRA",
+      "primaryHex": "#2563eb",
+      "accentHex": "#ef4444"
+    },
+    {
       "id": "hong-kong",
       "name": "Hong Kong",
       "short": "HKG",
@@ -34,6 +41,46 @@
     }
   ],
   "players": [
+    {
+      "id": "swe-2-santi",
+      "name": "Santi",
+      "jersey": "2",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
+    {
+      "id": "swe-6-ben",
+      "name": "Ben",
+      "jersey": "6",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
+    {
+      "id": "swe-7-fai",
+      "name": "Fai",
+      "jersey": "7",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
+    {
+      "id": "swe-8-will",
+      "name": "Will",
+      "jersey": "8",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
     {
       "id": "swe-11-lundholm",
       "name": "Lundholm",
@@ -73,6 +120,16 @@
       ]
     },
     {
+      "id": "swe-20-bob",
+      "name": "Bob",
+      "jersey": "20",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
+    {
       "id": "swe-21-bostrom",
       "name": "Bostr\u00f6m",
       "jersey": "21",
@@ -80,6 +137,26 @@
       "divisions": [
         "Foam Men's",
         "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-29-axel",
+      "name": "Axel",
+      "jersey": "29",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
+      ]
+    },
+    {
+      "id": "swe-30-poyser",
+      "name": "Poyser",
+      "jersey": "30",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
       ]
     },
     {
@@ -92,12 +169,31 @@
       ]
     },
     {
+      "id": "swe-35-karin",
+      "name": "Karin",
+      "jersey": "35",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed"
+      ]
+    },
+    {
       "id": "swe-38-khan",
       "name": "Khan",
       "jersey": "38",
       "teamId": "sweden",
       "divisions": [
         "Foam Men's"
+      ]
+    },
+    {
+      "id": "swe-40-joel",
+      "name": "Joel",
+      "jersey": "40",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
       ]
     },
     {
@@ -116,7 +212,8 @@
       "jersey": "52",
       "teamId": "sweden",
       "divisions": [
-        "Foam Women's"
+        "Foam Women's",
+        "Cloth Mixed"
       ]
     },
     {
@@ -162,7 +259,18 @@
       "jersey": "72",
       "teamId": "sweden",
       "divisions": [
-        "Foam Women's"
+        "Foam Women's",
+        "Cloth Mixed"
+      ]
+    },
+    {
+      "id": "swe-76-yiannis",
+      "name": "Yiannis",
+      "jersey": "76",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
       ]
     },
     {
@@ -171,7 +279,17 @@
       "jersey": "78",
       "teamId": "sweden",
       "divisions": [
-        "Foam Men's"
+        "Foam Men's",
+        "Cloth Men's"
+      ]
+    },
+    {
+      "id": "swe-83-elvin",
+      "name": "Elvin",
+      "jersey": "83",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Men's"
       ]
     },
     {
@@ -181,7 +299,8 @@
       "teamId": "sweden",
       "divisions": [
         "Foam Women's",
-        "Foam Mixed"
+        "Foam Mixed",
+        "Cloth Mixed"
       ]
     },
     {
@@ -241,6 +360,16 @@
       "divisions": [
         "Foam Men's",
         "Foam Mixed"
+      ]
+    },
+    {
+      "id": "swe-97-edmund",
+      "name": "Edmund",
+      "jersey": "97",
+      "teamId": "sweden",
+      "divisions": [
+        "Cloth Mixed",
+        "Cloth Men's"
       ]
     },
     {
@@ -421,6 +550,47 @@
       "originalVideoUrl": "https://drive.google.com/drive/search?q=Hong%20Kong%20vs%20Sweden%20[Foam%20Mixed]",
       "dataFile": "/data/matches/wc2026-foam-mixed-hkg.json",
       "queueFile": "/data/queues/wc2026-foam-mixed-hkg.json"
+    },
+    {
+      "id": "wc2026-cloth-mixed-fra",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. France",
+      "division": "Cloth Mixed",
+      "date": "2026-12-07",
+      "venue": "Ct 1 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 1",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "5\u201327",
+      "teamAId": "sweden",
+      "teamBId": "france",
+      "setsCount": 16,
+      "totalThrows": 211,
+      "viterbiMatched": 38,
+      "viterbiTotal": 97,
+      "sweNearOcrCoverage": 0.938,
+      "swedenBallShare": 0.518,
+      "teamTotals": {
+        "sweden": {
+          "throws": 105,
+          "hits": 13,
+          "blocksMade": 17,
+          "catchesMade": 4,
+          "misses": 63,
+          "hitRate": 0.124
+        },
+        "france": {
+          "throws": 106,
+          "hits": 20,
+          "blocksMade": 20,
+          "catchesMade": 10,
+          "misses": 66,
+          "hitRate": 0.189
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=France%20vs%20Sweden%20[Cloth%20Mixed]",
+      "dataFile": "/data/matches/wc2026-cloth-mixed-fra.json",
+      "queueFile": "/data/queues/wc2026-cloth-mixed-fra.json"
     }
   ]
 }
