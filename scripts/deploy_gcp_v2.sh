@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Rebuild and deploy OpenDodgeball Stats v2 (Node SPA + GCS feedback API) to Cloud Run.
-# Leaves v1 Cloud Run service `dodgeball-stats` completely untouched.
+# Rebuild and deploy OpenDodgeball Stats (Node SPA + GCS feedback API) to Cloud Run
+# on the canonical `dodgeball-stats` service.
 set -euo pipefail
 
 PROJECT_ID="${GCP_PROJECT:-opendodgeball-stats}"
 REGION="${GCP_REGION:-europe-north1}"
-SERVICE="${CLOUD_RUN_SERVICE:-dodgeball-stats-v2}"
+SERVICE="${CLOUD_RUN_SERVICE:-dodgeball-stats}"
 VIDEO_BUCKET="${VIDEO_BUCKET:-opendodgeball-stats-videos}"
 FEEDBACK_BUCKET="${FEEDBACK_BUCKET:-opendodgeball-stats-feedback}"
 IMAGE="${REGION}-docker.pkg.dev/${PROJECT_ID}/dodgeball-stats/app-v2:latest"
@@ -33,7 +33,8 @@ gcloud run deploy "${SERVICE}" \
   --memory=512Mi \
   --min-instances=0 \
   --max-instances=2 \
-  --set-env-vars="FEEDBACK_BUCKET=${FEEDBACK_BUCKET}"
+  --set-env-vars="FEEDBACK_BUCKET=${FEEDBACK_BUCKET}" \
+  --quiet
 
-URL=$(gcloud run services describe "${SERVICE}" --project="${PROJECT_ID}" --region="${REGION}" --format="value(status.url)")
-echo "Live v2 URL: ${URL}"
+URL=$(gcloud run services describe "${SERVICE}" --project="${PROJECT_ID}" --region="${REGION}" --format="value(status.url)" --quiet)
+echo "Live URL: ${URL}"
