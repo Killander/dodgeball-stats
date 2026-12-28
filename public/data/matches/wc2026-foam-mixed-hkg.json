@@ -11,7 +11,7 @@
   "officialScore": "4\u20139",
   "viterbiMatched": 52,
   "viterbiTotal": 67,
-  "sweNearOcrCoverage": 0.933,
+  "sweNearOcrCoverage": 0.967,
   "swedenBallShare": 0.396,
   "queueFile": "/data/queues/wc2026-foam-mixed-hkg.json",
   "focusTeamId": "sweden",
@@ -2079,9 +2079,9 @@
           "slot": "N2"
         },
         {
-          "playerId": "",
-          "name": "SWE-N3",
-          "jersey": "",
+          "playerId": "swe-89-hammarstrom",
+          "name": "Hammarstr\u00f6m",
+          "jersey": "89",
           "slot": "N3"
         },
         {
@@ -2132,6 +2132,20 @@
             ],
             [
               93.3,
+              240.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 240.0,
+          "setDurationSec": 240.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
               240.0
             ]
           ],
@@ -14758,8 +14772,8 @@
       "isNearThrow": false,
       "throwerName": "HON-F5",
       "throwerPlayerId": null,
-      "targetName": "SWE-N3",
-      "targetPlayerId": null,
+      "targetName": "Hammarstr\u00f6m",
+      "targetPlayerId": "swe-89-hammarstrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 34.0,
@@ -14873,8 +14887,8 @@
       "teamId": "sweden",
       "defTeamId": "hong-kong",
       "isNearThrow": true,
-      "throwerName": "SWE-N3",
-      "throwerPlayerId": null,
+      "throwerName": "Hammarstr\u00f6m",
+      "throwerPlayerId": "swe-89-hammarstrom",
       "targetName": "HON-F1",
       "targetPlayerId": null,
       "result": "Miss",
@@ -15070,8 +15084,8 @@
       "isNearThrow": false,
       "throwerName": "HON-F2",
       "throwerPlayerId": null,
-      "targetName": "SWE-N3",
-      "targetPlayerId": null,
+      "targetName": "Hammarstr\u00f6m",
+      "targetPlayerId": "swe-89-hammarstrom",
       "result": "Miss",
       "isBlock": false,
       "peakSpeedMps": 22.1,
@@ -15185,8 +15199,8 @@
       "teamId": "sweden",
       "defTeamId": "hong-kong",
       "isNearThrow": true,
-      "throwerName": "SWE-N3",
-      "throwerPlayerId": null,
+      "throwerName": "Hammarstr\u00f6m",
+      "throwerPlayerId": "swe-89-hammarstrom",
       "targetName": "HON-F4",
       "targetPlayerId": null,
       "result": "Miss",
@@ -15497,8 +15511,8 @@
       "teamId": "sweden",
       "defTeamId": "hong-kong",
       "isNearThrow": true,
-      "throwerName": "SWE-N3",
-      "throwerPlayerId": null,
+      "throwerName": "Hammarstr\u00f6m",
+      "throwerPlayerId": "swe-89-hammarstrom",
       "targetName": "HON-F2",
       "targetPlayerId": null,
       "result": "Miss",

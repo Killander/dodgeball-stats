@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:29:36Z",
+  "generatedAt": "2026-12-28T18:39:54Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -330,7 +330,8 @@
       "jersey": "89",
       "teamId": "sweden",
       "divisions": [
-        "Foam Men's"
+        "Foam Men's",
+        "Foam Mixed"
       ]
     },
     {
@@ -528,7 +529,7 @@
       "totalThrows": 346,
       "viterbiMatched": 52,
       "viterbiTotal": 67,
-      "sweNearOcrCoverage": 0.933,
+      "sweNearOcrCoverage": 0.967,
       "swedenBallShare": 0.396,
       "teamTotals": {
         "sweden": {
