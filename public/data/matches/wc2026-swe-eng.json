@@ -27,19 +27,19 @@
   "teamTotals": {
     "sweden": {
       "throws": 140,
-      "hits": 24,
+      "hits": 25,
       "blocksMade": 10,
-      "catchesMade": 1,
-      "misses": 94,
-      "hitRate": 0.171
+      "catchesMade": 2,
+      "misses": 93,
+      "hitRate": 0.179
     },
     "england": {
-      "throws": 158,
+      "throws": 159,
       "hits": 41,
       "blocksMade": 17,
       "catchesMade": 5,
       "misses": 107,
-      "hitRate": 0.259
+      "hitRate": 0.258
     }
   },
   "sets": [
@@ -741,7 +741,7 @@
       "nearTeamId": "england",
       "farTeamId": "sweden",
       "winnerTeamId": "england",
-      "swedenBallShare": 0.15,
+      "swedenBallShare": 0.151,
       "videoFile": "set04_verified.mp4",
       "notes": "Half 1 Set 3 (final set before halftime 1015..1295s)",
       "nearLineup": [
@@ -983,17 +983,17 @@
           "throws": 12,
           "hits": 1,
           "blocksMade": 0,
-          "catchesMade": 0,
+          "catchesMade": 1,
           "misses": 11,
           "hitRate": 0.083
         },
         "england": {
-          "throws": 9,
+          "throws": 10,
           "hits": 3,
           "blocksMade": 0,
           "catchesMade": 0,
           "misses": 6,
-          "hitRate": 0.333
+          "hitRate": 0.3
         }
       },
       "viterbiHitsCount": 6,
@@ -1431,11 +1431,11 @@
       "teamStats": {
         "sweden": {
           "throws": 7,
-          "hits": 1,
+          "hits": 2,
           "blocksMade": 1,
           "catchesMade": 0,
-          "misses": 4,
-          "hitRate": 0.143
+          "misses": 3,
+          "hitRate": 0.286
         },
         "england": {
           "throws": 9,
@@ -5771,6 +5771,45 @@
       "multiBallGroupSize": 1
     },
     {
+      "id": "wc2026-swe-eng-s04-e22",
+      "matchId": "wc2026-swe-eng",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 981.7,
+      "clipTimeSec": 189.7,
+      "endClipTimeSec": 192.2,
+      "teamId": "england",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "O'Regan",
+      "throwerPlayerId": "eng-22-oregan",
+      "targetName": "Bridger",
+      "targetPlayerId": "swe-32-bridger",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 0.0,
+      "startCourtM": [
+        11.87,
+        6.25
+      ],
+      "endCourtM": [
+        1.31,
+        -0.8
+      ],
+      "normStartM": [
+        6.13,
+        2.75
+      ],
+      "normEndM": [
+        16.69,
+        9.8
+      ],
+      "notes": "human_review (Adnan Khan): pop-up catch by Jonathan Bridger on far right at 03:11 (O'Regan exits right, Sweden re-enters at 03:13)",
+      "humanVerified": true,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
       "id": "wc2026-swe-eng-s05-e01",
       "matchId": "wc2026-swe-eng",
       "setNum": 5,
@@ -7247,8 +7286,8 @@
         12.25,
         8.1
       ],
-      "notes": "viterbi_hit(elim=1565.5s,dt=4.1s,dpx=0)",
-      "humanVerified": false,
+      "notes": "human_review (Adnan Khan): confirmed Adnan Khan hit on England F1 at 00:41",
+      "humanVerified": true,
       "isMultiBallSync": false,
       "multiBallGroupSize": 1
     },
@@ -7302,11 +7341,11 @@
       "teamId": "sweden",
       "defTeamId": "england",
       "isNearThrow": true,
-      "throwerName": "Johansson",
-      "throwerPlayerId": "swe-50-johansson",
-      "targetName": "ENG-F2",
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
+      "targetName": "ENG-F6",
       "targetPlayerId": null,
-      "result": "Miss",
+      "result": "Hit",
       "isBlock": false,
       "peakSpeedMps": 52.0,
       "startCourtM": [
@@ -7325,8 +7364,8 @@
         10.51,
         2.52
       ],
-      "notes": "",
-      "humanVerified": false,
+      "notes": "human_review (Adnan Khan): Olsson hit on England F6 (walks off right sideline at 00:45-00:47; was misattributed to Johansson Miss)",
+      "humanVerified": true,
       "isMultiBallSync": false,
       "multiBallGroupSize": 1
     },

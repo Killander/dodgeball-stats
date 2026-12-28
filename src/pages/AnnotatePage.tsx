@@ -36,6 +36,56 @@ import { buildZipBytes } from "../lib/zip";
 type SourceMode = "hosted" | "local";
 type PanelTab = "queue" | "timeline";
 
+interface AnnotateDraftStorage {
+  version: 1;
+  savedAt: string;
+  dirtyLineups: Record<string, Record<string, string>>;
+  queueResponses: Record<string, { status: string; action?: string; note?: string; updatedAt: string }>;
+  uploadedLineupSnapshots: Record<string, string>;
+  uploadedResponseSnapshots: Record<string, string>;
+  sessionNote: string;
+  lastSubmittedNote: string;
+  queueIdx: number;
+}
+
+const DRAFT_STORAGE_PREFIX = "dv_annotate_draft_v1:";
+
+function loadLocalDraft(matchId: string): AnnotateDraftStorage | null {
+  try {
+    const raw = window.localStorage.getItem(`${DRAFT_STORAGE_PREFIX}${matchId}`);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<AnnotateDraftStorage>;
+    if (parsed.version !== 1) return null;
+    return {
+      version: 1,
+      savedAt: typeof parsed.savedAt === "string" ? parsed.savedAt : "",
+      dirtyLineups: parsed.dirtyLineups && typeof parsed.dirtyLineups === "object" ? parsed.dirtyLineups : {},
+      queueResponses: parsed.queueResponses && typeof parsed.queueResponses === "object" ? parsed.queueResponses : {},
+      uploadedLineupSnapshots:
+        parsed.uploadedLineupSnapshots && typeof parsed.uploadedLineupSnapshots === "object"
+          ? parsed.uploadedLineupSnapshots
+          : {},
+      uploadedResponseSnapshots:
+        parsed.uploadedResponseSnapshots && typeof parsed.uploadedResponseSnapshots === "object"
+          ? parsed.uploadedResponseSnapshots
+          : {},
+      sessionNote: typeof parsed.sessionNote === "string" ? parsed.sessionNote : "",
+      lastSubmittedNote: typeof parsed.lastSubmittedNote === "string" ? parsed.lastSubmittedNote : "",
+      queueIdx: typeof parsed.queueIdx === "number" && parsed.queueIdx >= 0 ? parsed.queueIdx : 0,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function saveLocalDraft(matchId: string, draft: AnnotateDraftStorage): void {
+  try {
+    window.localStorage.setItem(`${DRAFT_STORAGE_PREFIX}${matchId}`, JSON.stringify(draft));
+  } catch {
+    // ignore quota / private-mode storage errors
+  }
+}
+
 const SPEEDS = [0.5, 0.75, 1, 1.5];
 
 function isTextInputTarget(el: EventTarget | null): boolean {
@@ -111,6 +161,7 @@ export function AnnotatePage() {
   const timerRef = useRef<number | null>(null);
   const recMetaRef = useRef<{ setNum: number; clipSec: number; matchSec: number; wasPlaying: boolean; queueItemId: string | null } | null>(null);
   const pendingSeekRef = useRef<{ sec: number; autoPlay: boolean } | null>(null);
+  const hydratedMatchIdRef = useRef<string | null>(null);
 
   const flashToast = useCallback((msg: string) => {
     setSavedToast(msg);
@@ -151,10 +202,50 @@ export function AnnotatePage() {
     const entry = catalog.matches.find((m) => m.id === selectedMatchId);
     if (!entry) return;
     let cancelled = false;
-    setDirtyLineupIds(new Set());
-    setUploadedLineupSnapshots({});
-    setUploadedResponseSnapshots({});
-    setLastSubmittedNote("");
+    hydratedMatchIdRef.current = null;
+    const savedDraft = loadLocalDraft(entry.id);
+
+    const hydrateDraftMeta = (q: ReviewQueuePayload | null) => {
+      const pre: Record<string, Record<string, string>> = {};
+      if (q) {
+        for (const item of q.items) {
+          if (item.type === "lineup" && item.slots) {
+            const map: Record<string, string> = {};
+            for (const sl of item.slots) {
+              if (sl.suggestedName) map[sl.slot] = sl.suggestedName;
+            }
+            if (Object.keys(map).length > 0) pre[item.id] = map;
+          }
+        }
+      }
+      const restoredDirtyIds = new Set<string>();
+      if (savedDraft) {
+        for (const [id, sel] of Object.entries(savedDraft.dirtyLineups)) {
+          pre[id] = { ...(pre[id] || {}), ...sel };
+          restoredDirtyIds.add(id);
+        }
+      }
+      setLineupSelections(pre);
+      setDirtyLineupIds(restoredDirtyIds);
+      setQueueResponses(savedDraft?.queueResponses || {});
+      setUploadedLineupSnapshots(savedDraft?.uploadedLineupSnapshots || {});
+      setUploadedResponseSnapshots(savedDraft?.uploadedResponseSnapshots || {});
+      setSessionNote(savedDraft?.sessionNote || "");
+      setLastSubmittedNote(savedDraft?.lastSubmittedNote || "");
+      const maxIdx = q ? Math.max(0, q.items.length - 1) : 0;
+      setQueueIdx(Math.min(savedDraft?.queueIdx || 0, maxIdx));
+      hydratedMatchIdRef.current = entry.id;
+
+      if (
+        savedDraft &&
+        (restoredDirtyIds.size > 0 ||
+          Object.keys(savedDraft.queueResponses).length > 0 ||
+          savedDraft.sessionNote.trim().length > 0)
+      ) {
+        flashToast("Restored saved local draft for this match");
+      }
+    };
+
     loadMatch(entry.id, entry.dataFile)
       .then((m) => {
         if (cancelled) return;
@@ -171,34 +262,58 @@ export function AnnotatePage() {
       fetch(entry.queueFile)
         .then((r) => (r.ok ? r.json() : null))
         .then((q: ReviewQueuePayload | null) => {
-          if (cancelled || !q) return;
+          if (cancelled) return;
           setQueue(q);
-          setQueueIdx(0);
-          // Pre-fill any OCR-verified lineup slots
-          const pre: Record<string, Record<string, string>> = {};
-          for (const item of q.items) {
-            if (item.type === "lineup" && item.slots) {
-              const map: Record<string, string> = {};
-              for (const sl of item.slots) {
-                if (sl.suggestedName) map[sl.slot] = sl.suggestedName;
-              }
-              if (Object.keys(map).length > 0) pre[item.id] = map;
-            }
-          }
-          setLineupSelections(pre);
-          setQueueResponses({});
+          hydrateDraftMeta(q);
         })
         .catch(() => {
-          if (!cancelled) setQueue(null);
+          if (!cancelled) {
+            setQueue(null);
+            hydrateDraftMeta(null);
+          }
         });
     } else {
       setQueue(null);
+      hydrateDraftMeta(null);
     }
 
     return () => {
       cancelled = true;
     };
   }, [catalog, selectedMatchId, sourceMode]);
+
+  // Auto-persist lineup edits, queue responses, and session note in localStorage per match
+  useEffect(() => {
+    if (sourceMode !== "hosted" || hydratedMatchIdRef.current !== selectedMatchId) return;
+    const dirtyLineups: Record<string, Record<string, string>> = {};
+    for (const id of dirtyLineupIds) {
+      if (lineupSelections[id]) {
+        dirtyLineups[id] = lineupSelections[id];
+      }
+    }
+    saveLocalDraft(selectedMatchId, {
+      version: 1,
+      savedAt: new Date().toISOString(),
+      dirtyLineups,
+      queueResponses,
+      uploadedLineupSnapshots,
+      uploadedResponseSnapshots,
+      sessionNote,
+      lastSubmittedNote,
+      queueIdx,
+    });
+  }, [
+    sourceMode,
+    selectedMatchId,
+    lineupSelections,
+    dirtyLineupIds,
+    queueResponses,
+    uploadedLineupSnapshots,
+    uploadedResponseSnapshots,
+    sessionNote,
+    lastSubmittedNote,
+    queueIdx,
+  ]);
 
   useEffect(() => {
     return () => {

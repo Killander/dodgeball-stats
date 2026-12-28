@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:18:44Z",
+  "generatedAt": "2026-12-28T22:10:03Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -558,7 +558,7 @@
       "teamAId": "sweden",
       "teamBId": "england",
       "setsCount": 11,
-      "totalThrows": 298,
+      "totalThrows": 299,
       "viterbiMatched": 59,
       "viterbiTotal": 78,
       "sweNearOcrCoverage": 1.0,
@@ -566,19 +566,19 @@
       "teamTotals": {
         "sweden": {
           "throws": 140,
-          "hits": 24,
+          "hits": 25,
           "blocksMade": 10,
-          "catchesMade": 1,
-          "misses": 94,
-          "hitRate": 0.171
+          "catchesMade": 2,
+          "misses": 93,
+          "hitRate": 0.179
         },
         "england": {
-          "throws": 158,
+          "throws": 159,
           "hits": 41,
           "blocksMade": 17,
           "catchesMade": 5,
           "misses": 107,
-          "hitRate": 0.259
+          "hitRate": 0.258
         }
       },
       "originalVideoUrl": "https://drive.google.com/drive/search?q=2026-12-07%20Foam%20VM%20Men%20Sweden%20vs%20England%2011:30%20-%2012:40",
