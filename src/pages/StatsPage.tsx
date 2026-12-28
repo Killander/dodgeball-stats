@@ -27,6 +27,7 @@ import {
   aggregateTeams,
   formatDurationMmSs,
   formatPct,
+  getStatsMatches,
   getTeamMap,
   loadAllMatches,
   loadCatalog,
@@ -104,7 +105,7 @@ export function StatsPage() {
 
   const divisions = useMemo(() => {
     const s = new Set<string>();
-    for (const m of catalog?.matches || []) s.add(m.division);
+    for (const m of catalog ? getStatsMatches(catalog) : []) s.add(m.division);
     return [...s].sort();
   }, [catalog]);
 
@@ -307,11 +308,13 @@ export function StatsPage() {
   const focusAgg = teamAggs[focusTeamId];
   const maxLaneHitRate = Math.max(0.01, ...laneStats.map((l) => l.hitRate));
 
-  const totalSetsCount = catalog.matches.reduce((a, m) => a + m.setsCount, 0);
-  const totalThrowsCount = catalog.matches.reduce((a, m) => a + m.totalThrows, 0);
-  const draftCount = catalog.matches.filter((m) => m.reviewStatus !== "verified").length;
+  const statsCatalogMatches = getStatsMatches(catalog);
+  const rawFilmCount = catalog.matches.length - statsCatalogMatches.length;
+  const totalSetsCount = statsCatalogMatches.reduce((a, m) => a + m.setsCount, 0);
+  const totalThrowsCount = statsCatalogMatches.reduce((a, m) => a + m.totalThrows, 0);
+  const draftCount = statsCatalogMatches.filter((m) => m.reviewStatus !== "verified").length;
 
-  const selectedMatchObj = catalog.matches.find((m) => m.id === selectedMatchId) || null;
+  const selectedMatchObj = statsCatalogMatches.find((m) => m.id === selectedMatchId) || null;
 
   const hasFilters =
     divisionFilter !== "all" ||
@@ -578,7 +581,7 @@ export function StatsPage() {
 
   const subTabs: { id: StatsTab; to: string; label: string; icon: typeof LayoutDashboard; count?: number }[] = [
     { id: "overview", to: "/stats", label: "Overview", icon: LayoutDashboard },
-    { id: "matches", to: "/stats/matches", label: "Matches", icon: Trophy, count: catalog.matches.length },
+    { id: "matches", to: "/stats/matches", label: "Matches", icon: Trophy, count: statsCatalogMatches.length },
     { id: "players", to: "/stats/players", label: "Players", icon: Users, count: playerRows.length },
     { id: "shots", to: "/stats/shots", label: "Shot Map", icon: Crosshair },
     { id: "methodology", to: "/stats/methodology", label: "How Stats Work", icon: HelpCircle },
@@ -593,8 +596,16 @@ export function StatsPage() {
             {showOpponents ? "WC 2026 Statistics (All Teams)" : `Team ${focusTeam.name} Statistics`}
           </h1>
           <p className="text-sm text-slate-400 mt-0.5">
-            {catalog.matches.length} WC 2026 matches · {totalSetsCount} sets · {totalThrowsCount}{" "}
-            tracked throws
+            {statsCatalogMatches.length} WC 2026 matches · {totalSetsCount} sets ·{" "}
+            {totalThrowsCount} tracked throws
+            {rawFilmCount > 0 && (
+              <>
+                {" · "}
+                <Link to="/film" className="text-sky-300 hover:text-sky-200 underline-offset-2 hover:underline">
+                  +{rawFilmCount} raw {rawFilmCount === 1 ? "game" : "games"} in Film Room
+                </Link>
+              </>
+            )}
           </p>
         </div>
 

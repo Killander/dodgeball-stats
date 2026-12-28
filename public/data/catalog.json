@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:39:54Z",
+  "generatedAt": "2026-12-28T18:52:38Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -17,6 +17,13 @@
       "short": "SWE",
       "primaryHex": "#facc15",
       "accentHex": "#005293"
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "short": "AUS",
+      "primaryHex": "#eab308",
+      "accentHex": "#15803d"
     },
     {
       "id": "england",
@@ -593,6 +600,43 @@
       "originalVideoUrl": "https://drive.google.com/drive/search?q=France%20vs%20Sweden%20[Cloth%20Mixed]",
       "dataFile": "/data/matches/wc2026-cloth-mixed-fra.json",
       "queueFile": "/data/queues/wc2026-cloth-mixed-fra.json"
+    },
+    {
+      "id": "wc2026-foam-men-aus",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Australia",
+      "division": "Foam Men",
+      "date": "2026-12-09",
+      "venue": "Ct 7 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 7",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "4\u20139",
+      "teamAId": "sweden",
+      "teamBId": "australia",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "australia": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-men-aus.json"
     }
   ]
 }

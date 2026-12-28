@@ -1,6 +1,6 @@
 export type EventResult = "Hit" | "Block" | "Catch" | "Miss";
 
-export type ReviewStatus = "verified" | "auto-draft";
+export type ReviewStatus = "verified" | "auto-draft" | "film-only";
 
 export interface TeamInfo {
   id: string;
@@ -55,6 +55,7 @@ export interface MatchCatalogEntry {
   swedenBallShare?: number | null;
   teamTotals: Record<string, TeamStatSummary>;
   originalVideoUrl: string;
+  videoBaseUrl?: string;
   dataFile: string;
   queueFile?: string;
   validation?: {
@@ -116,6 +117,7 @@ export interface SetData {
   winnerTeamId?: string | null;
   swedenBallShare?: number | null;
   videoFile: string;
+  label?: string;
   notes: string;
   nearLineup: LineupPlayer[];
   farLineup?: LineupPlayer[];
@@ -174,6 +176,7 @@ export interface MatchData {
   teamAId: string;
   teamBId: string;
   originalVideoUrl: string;
+  videoBaseUrl?: string;
   pipelineVersion: string;
   court: {
     lengthM: number;

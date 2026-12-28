@@ -30,12 +30,22 @@ export async function loadMatch(matchId: string, dataFile?: string): Promise<Mat
   return data;
 }
 
-export async function loadAllMatches(catalog: Catalog): Promise<MatchData[]> {
-  return Promise.all(catalog.matches.map((m) => loadMatch(m.id, m.dataFile)));
+export function getStatsMatches(catalog: Catalog) {
+  return catalog.matches.filter((m) => m.reviewStatus !== "film-only");
 }
 
-export function getVideoUrl(matchId: string, videoFile: string): string {
-  const base = (import.meta.env.VITE_VIDEO_BASE_URL || "").trim().replace(/\/+$/, "");
+export async function loadAllMatches(catalog: Catalog): Promise<MatchData[]> {
+  return Promise.all(getStatsMatches(catalog).map((m) => loadMatch(m.id, m.dataFile)));
+}
+
+export function getVideoUrl(
+  matchId: string,
+  videoFile: string,
+  overrideBaseUrl?: string,
+): string {
+  const base = (overrideBaseUrl || import.meta.env.VITE_VIDEO_BASE_URL || "")
+    .trim()
+    .replace(/\/+$/, "");
   if (base) return `${base}/${matchId}/${videoFile}`;
   return `/videos/${matchId}/${videoFile}`;
 }

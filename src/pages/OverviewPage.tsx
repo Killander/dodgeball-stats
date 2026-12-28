@@ -17,6 +17,7 @@ import {
   aggregatePlayers,
   formatDurationMmSs,
   formatPct,
+  getStatsMatches,
   getTeamMap,
   loadAllMatches,
   loadCatalog,
@@ -154,7 +155,7 @@ export function OverviewPage() {
         </div>
 
         <div className="grid gap-4">
-          {catalog.matches.map((m) => {
+          {getStatsMatches(catalog).map((m) => {
             const teamA = teamMap.get(m.teamAId)!;
             const teamB = teamMap.get(m.teamBId)!;
             const primary = m.teamAId === focusTeamId ? teamA : teamB;

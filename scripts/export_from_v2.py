@@ -41,15 +41,31 @@ PUBLISHED_MATCH_IDS = (
     "wc2026-cloth-mixed-fra",
 )
 
+RAW_FILM_MANIFEST = REPO_DIR / "scripts" / "raw_film_matches.json"
+
 TEAM_STYLES = {
     "sweden": {"name": "Sweden", "short": "SWE", "primaryHex": "#facc15", "accentHex": "#005293"},
     "england": {"name": "England", "short": "ENG", "primaryHex": "#f8fafc", "accentHex": "#dc2626"},
     "hong-kong": {"name": "Hong Kong", "short": "HKG", "primaryHex": "#ef4444", "accentHex": "#ffffff"},
     "france": {"name": "France", "short": "FRA", "primaryHex": "#2563eb", "accentHex": "#ef4444"},
+    "australia": {"name": "Australia", "short": "AUS", "primaryHex": "#eab308", "accentHex": "#15803d"},
+    "argentina": {"name": "Argentina", "short": "ARG", "primaryHex": "#38bdf8", "accentHex": "#ffffff"},
+    "austria": {"name": "Austria", "short": "AUT", "primaryHex": "#ef4444", "accentHex": "#ffffff"},
+    "chinese-taipei": {"name": "Chinese Taipei", "short": "TPE", "primaryHex": "#2563eb", "accentHex": "#ef4444"},
+    "cote-d-ivoire": {"name": "Côte d'Ivoire", "short": "CIV", "primaryHex": "#f97316", "accentHex": "#16a34a"},
+    "germany": {"name": "Germany", "short": "GER", "primaryHex": "#f8fafc", "accentHex": "#1e293b"},
     "india": {"name": "India", "short": "IND", "primaryHex": "#fb923c", "accentHex": "#2563eb"},
+    "ireland": {"name": "Ireland", "short": "IRL", "primaryHex": "#16a34a", "accentHex": "#f97316"},
     "italy": {"name": "Italy", "short": "ITA", "primaryHex": "#3b82f6", "accentHex": "#16a34a"},
-    "japan": {"name": "Japan", "short": "JPN", "primaryHex": "#e2e8f0", "accentHex": "#1e293b"},
+    "japan": {"name": "Japan", "short": "JPN", "primaryHex": "#e2e8f0", "accentHex": "#dc2626"},
+    "malaysia": {"name": "Malaysia", "short": "MAS", "primaryHex": "#facc15", "accentHex": "#1e293b"},
+    "new-zealand": {"name": "New Zealand", "short": "NZL", "primaryHex": "#94a3b8", "accentHex": "#0f172a"},
     "puerto-rico": {"name": "Puerto Rico", "short": "PUR", "primaryHex": "#38bdf8", "accentHex": "#dc2626"},
+    "singapore": {"name": "Singapore", "short": "SGP", "primaryHex": "#ef4444", "accentHex": "#ffffff"},
+    "south-africa": {"name": "South Africa", "short": "RSA", "primaryHex": "#16a34a", "accentHex": "#facc15"},
+    "united-states": {"name": "United States", "short": "USA", "primaryHex": "#2563eb", "accentHex": "#dc2626"},
+    "venezuela": {"name": "Venezuela", "short": "VEN", "primaryHex": "#991b1b", "accentHex": "#facc15"},
+    "wales": {"name": "Wales", "short": "WAL", "primaryHex": "#dc2626", "accentHex": "#16a34a"},
 }
 
 PLACEHOLDER_PREFIXES = (
@@ -798,6 +814,98 @@ def export_all_matches(only_ids: set[str] | None = None) -> None:
             f"events={len(exported_events):3d} viterbi={v_matched_tot}/{v_total_tot} "
             f"swe_id={ocr_cov*100:.1f}% ball_share={avg_ball_share} queue={'yes' if queue_file_rel else 'no'}"
         )
+
+    # Export raw film-only matches (hosted on Cloudflare R2, no AI overlay or stats yet)
+    if RAW_FILM_MANIFEST.exists():
+        raw_entries = json.loads(RAW_FILM_MANIFEST.read_text(encoding="utf-8"))
+        empty_stat = {"throws": 0, "hits": 0, "blocksMade": 0, "catchesMade": 0, "misses": 0, "hitRate": 0.0}
+        for raw in raw_entries:
+            raw_mid = raw["id"]
+            if raw_mid in exported_web_mids:
+                continue
+            exported_web_mids.add(raw_mid)
+            ta_name = raw.get("teamA", "Sweden")
+            tb_name = raw.get("teamB", "Opponent")
+            ta_id = slugify(ta_name)
+            tb_id = slugify(tb_name)
+            used_teams.add(ta_id)
+            used_teams.add(tb_id)
+            court_name = raw.get("courtName") or "WC 2026"
+            vbase = (raw.get("videoBaseUrl") or "").strip().rstrip("/")
+            parts = raw.get("parts") or [{"label": "Full Match", "videoFile": "full_match.mp4", "durationSec": 0}]
+            raw_sets = []
+            for idx_p, pt in enumerate(parts, 1):
+                dur_s = int(pt.get("durationSec", 0))
+                raw_sets.append(
+                    {
+                        "setNum": idx_p,
+                        "half": 1,
+                        "startSec": 0.0,
+                        "rushSec": 0.0,
+                        "endSec": float(dur_s),
+                        "durationSec": dur_s,
+                        "playDurationSec": float(dur_s),
+                        "nearTeamId": ta_id,
+                        "farTeamId": tb_id,
+                        "videoFile": pt["videoFile"],
+                        "label": pt.get("label", "Full Match"),
+                        "notes": "",
+                        "nearLineup": [],
+                        "farLineup": [],
+                        "teamStats": {ta_id: dict(empty_stat), tb_id: dict(empty_stat)},
+                        "viterbiHitsCount": 0,
+                        "unmatchedViterbiCount": 0,
+                        "momentum": [],
+                    }
+                )
+            raw_totals = {ta_id: dict(empty_stat), tb_id: dict(empty_stat)}
+            raw_payload = {
+                "id": raw_mid,
+                "tournamentId": "wc2026-bangkok",
+                "title": raw["title"],
+                "division": raw["division"],
+                "date": raw.get("date", "2026-12-07"),
+                "venue": f"{court_name} — Union Hall, Bangkok",
+                "courtName": court_name,
+                "reviewStatus": "film-only",
+                "officialResult": raw.get("officialResult", ""),
+                "officialScore": raw.get("officialScore", ""),
+                "focusTeamId": "sweden",
+                "teamAId": ta_id,
+                "teamBId": tb_id,
+                "originalVideoUrl": "",
+                "videoBaseUrl": vbase or None,
+                "pipelineVersion": "Raw Film",
+                "court": {"lengthM": 18.0, "widthM": 9.0, "attackLineOffsetM": 3.0},
+                "teamTotals": raw_totals,
+                "sets": raw_sets,
+                "events": [],
+            }
+            (DATA_DIR / "matches" / f"{raw_mid}.json").write_text(
+                json.dumps(raw_payload, indent=2) + "\n", encoding="utf-8"
+            )
+            cat_raw = {
+                "id": raw_mid,
+                "tournamentId": "wc2026-bangkok",
+                "title": raw["title"],
+                "division": raw["division"],
+                "date": raw.get("date", "2026-12-07"),
+                "venue": f"{court_name} — Union Hall, Bangkok",
+                "courtName": court_name,
+                "reviewStatus": "film-only",
+                "officialResult": raw.get("officialResult", ""),
+                "officialScore": raw.get("officialScore", ""),
+                "teamAId": ta_id,
+                "teamBId": tb_id,
+                "setsCount": 0,
+                "totalThrows": 0,
+                "teamTotals": raw_totals,
+                "originalVideoUrl": "",
+                "videoBaseUrl": vbase or None,
+                "dataFile": f"/data/matches/{raw_mid}.json",
+            }
+            catalog_matches.append(cat_raw)
+            print(f"  {raw_mid:24s} [film-only ] {court_name} | parts={len(raw_sets)} base={vbase or 'default'}")
 
     # Prune stale match/queue JSON files for hidden matches (reversible with --all)
     for subdir in ("matches", "queues"):

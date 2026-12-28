@@ -222,8 +222,11 @@ export function FilmRoomPage() {
   const teamA = teamMap.get(match.teamAId)!;
   const teamB = teamMap.get(match.teamBId)!;
   const nearTeam = teamMap.get(currentSet.nearTeamId)!;
-  const videoSrc = getVideoUrl(match.id, currentSet.videoFile);
+  const videoSrc = getVideoUrl(match.id, currentSet.videoFile, match.videoBaseUrl);
   const isVerified = match.reviewStatus === "verified";
+  const isFilmOnly = match.reviewStatus === "film-only";
+  const trackedMatches = catalog.matches.filter((m) => m.reviewStatus !== "film-only");
+  const rawFilmMatches = catalog.matches.filter((m) => m.reviewStatus === "film-only");
 
   const activeEventId =
     filteredEvents.find(
@@ -255,16 +258,25 @@ export function FilmRoomPage() {
               className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-sans font-semibold ${
                 isVerified
                   ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-300"
-                  : "border-amber-500/40 bg-amber-500/15 text-amber-300"
+                  : isFilmOnly
+                    ? "border-sky-500/40 bg-sky-500/15 text-sky-300"
+                    : "border-amber-500/40 bg-amber-500/15 text-amber-300"
               }`}
             >
               {isVerified ? (
                 <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+              ) : isFilmOnly ? (
+                <Film className="h-3 w-3" aria-hidden="true" />
               ) : (
                 <Clock className="h-3 w-3" aria-hidden="true" />
               )}
-              {isVerified ? "Verified" : "Auto-Draft"}
+              {isVerified ? "Verified" : isFilmOnly ? "Raw Film · No Stats Yet" : "Auto-Draft"}
             </span>
+            {match.officialResult && match.officialScore && (
+              <span className="rounded-full border border-slate-700 bg-slate-900 px-2 py-0.5 text-[10px] font-mono text-slate-300">
+                {match.officialResult} {match.officialScore}
+              </span>
+            )}
           </div>
           <h1 className="text-2xl font-bold text-white">{match.title} — Film Room</h1>
         </div>
@@ -276,11 +288,24 @@ export function FilmRoomPage() {
             onChange={(e) => handleSelectMatch(e.target.value)}
             className="rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-medium text-slate-100"
           >
-            {catalog.matches.map((m) => (
-              <option key={m.id} value={m.id}>
-                {m.title} — {m.division} [{m.reviewStatus === "verified" ? "Verified" : "Auto-Draft"}]
-              </option>
-            ))}
+            {trackedMatches.length > 0 && (
+              <optgroup label="Tracked Matches (Overlay + Stats)">
+                {trackedMatches.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.title} — {m.division} [{m.reviewStatus === "verified" ? "Verified" : "Auto-Draft"}]
+                  </option>
+                ))}
+              </optgroup>
+            )}
+            {rawFilmMatches.length > 0 && (
+              <optgroup label="Raw Film (No Stats Yet)">
+                {rawFilmMatches.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.title} — {m.division} [Raw Film]
+                  </option>
+                ))}
+              </optgroup>
+            )}
           </select>
 
           <Link
@@ -293,52 +318,66 @@ export function FilmRoomPage() {
         </div>
       </div>
 
-      {/* Horizontal Set Picker */}
-      <div
-        role="navigation"
-        aria-label="Select set"
-        className="flex items-center gap-2 overflow-x-auto pb-1.5 thin-scroll"
-      >
-        {match.sets.map((s) => {
-          const active = s.setNum === currentSet.setNum;
-          const nt = teamMap.get(s.nearTeamId)!;
-          const stA = s.teamStats[match.teamAId];
-          const stB = s.teamStats[match.teamBId];
-          return (
-            <button
-              key={s.setNum}
-              type="button"
-              onClick={() => handleSelectSet(s.setNum)}
-              aria-current={active ? "true" : undefined}
-              className={`shrink-0 rounded-xl border px-3 py-2 text-left transition-colors ${
-                active
-                  ? "border-amber-400 bg-amber-400/15 text-white"
-                  : "border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:bg-slate-900"
-              }`}
-            >
-              <div className="flex items-center justify-between gap-3 text-xs font-bold">
-                <span>Set {String(s.setNum).padStart(2, "0")}</span>
-                <span className="font-mono text-[10px] text-slate-400">H{s.half}</span>
-              </div>
-              <div className="mt-0.5 text-[11px] font-mono text-slate-400">
-                {nt.short} near · {stA.hits}-{stB.hits} H
-              </div>
-            </button>
-          );
-        })}
-      </div>
+      {/* Horizontal Set / Part Picker */}
+      {(!isFilmOnly || match.sets.length > 1) && (
+        <div
+          role="navigation"
+          aria-label={isFilmOnly ? "Select video part" : "Select set"}
+          className="flex items-center gap-2 overflow-x-auto pb-1.5 thin-scroll"
+        >
+          {match.sets.map((s) => {
+            const active = s.setNum === currentSet.setNum;
+            const nt = teamMap.get(s.nearTeamId)!;
+            const stA = s.teamStats[match.teamAId];
+            const stB = s.teamStats[match.teamBId];
+            return (
+              <button
+                key={s.setNum}
+                type="button"
+                onClick={() => handleSelectSet(s.setNum)}
+                aria-current={active ? "true" : undefined}
+                className={`shrink-0 rounded-xl border px-3 py-2 text-left transition-colors ${
+                  active
+                    ? "border-amber-400 bg-amber-400/15 text-white"
+                    : "border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:bg-slate-900"
+                }`}
+              >
+                {isFilmOnly ? (
+                  <>
+                    <div className="text-xs font-bold">{s.label || `Part ${s.setNum}`}</div>
+                    <div className="mt-0.5 text-[11px] font-mono text-slate-400">
+                      {formatMmSs(s.durationSec)}
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="flex items-center justify-between gap-3 text-xs font-bold">
+                      <span>Set {String(s.setNum).padStart(2, "0")}</span>
+                      <span className="font-mono text-[10px] text-slate-400">H{s.half}</span>
+                    </div>
+                    <div className="mt-0.5 text-[11px] font-mono text-slate-400">
+                      {nt.short} near · {stA.hits}-{stB.hits} H
+                    </div>
+                  </>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      )}
 
-      {/* Main Split: Video + Synced Event Feed */}
+      {/* Main Split: Video + Synced Event Feed (Full-width for Raw Film) */}
       <div className="grid xl:grid-cols-12 gap-5 items-start">
-        <div className="xl:col-span-8 space-y-4">
+        <div className={`${isFilmOnly ? "xl:col-span-12" : "xl:col-span-8"} space-y-4`}>
           <div className="rounded-2xl border border-slate-800 bg-black overflow-hidden shadow-2xl">
             <div className="relative aspect-video bg-slate-950">
               {videoError ? (
                 <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center space-y-3">
                   <Film className="h-10 w-10 text-slate-600" aria-hidden="true" />
                   <div className="text-sm font-semibold text-slate-200">
-                    Overlay video not available yet for Set{" "}
-                    {String(currentSet.setNum).padStart(2, "0")}
+                    {isFilmOnly
+                      ? `Video unavailable for ${match.title}`
+                      : `Overlay video not available yet for Set ${String(currentSet.setNum).padStart(2, "0")}`}
                   </div>
                   <p className="text-xs text-slate-400 max-w-md">
                     Expected <code className="text-amber-300">{videoSrc}</code>. Try retrying in a
@@ -417,8 +456,14 @@ export function FilmRoomPage() {
 
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-mono text-slate-400">
-                  Clip {formatMmSsPrecise(currentClipSec)} · Match{" "}
-                  {formatMmSs(currentSet.startSec + currentClipSec)}
+                  {isFilmOnly ? (
+                    <>Time {formatMmSsPrecise(currentClipSec)}</>
+                  ) : (
+                    <>
+                      Clip {formatMmSsPrecise(currentClipSec)} · Match{" "}
+                      {formatMmSs(currentSet.startSec + currentClipSec)}
+                    </>
+                  )}
                 </span>
                 <button
                   type="button"
@@ -428,99 +473,118 @@ export function FilmRoomPage() {
                   <Flag className="h-3.5 w-3.5" aria-hidden="true" />
                   Report / Voice Note
                 </button>
-                <button
-                  type="button"
-                  onClick={startReel}
-                  disabled={filteredEvents.length === 0}
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 font-semibold transition-colors disabled:opacity-40 ${
-                    reelMode
-                      ? "bg-emerald-500 text-slate-950 hover:bg-emerald-400"
-                      : "bg-amber-400/15 border border-amber-400/40 text-amber-300 hover:bg-amber-400/25"
-                  }`}
-                >
-                  {reelMode ? (
-                    <>
-                      <Pause className="h-3.5 w-3.5" aria-hidden="true" /> Stop ({reelIndex + 1}/
-                      {filteredEvents.length})
-                    </>
-                  ) : (
-                    <>
-                      <ListVideo className="h-3.5 w-3.5" aria-hidden="true" /> Reel (
-                      {filteredEvents.length})
-                    </>
-                  )}
-                </button>
+                {!isFilmOnly && (
+                  <button
+                    type="button"
+                    onClick={startReel}
+                    disabled={filteredEvents.length === 0}
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 font-semibold transition-colors disabled:opacity-40 ${
+                      reelMode
+                        ? "bg-emerald-500 text-slate-950 hover:bg-emerald-400"
+                        : "bg-amber-400/15 border border-amber-400/40 text-amber-300 hover:bg-amber-400/25"
+                    }`}
+                  >
+                    {reelMode ? (
+                      <>
+                        <Pause className="h-3.5 w-3.5" aria-hidden="true" /> Stop ({reelIndex + 1}/
+                        {filteredEvents.length})
+                      </>
+                    ) : (
+                      <>
+                        <ListVideo className="h-3.5 w-3.5" aria-hidden="true" /> Reel (
+                        {filteredEvents.length})
+                      </>
+                    )}
+                  </button>
+                )}
               </div>
             </div>
           </div>
 
-          <MomentumChart
-            setData={currentSet}
-            teamA={teamA}
-            teamB={teamB}
-            currentClipSec={currentClipSec}
-            onSeekClip={seekAndPlay}
-          />
-
-          {/* Starting Lineups */}
-          <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 space-y-2.5 text-xs">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="font-semibold text-slate-300 mr-1">
-                {nearTeam.name} Near Lineup (OCR):
+          {isFilmOnly ? (
+            <div className="rounded-xl border border-slate-800 bg-slate-900/60 px-4 py-3 text-xs text-slate-400 flex flex-wrap items-center justify-between gap-2">
+              <span>
+                Raw match recording without AI overlay or tracked stats yet. Use{" "}
+                <strong className="text-slate-200">Open in Annotate</strong> or{" "}
+                <strong className="text-slate-200">Report / Voice Note</strong> to leave timestamped
+                notes.
               </span>
-              {currentSet.nearLineup.map((lp, idx) =>
-                lp.playerId ? (
-                  <Link
-                    key={`${lp.playerId}-${idx}`}
-                    to={`/players/${lp.playerId}`}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
-                  >
-                    <span className="font-mono text-amber-400">#{lp.jersey}</span>
-                    <span>{lp.name}</span>
-                  </Link>
-                ) : (
-                  <span
-                    key={`${lp.name}-${idx}`}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-slate-700 bg-slate-950/60 px-2.5 py-1 text-slate-400"
-                  >
-                    {lp.name}
-                  </span>
-                ),
-              )}
+              <span className="font-mono text-slate-500">
+                {currentSet.label || "Full Match"} · {formatMmSs(currentSet.durationSec)}
+              </span>
             </div>
-            {(currentSet.farLineup?.length ?? 0) > 0 ? (
-              <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
-                <span className="font-semibold text-slate-300 mr-1">
-                  {teamMap.get(currentSet.farTeamId)?.name} Far Lineup (Verified):
-                </span>
-                {currentSet.farLineup!.map((lp) => (
-                  <Link
-                    key={lp.playerId}
-                    to={`/players/${lp.playerId}`}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
-                  >
-                    <span className="font-mono text-amber-400">#{lp.jersey}</span>
-                    <span>{lp.name}</span>
-                  </Link>
-                ))}
+          ) : (
+            <>
+              <MomentumChart
+                setData={currentSet}
+                teamA={teamA}
+                teamB={teamB}
+                currentClipSec={currentClipSec}
+                onSeekClip={seekAndPlay}
+              />
+
+              {/* Starting Lineups */}
+              <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-3.5 space-y-2.5 text-xs">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-semibold text-slate-300 mr-1">
+                    {nearTeam.name} Near Lineup (OCR):
+                  </span>
+                  {currentSet.nearLineup.map((lp, idx) =>
+                    lp.playerId ? (
+                      <Link
+                        key={`${lp.playerId}-${idx}`}
+                        to={`/players/${lp.playerId}`}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
+                      >
+                        <span className="font-mono text-amber-400">#{lp.jersey}</span>
+                        <span>{lp.name}</span>
+                      </Link>
+                    ) : (
+                      <span
+                        key={`${lp.name}-${idx}`}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-slate-700 bg-slate-950/60 px-2.5 py-1 text-slate-400"
+                      >
+                        {lp.name}
+                      </span>
+                    ),
+                  )}
+                </div>
+                {(currentSet.farLineup?.length ?? 0) > 0 ? (
+                  <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
+                    <span className="font-semibold text-slate-300 mr-1">
+                      {teamMap.get(currentSet.farTeamId)?.name} Far Lineup (Verified):
+                    </span>
+                    {currentSet.farLineup!.map((lp) => (
+                      <Link
+                        key={lp.playerId}
+                        to={`/players/${lp.playerId}`}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1 text-slate-200 hover:border-amber-400/60 hover:text-amber-200 transition-colors"
+                      >
+                        <span className="font-mono text-amber-400">#{lp.jersey}</span>
+                        <span>{lp.name}</span>
+                      </Link>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2 text-slate-400">
+                    <span>
+                      {teamMap.get(currentSet.farTeamId)?.name} far lineup not mapped yet.
+                    </span>
+                    <Link
+                      to={`/annotate?match=${match.id}&set=${currentSet.setNum}`}
+                      className="text-sky-300 font-semibold hover:text-sky-200"
+                    >
+                      Click 1–6 lineup →
+                    </Link>
+                  </div>
+                )}
               </div>
-            ) : (
-              <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2 text-slate-400">
-                <span>
-                  {teamMap.get(currentSet.farTeamId)?.name} far lineup not mapped yet.
-                </span>
-                <Link
-                  to={`/annotate?match=${match.id}&set=${currentSet.setNum}`}
-                  className="text-sky-300 font-semibold hover:text-sky-200"
-                >
-                  Click 1–6 lineup →
-                </Link>
-              </div>
-            )}
-          </div>
+            </>
+          )}
         </div>
 
         {/* Right: Synced Play-by-Play Feed */}
+        {!isFilmOnly && (
         <aside className="xl:col-span-4 rounded-2xl border border-slate-800 bg-slate-900/60 flex flex-col xl:max-h-[780px]">
           <div className="p-4 border-b border-slate-800 space-y-3">
             <div className="flex items-center justify-between">
@@ -659,6 +723,7 @@ export function FilmRoomPage() {
             )}
           </div>
         </aside>
+        )}
       </div>
 
       <QuickFeedbackDialog

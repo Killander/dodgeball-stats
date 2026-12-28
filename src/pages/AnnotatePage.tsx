@@ -215,7 +215,7 @@ export function AnnotatePage() {
   const videoSrc = useMemo(() => {
     if (sourceMode === "local") return localVideoUrl || "";
     if (!match || !currentSet) return "";
-    return getVideoUrl(match.id, currentSet.videoFile);
+    return getVideoUrl(match.id, currentSet.videoFile, match.videoBaseUrl);
   }, [sourceMode, localVideoUrl, match, currentSet]);
 
   const activeQueueItem: ReviewQueueItem | null = queue?.items[queueIdx] ?? null;
@@ -740,11 +740,26 @@ export function AnnotatePage() {
                 }}
                 className="rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-slate-100"
               >
-                {catalog.matches.map((m) => (
-                  <option key={m.id} value={m.id}>
-                    {m.title} ({m.division})
-                  </option>
-                ))}
+                <optgroup label="Tracked Matches">
+                  {catalog.matches
+                    .filter((m) => m.reviewStatus !== "film-only")
+                    .map((m) => (
+                      <option key={m.id} value={m.id}>
+                        {m.title} ({m.division})
+                      </option>
+                    ))}
+                </optgroup>
+                {catalog.matches.some((m) => m.reviewStatus === "film-only") && (
+                  <optgroup label="Raw Film (No Stats Yet)">
+                    {catalog.matches
+                      .filter((m) => m.reviewStatus === "film-only")
+                      .map((m) => (
+                        <option key={m.id} value={m.id}>
+                          {m.title} ({m.division}) [Raw]
+                        </option>
+                      ))}
+                  </optgroup>
+                )}
               </select>
 
               {match && (
@@ -760,7 +775,7 @@ export function AnnotatePage() {
                 >
                   {match.sets.map((s) => (
                     <option key={s.setNum} value={s.setNum}>
-                      Set {String(s.setNum).padStart(2, "0")} (H{s.half})
+                      {s.label ? s.label : `Set ${String(s.setNum).padStart(2, "0")} (H${s.half})`}
                     </option>
                   ))}
                 </select>
