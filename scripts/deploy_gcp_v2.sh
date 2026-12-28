@@ -9,7 +9,7 @@ SERVICE="${CLOUD_RUN_SERVICE:-dodgeball-stats}"
 VIDEO_BUCKET="${VIDEO_BUCKET:-opendodgeball-stats-videos}"
 FEEDBACK_BUCKET="${FEEDBACK_BUCKET:-opendodgeball-stats-feedback}"
 IMAGE="${REGION}-docker.pkg.dev/${PROJECT_ID}/dodgeball-stats/app-v2:latest"
-VIDEO_BASE_URL="https://storage.googleapis.com/${VIDEO_BUCKET}"
+VIDEO_BASE_URL="${VIDEO_BASE_URL:-https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev}"
 
 cd "$(dirname "$0")/.."
 

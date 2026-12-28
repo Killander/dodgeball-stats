@@ -297,15 +297,21 @@ export function FilmRoomPage() {
                 ))}
               </optgroup>
             )}
-            {rawFilmMatches.length > 0 && (
-              <optgroup label="Raw Film (No Stats Yet)">
-                {rawFilmMatches.map((m) => (
-                  <option key={m.id} value={m.id}>
-                    {m.title} — {m.division} [Raw Film]
-                  </option>
-                ))}
-              </optgroup>
-            )}
+            {rawFilmMatches.length > 0 &&
+              [...new Set(rawFilmMatches.map((m) => m.division))].map((div) => (
+                <optgroup key={div} label={`Raw Film — ${div}`}>
+                  {rawFilmMatches
+                    .filter((m) => m.division === div)
+                    .map((m) => (
+                      <option key={m.id} value={m.id}>
+                        {m.title}
+                        {m.officialResult && m.officialScore
+                          ? ` (${m.officialResult} ${m.officialScore})`
+                          : ""}
+                      </option>
+                    ))}
+                </optgroup>
+              ))}
           </select>
 
           <Link

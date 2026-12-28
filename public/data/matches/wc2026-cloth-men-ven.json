@@ -1,0 +1,81 @@
+{
+  "id": "wc2026-cloth-men-ven",
+  "tournamentId": "wc2026-bangkok",
+  "title": "Sweden vs. Venezuela",
+  "division": "Cloth Men",
+  "date": "2026-12-07",
+  "venue": "Ct 10 \u2014 Union Hall, Bangkok",
+  "courtName": "Ct 10",
+  "reviewStatus": "film-only",
+  "officialResult": "W",
+  "officialScore": "26\u20136",
+  "focusTeamId": "sweden",
+  "teamAId": "sweden",
+  "teamBId": "venezuela",
+  "originalVideoUrl": "",
+  "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+  "pipelineVersion": "Raw Film",
+  "court": {
+    "lengthM": 18.0,
+    "widthM": 9.0,
+    "attackLineOffsetM": 3.0
+  },
+  "teamTotals": {
+    "sweden": {
+      "throws": 0,
+      "hits": 0,
+      "blocksMade": 0,
+      "catchesMade": 0,
+      "misses": 0,
+      "hitRate": 0.0
+    },
+    "venezuela": {
+      "throws": 0,
+      "hits": 0,
+      "blocksMade": 0,
+      "catchesMade": 0,
+      "misses": 0,
+      "hitRate": 0.0
+    }
+  },
+  "sets": [
+    {
+      "setNum": 1,
+      "half": 1,
+      "startSec": 0.0,
+      "rushSec": 0.0,
+      "endSec": 3278.0,
+      "durationSec": 3278,
+      "playDurationSec": 3278.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "venezuela",
+      "videoFile": "full_match.mp4",
+      "label": "Full Match",
+      "notes": "",
+      "nearLineup": [],
+      "farLineup": [],
+      "teamStats": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "venezuela": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 0,
+      "unmatchedViterbiCount": 0,
+      "momentum": []
+    }
+  ],
+  "events": []
+}

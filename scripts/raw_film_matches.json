@@ -1,5 +1,25 @@
 [
   {
+    "id": "wc2026-foam-men-civ",
+    "title": "Sweden vs. Côte d'Ivoire",
+    "division": "Foam Men",
+    "date": "2026-12-07",
+    "courtName": "Ct 5",
+    "officialResult": "L",
+    "officialScore": "5–7",
+    "teamA": "Sweden",
+    "teamB": "Côte d'Ivoire",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Côte d'Ivoire vs Sweden [Foam Men].mp4",
+        "durationSec": 3251
+      }
+    ]
+  },
+  {
     "id": "wc2026-foam-men-aus",
     "title": "Sweden vs. Australia",
     "division": "Foam Men",
@@ -14,7 +34,504 @@
       {
         "label": "Full Match",
         "videoFile": "full_match.mp4",
+        "sourceFile": "Australia vs Sweden [Foam Men].mp4",
         "durationSec": 3229
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-men-pur",
+    "title": "Sweden vs. Puerto Rico",
+    "division": "Foam Men",
+    "date": "2026-12-09",
+    "courtName": "Ct 3",
+    "officialResult": "W",
+    "officialScore": "11–3",
+    "teamA": "Sweden",
+    "teamB": "Puerto Rico",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Puerto Rico vs Sweden [Foam Men].mp4",
+        "transcode1080": true,
+        "durationSec": 3288
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-men-ind-semi",
+    "title": "Sweden vs. India (21st–24th Semi)",
+    "division": "Foam Men",
+    "date": "2026-12-10",
+    "courtName": "Ct 6",
+    "officialResult": "W",
+    "officialScore": "9–1",
+    "teamA": "Sweden",
+    "teamB": "India",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "India vs Sweden [Foam Men 21st Semis].mp4",
+        "durationSec": 3096
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-women-jpn",
+    "title": "Sweden vs. Japan",
+    "division": "Foam Women",
+    "date": "2026-12-08",
+    "courtName": "Ct 4",
+    "officialResult": "W",
+    "officialScore": "7–5",
+    "teamA": "Sweden",
+    "teamB": "Japan",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Japan vs Sweden [Foam Women].mp4",
+        "durationSec": 3384
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-women-ita",
+    "title": "Sweden vs. Italy",
+    "division": "Foam Women",
+    "date": "2026-12-09",
+    "courtName": "Ct 3",
+    "officialResult": "L",
+    "officialScore": "7–8",
+    "teamA": "Sweden",
+    "teamB": "Italy",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Italy vs Sweden [Foam Women].mp4",
+        "transcode1080": true,
+        "durationSec": 3518
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-women-sgp",
+    "title": "Sweden vs. Singapore",
+    "division": "Foam Women",
+    "date": "2026-12-09",
+    "courtName": "Ct 7",
+    "officialResult": "L",
+    "officialScore": "2–10",
+    "teamA": "Sweden",
+    "teamB": "Singapore",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Singapore vs Sweden [Foam Women].mp4",
+        "durationSec": 3483
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-women-aus-r16",
+    "title": "Sweden vs. Australia (R16)",
+    "division": "Foam Women",
+    "date": "2026-12-10",
+    "courtName": "Ct 3",
+    "officialResult": "L",
+    "officialScore": "1–14",
+    "teamA": "Sweden",
+    "teamB": "Australia",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Australia vs Sweden [Foam Women Ro16].mp4",
+        "durationSec": 3113
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-women-nzl-qf",
+    "title": "Sweden vs. New Zealand (9th–16th QF)",
+    "division": "Foam Women",
+    "date": "2026-12-10",
+    "courtName": "Ct 5",
+    "officialResult": "L",
+    "officialScore": "5–8",
+    "teamA": "Sweden",
+    "teamB": "New Zealand",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "New Zealand vs Sweden [Foam Women 9th Quarters].mp4",
+        "transcode1080": true,
+        "durationSec": 3330
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-mixed-mas",
+    "title": "Sweden vs. Malaysia",
+    "division": "Foam Mixed",
+    "date": "2026-12-07",
+    "courtName": "Ct 4",
+    "officialResult": "L",
+    "officialScore": "2–13",
+    "teamA": "Sweden",
+    "teamB": "Malaysia",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Malaysia vs Sweden [Foam Mixed].mp4",
+        "durationSec": 2276
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-mixed-ind",
+    "title": "Sweden vs. India",
+    "division": "Foam Mixed",
+    "date": "2026-12-08",
+    "courtName": "Ct 3",
+    "officialResult": "W",
+    "officialScore": "13–1",
+    "teamA": "Sweden",
+    "teamB": "India",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "India vs Sweden [Foam Mixed].mp4",
+        "durationSec": 3071
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-mixed-jpn",
+    "title": "Sweden vs. Japan",
+    "division": "Foam Mixed",
+    "date": "2026-12-09",
+    "courtName": "Ct 3",
+    "officialResult": "L",
+    "officialScore": "5–7",
+    "teamA": "Sweden",
+    "teamB": "Japan",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Japan vs Sweden [Foam Mixed].mp4",
+        "transcode1080": true,
+        "durationSec": 3232
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-mixed-tpe",
+    "title": "Sweden vs. Chinese Taipei",
+    "division": "Foam Mixed",
+    "date": "2026-12-09",
+    "courtName": "Ct 4",
+    "officialResult": "L",
+    "officialScore": "3–8",
+    "teamA": "Sweden",
+    "teamB": "Chinese Taipei",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Chinese Taipei vs Sweden [Foam Mixed].mp4",
+        "durationSec": 3414
+      }
+    ]
+  },
+  {
+    "id": "wc2026-foam-mixed-aut-semi",
+    "title": "Sweden vs. Austria (17th–20th Semi)",
+    "division": "Foam Mixed",
+    "date": "2026-12-10",
+    "courtName": "Ct 3",
+    "officialResult": "W",
+    "officialScore": "10–3",
+    "teamA": "Sweden",
+    "teamB": "Austria",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Austria vs Sweden [Foam Mixed 17th Semis].mp4",
+        "durationSec": 3411
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-ven",
+    "title": "Sweden vs. Venezuela",
+    "division": "Cloth Men",
+    "date": "2026-12-07",
+    "courtName": "Ct 10",
+    "officialResult": "W",
+    "officialScore": "26–6",
+    "teamA": "Sweden",
+    "teamB": "Venezuela",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Sweden vs Venezuela [Cloth Men].mp4",
+        "durationSec": 3278
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-rsa",
+    "title": "Sweden vs. South Africa",
+    "division": "Cloth Men",
+    "date": "2026-12-08",
+    "courtName": "Ct 10",
+    "officialResult": "W",
+    "officialScore": "16–12",
+    "teamA": "Sweden",
+    "teamB": "South Africa",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "South Africa vs Sweden [Cloth Men].mp4",
+        "durationSec": 1489
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-arg",
+    "title": "Sweden vs. Argentina",
+    "division": "Cloth Men",
+    "date": "2026-12-08",
+    "courtName": "Ct 12",
+    "officialResult": "W",
+    "officialScore": "16–10",
+    "teamA": "Sweden",
+    "teamB": "Argentina",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Argentina vs Sweden [Cloth Men].mp4",
+        "durationSec": 2569
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-fra",
+    "title": "Sweden vs. France",
+    "division": "Cloth Men",
+    "date": "2026-12-09",
+    "courtName": "Ct 10",
+    "officialResult": "L",
+    "officialScore": "14–18",
+    "teamA": "Sweden",
+    "teamB": "France",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "France vs Sweden [Cloth Men].mp4",
+        "durationSec": 3273
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-usa-r16",
+    "title": "Sweden vs. United States (R16)",
+    "division": "Cloth Men",
+    "date": "2026-12-10",
+    "courtName": "Ct 13",
+    "officialResult": "L",
+    "officialScore": "6–26",
+    "teamA": "Sweden",
+    "teamB": "United States",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Sweden vs United States [Cloth Men Ro16].mp4",
+        "durationSec": 3567
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-jpn-qf",
+    "title": "Sweden vs. Japan (9th–16th QF)",
+    "division": "Cloth Men",
+    "date": "2026-12-10",
+    "courtName": "Ct 11",
+    "officialResult": "L",
+    "officialScore": "10–22",
+    "teamA": "Sweden",
+    "teamB": "Japan",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Japan vs Sweden [Cloth Men Quarters].mp4",
+        "durationSec": 3574
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-ita-semi",
+    "title": "Sweden vs. Italy (13th–16th Semi)",
+    "division": "Cloth Men",
+    "date": "2026-12-11",
+    "courtName": "Ct 11",
+    "officialResult": "L",
+    "officialScore": "8–24",
+    "teamA": "Sweden",
+    "teamB": "Italy",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Italy vs Sweden [Cloth Men 13th Semis].mp4",
+        "durationSec": 3630
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-men-irl-final",
+    "title": "Sweden vs. Ireland (15th–16th Final)",
+    "division": "Cloth Men",
+    "date": "2026-12-11",
+    "courtName": "Ct 11",
+    "officialResult": "L",
+    "officialScore": "16–18",
+    "teamA": "Sweden",
+    "teamB": "Ireland",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Ireland vs Sweden [Cloth Men 15th Place].mp4",
+        "durationSec": 3359
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-mixed-jpn",
+    "title": "Sweden vs. Japan",
+    "division": "Cloth Mixed",
+    "date": "2026-12-08",
+    "courtName": "Ct 8",
+    "officialResult": "L",
+    "officialScore": "8–22",
+    "teamA": "Sweden",
+    "teamB": "Japan",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Part 1",
+        "videoFile": "part1.mp4",
+        "sourceFile": "Japan vs Sweden - Cloth Mixed [Part 1].mp4",
+        "durationSec": 846
+      },
+      {
+        "label": "Part 2",
+        "videoFile": "part2.mp4",
+        "sourceFile": "Japan vs Sweden [Cloth Mixed - Pt.2].mp4",
+        "durationSec": 1440
+      },
+      {
+        "label": "Part 3 (End)",
+        "videoFile": "part3.mp4",
+        "sourceFile": "Japan vs Sweden [Cloth Mixed - End].mp4",
+        "durationSec": 1036
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-mixed-rsa",
+    "title": "Sweden vs. South Africa",
+    "division": "Cloth Mixed",
+    "date": "2026-12-09",
+    "courtName": "Ct 8",
+    "officialResult": "W",
+    "officialScore": "17–13",
+    "teamA": "Sweden",
+    "teamB": "South Africa",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "South Africa vs Sweden [Cloth Mixed].mp4",
+        "durationSec": 3500
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-mixed-ger-semi",
+    "title": "Sweden vs. Germany (21st–24th Semi)",
+    "division": "Cloth Mixed",
+    "date": "2026-12-11",
+    "courtName": "Ct 12",
+    "officialResult": "W",
+    "officialScore": "25–5",
+    "teamA": "Sweden",
+    "teamB": "Germany",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Germany vs Sweden [Cloth Mixed 21st Semis].mp4",
+        "durationSec": 3220
+      }
+    ]
+  },
+  {
+    "id": "wc2026-cloth-mixed-wal-final",
+    "title": "Sweden vs. Wales (21st–22nd Final)",
+    "division": "Cloth Mixed",
+    "date": "2026-12-11",
+    "courtName": "Ct 9",
+    "officialResult": "W",
+    "officialScore": "17–13",
+    "teamA": "Sweden",
+    "teamB": "Wales",
+    "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+    "parts": [
+      {
+        "label": "Full Match",
+        "videoFile": "full_match.mp4",
+        "sourceFile": "Sweden vs Wales [Cloth Mixed 21st Place].mp4",
+        "durationSec": 4133
       }
     ]
   }

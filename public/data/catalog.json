@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:52:38Z",
+  "generatedAt": "2026-12-28T20:18:44Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -19,11 +19,39 @@
       "accentHex": "#005293"
     },
     {
+      "id": "argentina",
+      "name": "Argentina",
+      "short": "ARG",
+      "primaryHex": "#38bdf8",
+      "accentHex": "#ffffff"
+    },
+    {
       "id": "australia",
       "name": "Australia",
       "short": "AUS",
       "primaryHex": "#eab308",
       "accentHex": "#15803d"
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "short": "AUT",
+      "primaryHex": "#ef4444",
+      "accentHex": "#ffffff"
+    },
+    {
+      "id": "c-te-divoire",
+      "name": "C-Te-Divoire",
+      "short": "C-T",
+      "primaryHex": "#cbd5e1",
+      "accentHex": "#334155"
+    },
+    {
+      "id": "chinese-taipei",
+      "name": "Chinese Taipei",
+      "short": "TPE",
+      "primaryHex": "#2563eb",
+      "accentHex": "#ef4444"
     },
     {
       "id": "england",
@@ -40,11 +68,102 @@
       "accentHex": "#ef4444"
     },
     {
+      "id": "germany",
+      "name": "Germany",
+      "short": "GER",
+      "primaryHex": "#f8fafc",
+      "accentHex": "#1e293b"
+    },
+    {
       "id": "hong-kong",
       "name": "Hong Kong",
       "short": "HKG",
       "primaryHex": "#ef4444",
       "accentHex": "#ffffff"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "short": "IND",
+      "primaryHex": "#fb923c",
+      "accentHex": "#2563eb"
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "short": "IRL",
+      "primaryHex": "#16a34a",
+      "accentHex": "#f97316"
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "short": "ITA",
+      "primaryHex": "#3b82f6",
+      "accentHex": "#16a34a"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "short": "JPN",
+      "primaryHex": "#e2e8f0",
+      "accentHex": "#dc2626"
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "short": "MAS",
+      "primaryHex": "#facc15",
+      "accentHex": "#1e293b"
+    },
+    {
+      "id": "new-zealand",
+      "name": "New Zealand",
+      "short": "NZL",
+      "primaryHex": "#94a3b8",
+      "accentHex": "#0f172a"
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "short": "PUR",
+      "primaryHex": "#38bdf8",
+      "accentHex": "#dc2626"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "short": "SGP",
+      "primaryHex": "#ef4444",
+      "accentHex": "#ffffff"
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "short": "RSA",
+      "primaryHex": "#16a34a",
+      "accentHex": "#facc15"
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "short": "USA",
+      "primaryHex": "#2563eb",
+      "accentHex": "#dc2626"
+    },
+    {
+      "id": "venezuela",
+      "name": "Venezuela",
+      "short": "VEN",
+      "primaryHex": "#991b1b",
+      "accentHex": "#facc15"
+    },
+    {
+      "id": "wales",
+      "name": "Wales",
+      "short": "WAL",
+      "primaryHex": "#dc2626",
+      "accentHex": "#16a34a"
     }
   ],
   "players": [
@@ -602,6 +721,43 @@
       "queueFile": "/data/queues/wc2026-cloth-mixed-fra.json"
     },
     {
+      "id": "wc2026-foam-men-civ",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. C\u00f4te d'Ivoire",
+      "division": "Foam Men",
+      "date": "2026-12-07",
+      "venue": "Ct 5 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 5",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "5\u20137",
+      "teamAId": "sweden",
+      "teamBId": "c-te-divoire",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "c-te-divoire": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-men-civ.json"
+    },
+    {
       "id": "wc2026-foam-men-aus",
       "tournamentId": "wc2026-bangkok",
       "title": "Sweden vs. Australia",
@@ -637,6 +793,894 @@
       "originalVideoUrl": "",
       "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
       "dataFile": "/data/matches/wc2026-foam-men-aus.json"
+    },
+    {
+      "id": "wc2026-foam-men-pur",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Puerto Rico",
+      "division": "Foam Men",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "11\u20133",
+      "teamAId": "sweden",
+      "teamBId": "puerto-rico",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-men-pur.json"
+    },
+    {
+      "id": "wc2026-foam-men-ind-semi",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. India (21st\u201324th Semi)",
+      "division": "Foam Men",
+      "date": "2026-12-10",
+      "venue": "Ct 6 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 6",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "9\u20131",
+      "teamAId": "sweden",
+      "teamBId": "india",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "india": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-men-ind-semi.json"
+    },
+    {
+      "id": "wc2026-foam-women-jpn",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Japan",
+      "division": "Foam Women",
+      "date": "2026-12-08",
+      "venue": "Ct 4 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 4",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "7\u20135",
+      "teamAId": "sweden",
+      "teamBId": "japan",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-women-jpn.json"
+    },
+    {
+      "id": "wc2026-foam-women-ita",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Italy",
+      "division": "Foam Women",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "7\u20138",
+      "teamAId": "sweden",
+      "teamBId": "italy",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "italy": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-women-ita.json"
+    },
+    {
+      "id": "wc2026-foam-women-sgp",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Singapore",
+      "division": "Foam Women",
+      "date": "2026-12-09",
+      "venue": "Ct 7 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 7",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "2\u201310",
+      "teamAId": "sweden",
+      "teamBId": "singapore",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "singapore": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-women-sgp.json"
+    },
+    {
+      "id": "wc2026-foam-women-aus-r16",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Australia (R16)",
+      "division": "Foam Women",
+      "date": "2026-12-10",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "1\u201314",
+      "teamAId": "sweden",
+      "teamBId": "australia",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "australia": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-women-aus-r16.json"
+    },
+    {
+      "id": "wc2026-foam-women-nzl-qf",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. New Zealand (9th\u201316th QF)",
+      "division": "Foam Women",
+      "date": "2026-12-10",
+      "venue": "Ct 5 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 5",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "5\u20138",
+      "teamAId": "sweden",
+      "teamBId": "new-zealand",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "new-zealand": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-women-nzl-qf.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-mas",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Malaysia",
+      "division": "Foam Mixed",
+      "date": "2026-12-07",
+      "venue": "Ct 4 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 4",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "2\u201313",
+      "teamAId": "sweden",
+      "teamBId": "malaysia",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "malaysia": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-mixed-mas.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-ind",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. India",
+      "division": "Foam Mixed",
+      "date": "2026-12-08",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "13\u20131",
+      "teamAId": "sweden",
+      "teamBId": "india",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "india": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-mixed-ind.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-jpn",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Japan",
+      "division": "Foam Mixed",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "5\u20137",
+      "teamAId": "sweden",
+      "teamBId": "japan",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-mixed-jpn.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Chinese Taipei",
+      "division": "Foam Mixed",
+      "date": "2026-12-09",
+      "venue": "Ct 4 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 4",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "3\u20138",
+      "teamAId": "sweden",
+      "teamBId": "chinese-taipei",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-mixed-tpe.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-aut-semi",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Austria (17th\u201320th Semi)",
+      "division": "Foam Mixed",
+      "date": "2026-12-10",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "10\u20133",
+      "teamAId": "sweden",
+      "teamBId": "austria",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "austria": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-foam-mixed-aut-semi.json"
+    },
+    {
+      "id": "wc2026-cloth-men-ven",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Venezuela",
+      "division": "Cloth Men",
+      "date": "2026-12-07",
+      "venue": "Ct 10 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 10",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "26\u20136",
+      "teamAId": "sweden",
+      "teamBId": "venezuela",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "venezuela": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-ven.json"
+    },
+    {
+      "id": "wc2026-cloth-men-rsa",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. South Africa",
+      "division": "Cloth Men",
+      "date": "2026-12-08",
+      "venue": "Ct 10 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 10",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "16\u201312",
+      "teamAId": "sweden",
+      "teamBId": "south-africa",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "south-africa": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-rsa.json"
+    },
+    {
+      "id": "wc2026-cloth-men-arg",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Argentina",
+      "division": "Cloth Men",
+      "date": "2026-12-08",
+      "venue": "Ct 12 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 12",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "16\u201310",
+      "teamAId": "sweden",
+      "teamBId": "argentina",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "argentina": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-arg.json"
+    },
+    {
+      "id": "wc2026-cloth-men-fra",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. France",
+      "division": "Cloth Men",
+      "date": "2026-12-09",
+      "venue": "Ct 10 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 10",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "14\u201318",
+      "teamAId": "sweden",
+      "teamBId": "france",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "france": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-fra.json"
+    },
+    {
+      "id": "wc2026-cloth-men-usa-r16",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. United States (R16)",
+      "division": "Cloth Men",
+      "date": "2026-12-10",
+      "venue": "Ct 13 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 13",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "6\u201326",
+      "teamAId": "sweden",
+      "teamBId": "united-states",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "united-states": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-usa-r16.json"
+    },
+    {
+      "id": "wc2026-cloth-men-jpn-qf",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Japan (9th\u201316th QF)",
+      "division": "Cloth Men",
+      "date": "2026-12-10",
+      "venue": "Ct 11 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 11",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "10\u201322",
+      "teamAId": "sweden",
+      "teamBId": "japan",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-jpn-qf.json"
+    },
+    {
+      "id": "wc2026-cloth-men-ita-semi",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Italy (13th\u201316th Semi)",
+      "division": "Cloth Men",
+      "date": "2026-12-11",
+      "venue": "Ct 11 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 11",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "8\u201324",
+      "teamAId": "sweden",
+      "teamBId": "italy",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "italy": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-ita-semi.json"
+    },
+    {
+      "id": "wc2026-cloth-men-irl-final",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Ireland (15th\u201316th Final)",
+      "division": "Cloth Men",
+      "date": "2026-12-11",
+      "venue": "Ct 11 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 11",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "16\u201318",
+      "teamAId": "sweden",
+      "teamBId": "ireland",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "ireland": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-men-irl-final.json"
+    },
+    {
+      "id": "wc2026-cloth-mixed-jpn",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Japan",
+      "division": "Cloth Mixed",
+      "date": "2026-12-08",
+      "venue": "Ct 8 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 8",
+      "reviewStatus": "film-only",
+      "officialResult": "L",
+      "officialScore": "8\u201322",
+      "teamAId": "sweden",
+      "teamBId": "japan",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-mixed-jpn.json"
+    },
+    {
+      "id": "wc2026-cloth-mixed-rsa",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. South Africa",
+      "division": "Cloth Mixed",
+      "date": "2026-12-09",
+      "venue": "Ct 8 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 8",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "17\u201313",
+      "teamAId": "sweden",
+      "teamBId": "south-africa",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "south-africa": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-mixed-rsa.json"
+    },
+    {
+      "id": "wc2026-cloth-mixed-ger-semi",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Germany (21st\u201324th Semi)",
+      "division": "Cloth Mixed",
+      "date": "2026-12-11",
+      "venue": "Ct 12 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 12",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "25\u20135",
+      "teamAId": "sweden",
+      "teamBId": "germany",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "germany": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-mixed-ger-semi.json"
+    },
+    {
+      "id": "wc2026-cloth-mixed-wal-final",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Wales (21st\u201322nd Final)",
+      "division": "Cloth Mixed",
+      "date": "2026-12-11",
+      "venue": "Ct 9 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 9",
+      "reviewStatus": "film-only",
+      "officialResult": "W",
+      "officialScore": "17\u201313",
+      "teamAId": "sweden",
+      "teamBId": "wales",
+      "setsCount": 0,
+      "totalThrows": 0,
+      "teamTotals": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "wales": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "originalVideoUrl": "",
+      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+      "dataFile": "/data/matches/wc2026-cloth-mixed-wal-final.json"
     }
   ]
 }

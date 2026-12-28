@@ -1,0 +1,155 @@
+{
+  "id": "wc2026-cloth-mixed-jpn",
+  "tournamentId": "wc2026-bangkok",
+  "title": "Sweden vs. Japan",
+  "division": "Cloth Mixed",
+  "date": "2026-12-08",
+  "venue": "Ct 8 \u2014 Union Hall, Bangkok",
+  "courtName": "Ct 8",
+  "reviewStatus": "film-only",
+  "officialResult": "L",
+  "officialScore": "8\u201322",
+  "focusTeamId": "sweden",
+  "teamAId": "sweden",
+  "teamBId": "japan",
+  "originalVideoUrl": "",
+  "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
+  "pipelineVersion": "Raw Film",
+  "court": {
+    "lengthM": 18.0,
+    "widthM": 9.0,
+    "attackLineOffsetM": 3.0
+  },
+  "teamTotals": {
+    "sweden": {
+      "throws": 0,
+      "hits": 0,
+      "blocksMade": 0,
+      "catchesMade": 0,
+      "misses": 0,
+      "hitRate": 0.0
+    },
+    "japan": {
+      "throws": 0,
+      "hits": 0,
+      "blocksMade": 0,
+      "catchesMade": 0,
+      "misses": 0,
+      "hitRate": 0.0
+    }
+  },
+  "sets": [
+    {
+      "setNum": 1,
+      "half": 1,
+      "startSec": 0.0,
+      "rushSec": 0.0,
+      "endSec": 846.0,
+      "durationSec": 846,
+      "playDurationSec": 846.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "japan",
+      "videoFile": "part1.mp4",
+      "label": "Part 1",
+      "notes": "",
+      "nearLineup": [],
+      "farLineup": [],
+      "teamStats": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 0,
+      "unmatchedViterbiCount": 0,
+      "momentum": []
+    },
+    {
+      "setNum": 2,
+      "half": 1,
+      "startSec": 0.0,
+      "rushSec": 0.0,
+      "endSec": 1440.0,
+      "durationSec": 1440,
+      "playDurationSec": 1440.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "japan",
+      "videoFile": "part2.mp4",
+      "label": "Part 2",
+      "notes": "",
+      "nearLineup": [],
+      "farLineup": [],
+      "teamStats": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 0,
+      "unmatchedViterbiCount": 0,
+      "momentum": []
+    },
+    {
+      "setNum": 3,
+      "half": 1,
+      "startSec": 0.0,
+      "rushSec": 0.0,
+      "endSec": 1036.0,
+      "durationSec": 1036,
+      "playDurationSec": 1036.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "japan",
+      "videoFile": "part3.mp4",
+      "label": "Part 3 (End)",
+      "notes": "",
+      "nearLineup": [],
+      "farLineup": [],
+      "teamStats": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "japan": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 0,
+      "unmatchedViterbiCount": 0,
+      "momentum": []
+    }
+  ],
+  "events": []
+}

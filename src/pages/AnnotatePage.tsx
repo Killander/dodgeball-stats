@@ -749,16 +749,18 @@ export function AnnotatePage() {
                       </option>
                     ))}
                 </optgroup>
-                {catalog.matches.some((m) => m.reviewStatus === "film-only") && (
-                  <optgroup label="Raw Film (No Stats Yet)">
-                    {catalog.matches
-                      .filter((m) => m.reviewStatus === "film-only")
-                      .map((m) => (
-                        <option key={m.id} value={m.id}>
-                          {m.title} ({m.division}) [Raw]
-                        </option>
-                      ))}
-                  </optgroup>
+                {[...new Set(catalog.matches.filter((m) => m.reviewStatus === "film-only").map((m) => m.division))].map(
+                  (div) => (
+                    <optgroup key={div} label={`Raw Film — ${div}`}>
+                      {catalog.matches
+                        .filter((m) => m.reviewStatus === "film-only" && m.division === div)
+                        .map((m) => (
+                          <option key={m.id} value={m.id}>
+                            {m.title} [Raw]
+                          </option>
+                        ))}
+                    </optgroup>
+                  ),
                 )}
               </select>
 
