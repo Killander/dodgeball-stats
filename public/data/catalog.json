@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:51:57Z",
+  "generatedAt": "2026-12-29T03:19:41Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -752,6 +752,47 @@
       "queueFile": "/data/queues/wc2026-foam-mixed-hkg.json"
     },
     {
+      "id": "wc2026-foam-men-pur",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Puerto Rico",
+      "division": "Foam Men",
+      "date": "2026-12-09",
+      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 3",
+      "reviewStatus": "auto-draft",
+      "officialResult": "W",
+      "officialScore": "11\u20133",
+      "teamAId": "sweden",
+      "teamBId": "puerto-rico",
+      "setsCount": 15,
+      "totalThrows": 134,
+      "viterbiMatched": 21,
+      "viterbiTotal": 72,
+      "sweNearOcrCoverage": 0.881,
+      "swedenBallShare": 0.429,
+      "teamTotals": {
+        "sweden": {
+          "throws": 60,
+          "hits": 15,
+          "blocksMade": 7,
+          "catchesMade": 5,
+          "misses": 36,
+          "hitRate": 0.25
+        },
+        "puerto-rico": {
+          "throws": 74,
+          "hits": 3,
+          "blocksMade": 7,
+          "catchesMade": 2,
+          "misses": 59,
+          "hitRate": 0.041
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Sweden%20vs%20Puerto%20Rico%20[Foam%20Men%20-%20YT%207VjqSsZKxKs]",
+      "dataFile": "/data/matches/wc2026-foam-men-pur.json",
+      "queueFile": "/data/queues/wc2026-foam-men-pur.json"
+    },
+    {
       "id": "wc2026-foam-mixed-tpe",
       "tournamentId": "wc2026-bangkok",
       "title": "Sweden vs. Chinese Taipei",
@@ -906,43 +947,6 @@
       "originalVideoUrl": "",
       "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
       "dataFile": "/data/matches/wc2026-foam-men-aus.json"
-    },
-    {
-      "id": "wc2026-foam-men-pur",
-      "tournamentId": "wc2026-bangkok",
-      "title": "Sweden vs. Puerto Rico",
-      "division": "Foam Men",
-      "date": "2026-12-09",
-      "venue": "Ct 3 \u2014 Union Hall, Bangkok",
-      "courtName": "Ct 3",
-      "reviewStatus": "film-only",
-      "officialResult": "W",
-      "officialScore": "11\u20133",
-      "teamAId": "sweden",
-      "teamBId": "puerto-rico",
-      "setsCount": 0,
-      "totalThrows": 0,
-      "teamTotals": {
-        "sweden": {
-          "throws": 0,
-          "hits": 0,
-          "blocksMade": 0,
-          "catchesMade": 0,
-          "misses": 0,
-          "hitRate": 0.0
-        },
-        "puerto-rico": {
-          "throws": 0,
-          "hits": 0,
-          "blocksMade": 0,
-          "catchesMade": 0,
-          "misses": 0,
-          "hitRate": 0.0
-        }
-      },
-      "originalVideoUrl": "",
-      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
-      "dataFile": "/data/matches/wc2026-foam-men-pur.json"
     },
     {
       "id": "wc2026-foam-men-ind-semi",

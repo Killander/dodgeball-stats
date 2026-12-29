@@ -6,15 +6,19 @@
   "date": "2026-12-09",
   "venue": "Ct 3 \u2014 Union Hall, Bangkok",
   "courtName": "Ct 3",
-  "reviewStatus": "film-only",
+  "reviewStatus": "auto-draft",
   "officialResult": "W",
   "officialScore": "11\u20133",
+  "viterbiMatched": 21,
+  "viterbiTotal": 72,
+  "sweNearOcrCoverage": 0.881,
+  "swedenBallShare": 0.429,
+  "queueFile": "/data/queues/wc2026-foam-men-pur.json",
   "focusTeamId": "sweden",
   "teamAId": "sweden",
   "teamBId": "puerto-rico",
-  "originalVideoUrl": "",
-  "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
-  "pipelineVersion": "Raw Film",
+  "originalVideoUrl": "https://drive.google.com/drive/search?q=Sweden%20vs%20Puerto%20Rico%20[Foam%20Men%20-%20YT%207VjqSsZKxKs]",
+  "pipelineVersion": "DodgeballVision v2.4",
   "court": {
     "lengthM": 18.0,
     "widthM": 9.0,
@@ -22,38 +26,2098 @@
   },
   "teamTotals": {
     "sweden": {
-      "throws": 0,
-      "hits": 0,
-      "blocksMade": 0,
-      "catchesMade": 0,
-      "misses": 0,
-      "hitRate": 0.0
+      "throws": 60,
+      "hits": 15,
+      "blocksMade": 7,
+      "catchesMade": 5,
+      "misses": 36,
+      "hitRate": 0.25
     },
     "puerto-rico": {
-      "throws": 0,
-      "hits": 0,
-      "blocksMade": 0,
-      "catchesMade": 0,
-      "misses": 0,
-      "hitRate": 0.0
+      "throws": 74,
+      "hits": 3,
+      "blocksMade": 7,
+      "catchesMade": 2,
+      "misses": 59,
+      "hitRate": 0.041
     }
   },
   "sets": [
     {
       "setNum": 1,
       "half": 1,
-      "startSec": 0.0,
-      "rushSec": 0.0,
-      "endSec": 3288.0,
-      "durationSec": 3288,
-      "playDurationSec": 3288.0,
+      "startSec": 43.0,
+      "rushSec": 49.0,
+      "endSec": 173.0,
+      "durationSec": 130,
+      "playDurationSec": 124.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "puerto-rico",
+      "swedenBallShare": 0.13,
+      "videoFile": "set01_verified.mp4",
+      "notes": "H1 S01 visually verified from YT 7VjqSsZKxKs",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 5,
+          "hits": 2,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.4
+        },
+        "puerto-rico": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 1,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 7,
+      "unmatchedViterbiCount": 5,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 43.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 48.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 52.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 43.5,
+          "matchSec": 86.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 56.5,
+          "matchSec": 99.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 57.5,
+          "matchSec": 100.5,
+          "teamA": 4,
+          "teamB": 6,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 68.5,
+          "matchSec": 111.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 72.5,
+          "matchSec": 115.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 84.5,
+          "matchSec": 127.5,
+          "teamA": 4,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 85.5,
+          "matchSec": 128.5,
+          "teamA": 3,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 109.5,
+          "matchSec": 152.5,
+          "teamA": 2,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 111.5,
+          "matchSec": 154.5,
+          "teamA": 2,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 130.0,
+          "matchSec": 173.0,
+          "teamA": 2,
+          "teamB": 3,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 2,
+      "half": 1,
+      "startSec": 177.0,
+      "rushSec": 183.0,
+      "endSec": 300.0,
+      "durationSec": 123,
+      "playDurationSec": 117.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.128,
+      "videoFile": "set02_verified.mp4",
+      "notes": "H1 S02 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 7,
+          "hits": 3,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.429
+        },
+        "puerto-rico": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 5,
+      "unmatchedViterbiCount": 3,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 177.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 182.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 40.5,
+          "matchSec": 217.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 49.5,
+          "matchSec": 226.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 64.5,
+          "matchSec": 241.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 75.5,
+          "matchSec": 252.5,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 113.82,
+          "matchSec": 290.8,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "SetEndHit"
+        },
+        {
+          "clipSec": 123.0,
+          "matchSec": 300.0,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 3,
+      "half": 1,
+      "startSec": 314.0,
+      "rushSec": 320.0,
+      "endSec": 489.0,
+      "durationSec": 175,
+      "playDurationSec": 169.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "puerto-rico",
+      "swedenBallShare": 0.131,
+      "videoFile": "set03_verified.mp4",
+      "notes": "H1 S03 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 2,
+          "hits": 1,
+          "blocksMade": 2,
+          "catchesMade": 1,
+          "misses": 1,
+          "hitRate": 0.5
+        },
+        "puerto-rico": {
+          "throws": 6,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 3,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 6,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 314.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 18.5,
+          "matchSec": 332.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 35.5,
+          "matchSec": 349.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 61.5,
+          "matchSec": 375.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 75.5,
+          "matchSec": 389.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 91.5,
+          "matchSec": 405.5,
+          "teamA": 4,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 101.5,
+          "matchSec": 415.5,
+          "teamA": 4,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 129.5,
+          "matchSec": 443.5,
+          "teamA": 3,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 142.5,
+          "matchSec": 456.5,
+          "teamA": 3,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 151.5,
+          "matchSec": 465.5,
+          "teamA": 2,
+          "teamB": 5,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 156.5,
+          "matchSec": 470.5,
+          "teamA": 2,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 175.0,
+          "matchSec": 489.0,
+          "teamA": 2,
+          "teamB": 4,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 4,
+      "half": 1,
+      "startSec": 499.0,
+      "rushSec": 505.0,
+      "endSec": 644.0,
+      "durationSec": 145,
+      "playDurationSec": 139.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.084,
+      "videoFile": "set04_verified.mp4",
+      "notes": "H1 S04 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 9,
+          "hits": 2,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 7,
+          "hitRate": 0.222
+        },
+        "puerto-rico": {
+          "throws": 2,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.5
+        }
+      },
+      "viterbiHitsCount": 8,
+      "unmatchedViterbiCount": 5,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 499.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 504.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 87.5,
+          "matchSec": 586.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 91.5,
+          "matchSec": 590.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 95.5,
+          "matchSec": 594.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 102.5,
+          "matchSec": 601.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 103.5,
+          "matchSec": 602.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 107.5,
+          "matchSec": 606.5,
+          "teamA": 4,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 132.5,
+          "matchSec": 631.5,
+          "teamA": 4,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 145.0,
+          "matchSec": 644.0,
+          "teamA": 4,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 5,
+      "half": 1,
+      "startSec": 657.0,
+      "rushSec": 663.0,
+      "endSec": 925.0,
+      "durationSec": 268,
+      "playDurationSec": 262.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.096,
+      "videoFile": "set05_verified.mp4",
+      "notes": "H1 S05 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 13,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 9,
+          "hitRate": 0.077
+        },
+        "puerto-rico": {
+          "throws": 5,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 1,
+          "misses": 4,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 6,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 657.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 662.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 56.5,
+          "matchSec": 713.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 71.5,
+          "matchSec": 728.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 148.5,
+          "matchSec": 805.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 169.5,
+          "matchSec": 826.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 197.5,
+          "matchSec": 854.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 201.5,
+          "matchSec": 858.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 230.5,
+          "matchSec": 887.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 268.0,
+          "matchSec": 925.0,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 6,
+      "half": 1,
+      "startSec": 933.0,
+      "rushSec": 939.0,
+      "endSec": 1102.0,
+      "durationSec": 169,
+      "playDurationSec": 163.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.063,
+      "videoFile": "set06_verified.mp4",
+      "notes": "H1 S06 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 7,
+          "hits": 2,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 5,
+          "hitRate": 0.286
+        },
+        "puerto-rico": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 5,
+      "unmatchedViterbiCount": 3,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 933.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.25,
+          "matchSec": 939.2,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 27.25,
+          "matchSec": 960.2,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 37.25,
+          "matchSec": 970.2,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 124.25,
+          "matchSec": 1057.2,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 148.25,
+          "matchSec": 1081.2,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 162.25,
+          "matchSec": 1095.2,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 169.0,
+          "matchSec": 1102.0,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 7,
+      "half": 1,
+      "startSec": 1112.0,
+      "rushSec": 1118.0,
+      "endSec": 1265.0,
+      "durationSec": 153,
+      "playDurationSec": 147.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.058,
+      "videoFile": "set07_verified.mp4",
+      "notes": "H1 S07 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 3,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.333
+        },
+        "puerto-rico": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 5,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1112.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 1117.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1118.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 34.5,
+          "matchSec": 1146.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 46.5,
+          "matchSec": 1158.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 101.5,
+          "matchSec": 1213.5,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 153.0,
+          "matchSec": 1265.0,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 8,
+      "half": 1,
+      "startSec": 1299.0,
+      "rushSec": 1306.0,
+      "endSec": 1422.0,
+      "durationSec": 123,
+      "playDurationSec": 116.0,
+      "nearTeamId": "puerto-rico",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.042,
+      "videoFile": "set08_verified.mp4",
+      "notes": "H1 S08 visually verified (halftime at 1425s)",
+      "nearLineup": [
+        {
+          "playerId": "",
+          "name": "PUE-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "PUE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {},
+      "teamStats": {
+        "sweden": {
+          "throws": 8,
+          "hits": 3,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 4,
+          "hitRate": 0.375
+        },
+        "puerto-rico": {
+          "throws": 2,
+          "hits": 2,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 0,
+          "hitRate": 1.0
+        }
+      },
+      "viterbiHitsCount": 6,
+      "unmatchedViterbiCount": 2,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1299.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1305.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 1308.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 36.5,
+          "matchSec": 1335.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 53.5,
+          "matchSec": 1352.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 63.5,
+          "matchSec": 1362.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 74.5,
+          "matchSec": 1373.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 75.5,
+          "matchSec": 1374.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 105.5,
+          "matchSec": 1404.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 109.5,
+          "matchSec": 1408.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 113.05,
+          "matchSec": 1412.0,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "SetEndHit"
+        },
+        {
+          "clipSec": 115.5,
+          "matchSec": 1414.5,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 123.0,
+          "matchSec": 1422.0,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 9,
+      "half": 2,
+      "startSec": 1599.0,
+      "rushSec": 1606.0,
+      "endSec": 1692.0,
+      "durationSec": 93,
+      "playDurationSec": 86.0,
       "nearTeamId": "sweden",
       "farTeamId": "puerto-rico",
-      "videoFile": "full_match.mp4",
-      "label": "Full Match",
-      "notes": "",
-      "nearLineup": [],
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.811,
+      "videoFile": "set09_verified.mp4",
+      "notes": "H2 S09 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-78-sjoberg",
+          "name": "Sj\u00f6berg",
+          "jersey": "78",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N5"
+        },
+        {
+          "playerId": "",
+          "name": "SWE-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
       "farLineup": [],
+      "playerStints": {
+        "swe-38-khan": {
+          "courtTimeSec": 86.0,
+          "setDurationSec": 86.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              86.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 86.0,
+          "setDurationSec": 86.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              86.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-60-killander": {
+          "courtTimeSec": 86.0,
+          "setDurationSec": 86.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              86.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-78-sjoberg": {
+          "courtTimeSec": 86.0,
+          "setDurationSec": 86.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              86.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-94-lindskog": {
+          "courtTimeSec": 86.0,
+          "setDurationSec": 86.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              86.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 1,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 4,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1599.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1605.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 10.5,
+          "matchSec": 1609.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 23.5,
+          "matchSec": 1622.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 24.5,
+          "matchSec": 1623.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 65.5,
+          "matchSec": 1664.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 93.0,
+          "matchSec": 1692.0,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 10,
+      "half": 2,
+      "startSec": 1715.0,
+      "rushSec": 1721.0,
+      "endSec": 1968.0,
+      "durationSec": 253,
+      "playDurationSec": 247.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.781,
+      "videoFile": "set10_verified.mp4",
+      "notes": "H2 S10 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-78-sjoberg",
+          "name": "Sj\u00f6berg",
+          "jersey": "78",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-32-bridger",
+          "name": "Bridger",
+          "jersey": "32",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-12-modin": {
+          "courtTimeSec": 247.0,
+          "setDurationSec": 247.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              247.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 247.0,
+          "setDurationSec": 247.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              247.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-94-lindskog": {
+          "courtTimeSec": 247.0,
+          "setDurationSec": 247.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              247.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-78-sjoberg": {
+          "courtTimeSec": 247.0,
+          "setDurationSec": 247.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              247.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 18.8,
+          "setDurationSec": 247.0,
+          "survivalPct": 0.076,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              18.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-60-killander": {
+          "courtTimeSec": 74.4,
+          "setDurationSec": 247.0,
+          "survivalPct": 0.301,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              74.4
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 2,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 1,
+          "misses": 1,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 9,
+          "hits": 0,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 6,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 4,
+      "unmatchedViterbiCount": 3,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1715.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 1720.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 105.5,
+          "matchSec": 1820.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 225.5,
+          "matchSec": 1940.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 232.5,
+          "matchSec": 1947.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 253.0,
+          "matchSec": 1968.0,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 11,
+      "half": 2,
+      "startSec": 1978.0,
+      "rushSec": 1985.0,
+      "endSec": 2275.0,
+      "durationSec": 297,
+      "playDurationSec": 290.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.846,
+      "videoFile": "set11_verified.mp4",
+      "notes": "H2 S11 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "SWE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-38-khan": {
+          "courtTimeSec": 290.0,
+          "setDurationSec": 290.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              290.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-94-lindskog": {
+          "courtTimeSec": 290.0,
+          "setDurationSec": 290.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              290.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 290.0,
+          "setDurationSec": 290.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              290.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 290.0,
+          "setDurationSec": 290.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              290.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-60-killander": {
+          "courtTimeSec": 290.0,
+          "setDurationSec": 290.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              290.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 0,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 8,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 7,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 4,
+      "unmatchedViterbiCount": 2,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1978.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1984.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 84.5,
+          "matchSec": 2062.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 261.5,
+          "matchSec": 2239.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 291.5,
+          "matchSec": 2269.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 297.0,
+          "matchSec": 2275.0,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 12,
+      "half": 2,
+      "startSec": 2318.0,
+      "rushSec": 2325.0,
+      "endSec": 2485.0,
+      "durationSec": 167,
+      "playDurationSec": 160.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.818,
+      "videoFile": "set12_verified.mp4",
+      "notes": "H2 S12 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "SWE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-89-hammarstrom",
+          "name": "Hammarstr\u00f6m",
+          "jersey": "89",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-94-lindskog": {
+          "courtTimeSec": 160.0,
+          "setDurationSec": 160.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-60-killander": {
+          "courtTimeSec": 160.0,
+          "setDurationSec": 160.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 160.0,
+          "setDurationSec": 160.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 160.0,
+          "setDurationSec": 160.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 160.0,
+          "setDurationSec": 160.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              160.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 2,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 10,
+          "hits": 0,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 8,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 2,
+      "unmatchedViterbiCount": 2,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2318.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 2324.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 154.5,
+          "matchSec": 2472.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 167.0,
+          "matchSec": 2485.0,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 13,
+      "half": 2,
+      "startSec": 2508.0,
+      "rushSec": 2515.0,
+      "endSec": 2715.0,
+      "durationSec": 207,
+      "playDurationSec": 200.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.826,
+      "videoFile": "set13_verified.mp4",
+      "notes": "H2 S13 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-89-hammarstrom",
+          "name": "Hammarstr\u00f6m",
+          "jersey": "89",
+          "slot": "N4"
+        },
+        {
+          "playerId": "",
+          "name": "SWE-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-60-killander": {
+          "courtTimeSec": 200.0,
+          "setDurationSec": 200.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              200.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 200.0,
+          "setDurationSec": 200.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              200.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-94-lindskog": {
+          "courtTimeSec": 200.0,
+          "setDurationSec": 200.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              200.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-89-hammarstrom": {
+          "courtTimeSec": 200.0,
+          "setDurationSec": 200.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              200.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 200.0,
+          "setDurationSec": 200.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              200.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
           "throws": 0,
@@ -64,18 +2128,5668 @@
           "hitRate": 0.0
         },
         "puerto-rico": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 3,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 3,
+      "unmatchedViterbiCount": 3,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2508.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 61.5,
+          "matchSec": 2569.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 80.5,
+          "matchSec": 2588.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 188.5,
+          "matchSec": 2696.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 207.0,
+          "matchSec": 2715.0,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 14,
+      "half": 2,
+      "startSec": 2744.0,
+      "rushSec": 2751.0,
+      "endSec": 3025.0,
+      "durationSec": 281,
+      "playDurationSec": 274.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.79,
+      "videoFile": "set14_verified.mp4",
+      "notes": "H2 S14 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-78-sjoberg",
+          "name": "Sj\u00f6berg",
+          "jersey": "78",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-94-lindskog",
+          "name": "Lindskog",
+          "jersey": "94",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-11-lundholm",
+          "name": "Lundholm",
+          "jersey": "11",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-32-bridger",
+          "name": "Bridger",
+          "jersey": "32",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-71-aberg",
+          "name": "\u00c5berg",
+          "jersey": "71",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-78-sjoberg": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-94-lindskog": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-11-lundholm": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-32-bridger": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-71-aberg": {
+          "courtTimeSec": 274.0,
+          "setDurationSec": 274.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              274.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 13,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 13,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 3,
+      "unmatchedViterbiCount": 3,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2744.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 11.5,
+          "matchSec": 2755.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 176.5,
+          "matchSec": 2920.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 234.5,
+          "matchSec": 2978.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 281.0,
+          "matchSec": 3025.0,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 15,
+      "half": 2,
+      "startSec": 3038.0,
+      "rushSec": 3044.0,
+      "endSec": 3235.0,
+      "durationSec": 197,
+      "playDurationSec": 191.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "puerto-rico",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.833,
+      "videoFile": "set15_verified.mp4",
+      "notes": "H2 S15 final set visually verified (handshakes at 3240s)",
+      "nearLineup": [
+        {
+          "playerId": "swe-78-sjoberg",
+          "name": "Sj\u00f6berg",
+          "jersey": "78",
+          "slot": "N1"
+        },
+        {
+          "playerId": "",
+          "name": "SWE-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-60-killander",
+          "name": "Killander",
+          "jersey": "60",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-71-aberg",
+          "name": "\u00c5berg",
+          "jersey": "71",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-11-lundholm",
+          "name": "Lundholm",
+          "jersey": "11",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-12-modin",
+          "name": "Modin",
+          "jersey": "12",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-78-sjoberg": {
+          "courtTimeSec": 191.0,
+          "setDurationSec": 191.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-60-killander": {
+          "courtTimeSec": 191.0,
+          "setDurationSec": 191.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-71-aberg": {
+          "courtTimeSec": 191.0,
+          "setDurationSec": 191.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-11-lundholm": {
+          "courtTimeSec": 191.0,
+          "setDurationSec": 191.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-12-modin": {
+          "courtTimeSec": 191.0,
+          "setDurationSec": 191.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              191.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
           "throws": 0,
           "hits": 0,
           "blocksMade": 0,
           "catchesMade": 0,
           "misses": 0,
           "hitRate": 0.0
+        },
+        "puerto-rico": {
+          "throws": 7,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 7,
+          "hitRate": 0.0
         }
       },
-      "viterbiHitsCount": 0,
-      "unmatchedViterbiCount": 0,
-      "momentum": []
+      "viterbiHitsCount": 4,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 3038.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 3043.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 110.5,
+          "matchSec": 3148.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 128.5,
+          "matchSec": 3166.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 146.5,
+          "matchSec": 3184.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 197.0,
+          "matchSec": 3235.0,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "wc2026-foam-men-pur-s01-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 49.83,
+      "clipTimeSec": 6.83,
+      "endClipTimeSec": 7.07,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 57.3,
+      "startCourtM": [
+        7.57,
+        3.14
+      ],
+      "endCourtM": [
+        16.58,
+        3.02
+      ],
+      "normStartM": [
+        7.57,
+        3.14
+      ],
+      "normEndM": [
+        16.58,
+        3.02
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s01-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 81.6,
+      "clipTimeSec": 38.6,
+      "endClipTimeSec": 38.93,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 56.5,
+      "startCourtM": [
+        9.09,
+        4.16
+      ],
+      "endCourtM": [
+        16.91,
+        5.99
+      ],
+      "normStartM": [
+        9.09,
+        4.16
+      ],
+      "normEndM": [
+        16.91,
+        5.99
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s01-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 93.57,
+      "clipTimeSec": 50.57,
+      "endClipTimeSec": 50.87,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 21.8,
+      "startCourtM": [
+        2.88,
+        4.03
+      ],
+      "endCourtM": [
+        15.08,
+        1.62
+      ],
+      "normStartM": [
+        2.88,
+        4.03
+      ],
+      "normEndM": [
+        15.08,
+        1.62
+      ],
+      "notes": "viterbi_catch(t=99.5s,dt=5.6s,d_end=369)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s01-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 105.33,
+      "clipTimeSec": 62.33,
+      "endClipTimeSec": 62.65,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 57.9,
+      "startCourtM": [
+        5.09,
+        9.42
+      ],
+      "endCourtM": [
+        16.65,
+        9.01
+      ],
+      "normStartM": [
+        5.09,
+        9.42
+      ],
+      "normEndM": [
+        16.65,
+        9.01
+      ],
+      "notes": "viterbi_hit(elim=115.5s,dt=9.8s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s01-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 128.23,
+      "clipTimeSec": 85.23,
+      "endClipTimeSec": 85.42,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.1,
+      "startCourtM": [
+        11.44,
+        0.19
+      ],
+      "endCourtM": [
+        -0.85,
+        1.08
+      ],
+      "normStartM": [
+        6.56,
+        8.81
+      ],
+      "normEndM": [
+        18.85,
+        7.92
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s01-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 149.47,
+      "clipTimeSec": 106.47,
+      "endClipTimeSec": 106.78,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 38.0,
+      "startCourtM": [
+        6.48,
+        4.67
+      ],
+      "endCourtM": [
+        17.21,
+        4.13
+      ],
+      "normStartM": [
+        6.48,
+        4.67
+      ],
+      "normEndM": [
+        17.21,
+        4.13
+      ],
+      "notes": "viterbi_hit(elim=154.5s,dt=4.7s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 195.02,
+      "clipTimeSec": 18.02,
+      "endClipTimeSec": 18.33,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 34.4,
+      "startCourtM": [
+        4.96,
+        -0.59
+      ],
+      "endCourtM": [
+        10.78,
+        6.17
+      ],
+      "normStartM": [
+        4.96,
+        -0.59
+      ],
+      "normEndM": [
+        10.78,
+        6.17
+      ],
+      "notes": "block_phys(d_end=9,ry=0.49,hold=10,defl=1,stop=0,reb=1,ang=84)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 208.75,
+      "clipTimeSec": 31.75,
+      "endClipTimeSec": 31.97,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.3,
+      "startCourtM": [
+        7.99,
+        1.55
+      ],
+      "endCourtM": [
+        13.63,
+        -0.21
+      ],
+      "normStartM": [
+        7.99,
+        1.55
+      ],
+      "normEndM": [
+        13.63,
+        -0.21
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 209.18,
+      "clipTimeSec": 32.18,
+      "endClipTimeSec": 32.4,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.3,
+      "startCourtM": [
+        9.21,
+        -0.4
+      ],
+      "endCourtM": [
+        17.32,
+        0.46
+      ],
+      "normStartM": [
+        9.21,
+        -0.4
+      ],
+      "normEndM": [
+        17.32,
+        0.46
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 217.17,
+      "clipTimeSec": 40.17,
+      "endClipTimeSec": 40.48,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 54.5,
+      "startCourtM": [
+        7.03,
+        8.47
+      ],
+      "endCourtM": [
+        16.95,
+        8.42
+      ],
+      "normStartM": [
+        7.03,
+        8.47
+      ],
+      "normEndM": [
+        16.95,
+        8.42
+      ],
+      "notes": "viterbi_hit(elim=226.5s,dt=9.0s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 226.93,
+      "clipTimeSec": 49.93,
+      "endClipTimeSec": 50.28,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N5",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 30.1,
+      "startCourtM": [
+        9.99,
+        5.83
+      ],
+      "endCourtM": [
+        -0.27,
+        4.63
+      ],
+      "normStartM": [
+        8.01,
+        3.17
+      ],
+      "normEndM": [
+        18.27,
+        4.37
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 238.57,
+      "clipTimeSec": 61.57,
+      "endClipTimeSec": 61.88,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 47.2,
+      "startCourtM": [
+        9.35,
+        6.38
+      ],
+      "endCourtM": [
+        16.97,
+        4.11
+      ],
+      "normStartM": [
+        9.35,
+        6.38
+      ],
+      "normEndM": [
+        16.97,
+        4.11
+      ],
+      "notes": "viterbi_hit(elim=252.5s,dt=13.6s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 281.33,
+      "clipTimeSec": 104.33,
+      "endClipTimeSec": 104.63,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 53.1,
+      "startCourtM": [
+        9.23,
+        6.92
+      ],
+      "endCourtM": [
+        16.62,
+        9.44
+      ],
+      "normStartM": [
+        9.23,
+        6.92
+      ],
+      "normEndM": [
+        16.62,
+        9.44
+      ],
+      "notes": "block_phys(d_end=12,ry=0.63,hold=2,defl=0,stop=1,reb=0,ang=143)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s02-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 290.45,
+      "clipTimeSec": 113.45,
+      "endClipTimeSec": 113.82,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 54.3,
+      "startCourtM": [
+        3.54,
+        -0.17
+      ],
+      "endCourtM": [
+        12.66,
+        8.32
+      ],
+      "normStartM": [
+        3.54,
+        -0.17
+      ],
+      "normEndM": [
+        12.66,
+        8.32
+      ],
+      "notes": "set_end_hit(alive=1,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 321.12,
+      "clipTimeSec": 7.12,
+      "endClipTimeSec": 7.62,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N3",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 39.5,
+      "startCourtM": [
+        13.64,
+        3.79
+      ],
+      "endCourtM": [
+        1.92,
+        7.41
+      ],
+      "normStartM": [
+        4.36,
+        5.21
+      ],
+      "normEndM": [
+        16.08,
+        1.59
+      ],
+      "notes": "fullteam_catch(elim=332.5s,dt=10.9s,d_end=34)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 326.08,
+      "clipTimeSec": 12.08,
+      "endClipTimeSec": 12.18,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N3",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 146.7,
+      "startCourtM": [
+        17.11,
+        4.9
+      ],
+      "endCourtM": [
+        19.0,
+        -0.8
+      ],
+      "normStartM": [
+        0.89,
+        4.1
+      ],
+      "normEndM": [
+        -1.0,
+        9.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 326.37,
+      "clipTimeSec": 12.37,
+      "endClipTimeSec": 12.72,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N5",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 36.8,
+      "startCourtM": [
+        11.03,
+        7.73
+      ],
+      "endCourtM": [
+        1.2,
+        7.1
+      ],
+      "normStartM": [
+        6.97,
+        1.27
+      ],
+      "normEndM": [
+        16.8,
+        1.9
+      ],
+      "notes": "block_phys(d_end=0,ry=0.89,hold=2,defl=0,stop=1,reb=1,ang=57)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 358.2,
+      "clipTimeSec": 44.2,
+      "endClipTimeSec": 44.48,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N6",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 37.3,
+      "startCourtM": [
+        10.12,
+        5.36
+      ],
+      "endCourtM": [
+        1.46,
+        9.8
+      ],
+      "normStartM": [
+        7.88,
+        3.64
+      ],
+      "normEndM": [
+        16.54,
+        -0.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 360.1,
+      "clipTimeSec": 46.1,
+      "endClipTimeSec": 46.25,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F6",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 23.9,
+      "startCourtM": [
+        13.4,
+        0.42
+      ],
+      "endCourtM": [
+        3.28,
+        1.51
+      ],
+      "normStartM": [
+        4.6,
+        8.58
+      ],
+      "normEndM": [
+        14.72,
+        7.49
+      ],
+      "notes": "block_phys(d_end=9,ry=0.41,hold=0,defl=1,stop=0,reb=0,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 384.65,
+      "clipTimeSec": 70.65,
+      "endClipTimeSec": 70.73,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 33.7,
+      "startCourtM": [
+        17.16,
+        0.47
+      ],
+      "endCourtM": [
+        6.28,
+        7.07
+      ],
+      "normStartM": [
+        0.84,
+        8.53
+      ],
+      "normEndM": [
+        11.72,
+        1.93
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 384.95,
+      "clipTimeSec": 70.95,
+      "endClipTimeSec": 71.38,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 52.1,
+      "startCourtM": [
+        7.67,
+        2.82
+      ],
+      "endCourtM": [
+        17.01,
+        2.24
+      ],
+      "normStartM": [
+        7.67,
+        2.82
+      ],
+      "normEndM": [
+        17.01,
+        2.24
+      ],
+      "notes": "viterbi_hit(elim=389.5s,dt=4.1s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s03-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 386.47,
+      "clipTimeSec": 72.47,
+      "endClipTimeSec": 72.75,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 55.2,
+      "startCourtM": [
+        8.13,
+        0.96
+      ],
+      "endCourtM": [
+        17.15,
+        2.34
+      ],
+      "normStartM": [
+        8.13,
+        0.96
+      ],
+      "normEndM": [
+        17.15,
+        2.34
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 518.12,
+      "clipTimeSec": 19.12,
+      "endClipTimeSec": 19.33,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.3,
+      "startCourtM": [
+        9.21,
+        4.67
+      ],
+      "endCourtM": [
+        17.31,
+        1.76
+      ],
+      "normStartM": [
+        9.21,
+        4.67
+      ],
+      "normEndM": [
+        17.31,
+        1.76
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 558.32,
+      "clipTimeSec": 59.32,
+      "endClipTimeSec": 59.4,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 36.0,
+      "startCourtM": [
+        2.08,
+        5.51
+      ],
+      "endCourtM": [
+        17.21,
+        0.66
+      ],
+      "normStartM": [
+        2.08,
+        5.51
+      ],
+      "normEndM": [
+        17.21,
+        0.66
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 561.73,
+      "clipTimeSec": 62.73,
+      "endClipTimeSec": 63.62,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.4,
+      "startCourtM": [
+        3.86,
+        0.12
+      ],
+      "endCourtM": [
+        16.99,
+        0.57
+      ],
+      "normStartM": [
+        3.86,
+        0.12
+      ],
+      "normEndM": [
+        16.99,
+        0.57
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 573.05,
+      "clipTimeSec": 74.05,
+      "endClipTimeSec": 74.43,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N5",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 60.5,
+      "startCourtM": [
+        13.43,
+        6.16
+      ],
+      "endCourtM": [
+        2.31,
+        5.85
+      ],
+      "normStartM": [
+        4.57,
+        2.84
+      ],
+      "normEndM": [
+        15.69,
+        3.15
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 574.55,
+      "clipTimeSec": 75.55,
+      "endClipTimeSec": 75.98,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N2",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F6",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 28.1,
+      "startCourtM": [
+        15.66,
+        2.23
+      ],
+      "endCourtM": [
+        4.03,
+        7.35
+      ],
+      "normStartM": [
+        2.34,
+        6.77
+      ],
+      "normEndM": [
+        13.97,
+        1.65
+      ],
+      "notes": "viterbi_hit(elim=586.5s,dt=11.5s,dpx=36)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 588.27,
+      "clipTimeSec": 89.27,
+      "endClipTimeSec": 89.55,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 46.6,
+      "startCourtM": [
+        8.61,
+        0.85
+      ],
+      "endCourtM": [
+        17.26,
+        2.53
+      ],
+      "normStartM": [
+        8.61,
+        0.85
+      ],
+      "normEndM": [
+        17.26,
+        2.53
+      ],
+      "notes": "viterbi_hit(elim=590.5s,dt=2.0s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 598.47,
+      "clipTimeSec": 99.47,
+      "endClipTimeSec": 99.85,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 36.5,
+      "startCourtM": [
+        3.53,
+        9.55
+      ],
+      "endCourtM": [
+        13.43,
+        6.16
+      ],
+      "normStartM": [
+        3.53,
+        9.55
+      ],
+      "normEndM": [
+        13.43,
+        6.16
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 599.22,
+      "clipTimeSec": 100.22,
+      "endClipTimeSec": 100.63,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 24.3,
+      "startCourtM": [
+        3.37,
+        9.65
+      ],
+      "endCourtM": [
+        17.25,
+        1.25
+      ],
+      "normStartM": [
+        3.37,
+        9.65
+      ],
+      "normEndM": [
+        17.25,
+        1.25
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 600.18,
+      "clipTimeSec": 101.18,
+      "endClipTimeSec": 101.63,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 8.5,
+      "startCourtM": [
+        1.32,
+        0.24
+      ],
+      "endCourtM": [
+        17.28,
+        1.06
+      ],
+      "normStartM": [
+        1.32,
+        0.24
+      ],
+      "normEndM": [
+        17.28,
+        1.06
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 607.7,
+      "clipTimeSec": 108.7,
+      "endClipTimeSec": 109.23,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 62.9,
+      "startCourtM": [
+        -0.4,
+        2.47
+      ],
+      "endCourtM": [
+        12.83,
+        4.96
+      ],
+      "normStartM": [
+        -0.4,
+        2.47
+      ],
+      "normEndM": [
+        12.83,
+        4.96
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s04-e11",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 624.12,
+      "clipTimeSec": 125.12,
+      "endClipTimeSec": 125.52,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 42.0,
+      "startCourtM": [
+        8.99,
+        2.26
+      ],
+      "endCourtM": [
+        15.37,
+        2.89
+      ],
+      "normStartM": [
+        8.99,
+        2.26
+      ],
+      "normEndM": [
+        15.37,
+        2.89
+      ],
+      "notes": "viterbi_hit(elim=631.5s,dt=7.0s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 673.8,
+      "clipTimeSec": 16.8,
+      "endClipTimeSec": 17.07,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 26.4,
+      "startCourtM": [
+        3.32,
+        5.7
+      ],
+      "endCourtM": [
+        16.51,
+        2.11
+      ],
+      "normStartM": [
+        3.32,
+        5.7
+      ],
+      "normEndM": [
+        16.51,
+        2.11
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 674.63,
+      "clipTimeSec": 17.63,
+      "endClipTimeSec": 17.8,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 62.5,
+      "startCourtM": [
+        16.89,
+        4.41
+      ],
+      "endCourtM": [
+        0.4,
+        8.89
+      ],
+      "normStartM": [
+        1.11,
+        4.59
+      ],
+      "normEndM": [
+        17.6,
+        0.11
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 675.08,
+      "clipTimeSec": 18.08,
+      "endClipTimeSec": 18.27,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 45.2,
+      "startCourtM": [
+        9.18,
+        7.29
+      ],
+      "endCourtM": [
+        16.55,
+        4.76
+      ],
+      "normStartM": [
+        9.18,
+        7.29
+      ],
+      "normEndM": [
+        16.55,
+        4.76
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 686.73,
+      "clipTimeSec": 29.73,
+      "endClipTimeSec": 30.27,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.3,
+      "startCourtM": [
+        6.56,
+        0.12
+      ],
+      "endCourtM": [
+        13.56,
+        0.91
+      ],
+      "normStartM": [
+        6.56,
+        0.12
+      ],
+      "normEndM": [
+        13.56,
+        0.91
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 688.62,
+      "clipTimeSec": 31.62,
+      "endClipTimeSec": 31.85,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 13.7,
+      "startCourtM": [
+        4.1,
+        7.26
+      ],
+      "endCourtM": [
+        17.0,
+        0.59
+      ],
+      "normStartM": [
+        4.1,
+        7.26
+      ],
+      "normEndM": [
+        17.0,
+        0.59
+      ],
+      "notes": "block_phys(d_end=18,ry=0.82,hold=10,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 709.8,
+      "clipTimeSec": 52.8,
+      "endClipTimeSec": 53.07,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 55.4,
+      "startCourtM": [
+        9.07,
+        5.5
+      ],
+      "endCourtM": [
+        17.62,
+        9.29
+      ],
+      "normStartM": [
+        9.07,
+        5.5
+      ],
+      "normEndM": [
+        17.62,
+        9.29
+      ],
+      "notes": "viterbi_hit(elim=713.5s,dt=3.4s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 720.6,
+      "clipTimeSec": 63.6,
+      "endClipTimeSec": 63.65,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 48.9,
+      "startCourtM": [
+        17.19,
+        0.6
+      ],
+      "endCourtM": [
+        7.57,
+        7.33
+      ],
+      "normStartM": [
+        0.81,
+        8.4
+      ],
+      "normEndM": [
+        10.43,
+        1.67
+      ],
+      "notes": "fullteam_catch(elim=728.5s,dt=7.9s,d_end=33)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 738.13,
+      "clipTimeSec": 81.13,
+      "endClipTimeSec": 81.47,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 9.2,
+      "startCourtM": [
+        4.5,
+        0.17
+      ],
+      "endCourtM": [
+        15.68,
+        0.81
+      ],
+      "normStartM": [
+        4.5,
+        0.17
+      ],
+      "normEndM": [
+        15.68,
+        0.81
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 747.87,
+      "clipTimeSec": 90.87,
+      "endClipTimeSec": 91.17,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 13.1,
+      "startCourtM": [
+        6.61,
+        0.06
+      ],
+      "endCourtM": [
+        11.82,
+        1.17
+      ],
+      "normStartM": [
+        6.61,
+        0.06
+      ],
+      "normEndM": [
+        11.82,
+        1.17
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 770.63,
+      "clipTimeSec": 113.63,
+      "endClipTimeSec": 113.82,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 57.4,
+      "startCourtM": [
+        17.18,
+        1.04
+      ],
+      "endCourtM": [
+        7.71,
+        7.17
+      ],
+      "normStartM": [
+        0.82,
+        7.96
+      ],
+      "normEndM": [
+        10.29,
+        1.83
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e11",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 785.12,
+      "clipTimeSec": 128.12,
+      "endClipTimeSec": 128.23,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 24.3,
+      "startCourtM": [
+        15.46,
+        0.73
+      ],
+      "endCourtM": [
+        3.08,
+        4.54
+      ],
+      "normStartM": [
+        2.54,
+        8.27
+      ],
+      "normEndM": [
+        14.92,
+        4.46
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e12",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 790.97,
+      "clipTimeSec": 133.97,
+      "endClipTimeSec": 134.25,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.8,
+      "startCourtM": [
+        0.94,
+        3.36
+      ],
+      "endCourtM": [
+        11.77,
+        1.33
+      ],
+      "normStartM": [
+        0.94,
+        3.36
+      ],
+      "normEndM": [
+        11.77,
+        1.33
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e13",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 846.33,
+      "clipTimeSec": 189.33,
+      "endClipTimeSec": 189.57,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 14.9,
+      "startCourtM": [
+        7.42,
+        0.53
+      ],
+      "endCourtM": [
+        16.56,
+        0.47
+      ],
+      "normStartM": [
+        7.42,
+        0.53
+      ],
+      "normEndM": [
+        16.56,
+        0.47
+      ],
+      "notes": "viterbi_catch(t=854.5s,dt=7.9s,d_end=5)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e14",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 858.6,
+      "clipTimeSec": 201.6,
+      "endClipTimeSec": 201.87,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 24.1,
+      "startCourtM": [
+        -0.7,
+        3.7
+      ],
+      "endCourtM": [
+        11.79,
+        4.24
+      ],
+      "normStartM": [
+        -0.7,
+        3.7
+      ],
+      "normEndM": [
+        11.79,
+        4.24
+      ],
+      "notes": "block_phys(d_end=0,ry=0.57,hold=3,defl=0,stop=0,reb=1,ang=124)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e15",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 862.45,
+      "clipTimeSec": 205.45,
+      "endClipTimeSec": 206.23,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 35.2,
+      "startCourtM": [
+        6.43,
+        0.21
+      ],
+      "endCourtM": [
+        11.85,
+        1.63
+      ],
+      "normStartM": [
+        6.43,
+        0.21
+      ],
+      "normEndM": [
+        11.85,
+        1.63
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e16",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 874.93,
+      "clipTimeSec": 217.93,
+      "endClipTimeSec": 218.42,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N3",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 65.2,
+      "startCourtM": [
+        12.69,
+        8.67
+      ],
+      "endCourtM": [
+        4.01,
+        0.33
+      ],
+      "normStartM": [
+        5.31,
+        0.33
+      ],
+      "normEndM": [
+        13.99,
+        8.67
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e17",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 892.78,
+      "clipTimeSec": 235.78,
+      "endClipTimeSec": 236.07,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 77.3,
+      "startCourtM": [
+        4.99,
+        4.03
+      ],
+      "endCourtM": [
+        15.6,
+        4.51
+      ],
+      "normStartM": [
+        4.99,
+        4.03
+      ],
+      "normEndM": [
+        15.6,
+        4.51
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s05-e18",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 907.75,
+      "clipTimeSec": 250.75,
+      "endClipTimeSec": 251.17,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 52.2,
+      "startCourtM": [
+        9.21,
+        7.1
+      ],
+      "endCourtM": [
+        18.85,
+        6.7
+      ],
+      "normStartM": [
+        9.21,
+        7.1
+      ],
+      "normEndM": [
+        18.85,
+        6.7
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 940.33,
+      "clipTimeSec": 7.33,
+      "endClipTimeSec": 7.5,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 55.2,
+      "startCourtM": [
+        8.32,
+        5.32
+      ],
+      "endCourtM": [
+        17.51,
+        3.66
+      ],
+      "normStartM": [
+        8.32,
+        5.32
+      ],
+      "normEndM": [
+        17.51,
+        3.66
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 941.62,
+      "clipTimeSec": 8.62,
+      "endClipTimeSec": 8.78,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F6",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 30.6,
+      "startCourtM": [
+        17.28,
+        1.0
+      ],
+      "endCourtM": [
+        3.19,
+        7.22
+      ],
+      "normStartM": [
+        0.72,
+        8.0
+      ],
+      "normEndM": [
+        14.81,
+        1.78
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 952.83,
+      "clipTimeSec": 19.83,
+      "endClipTimeSec": 20.18,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.4,
+      "startCourtM": [
+        8.93,
+        3.79
+      ],
+      "endCourtM": [
+        17.22,
+        3.2
+      ],
+      "normStartM": [
+        8.93,
+        3.79
+      ],
+      "normEndM": [
+        17.22,
+        3.2
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1028.27,
+      "clipTimeSec": 95.27,
+      "endClipTimeSec": 95.73,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 75.7,
+      "startCourtM": [
+        9.1,
+        0.43
+      ],
+      "endCourtM": [
+        17.23,
+        2.91
+      ],
+      "normStartM": [
+        9.1,
+        0.43
+      ],
+      "normEndM": [
+        17.23,
+        2.91
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1051.18,
+      "clipTimeSec": 118.18,
+      "endClipTimeSec": 118.55,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 52.2,
+      "startCourtM": [
+        10.21,
+        7.45
+      ],
+      "endCourtM": [
+        0.07,
+        1.81
+      ],
+      "normStartM": [
+        7.79,
+        1.55
+      ],
+      "normEndM": [
+        17.93,
+        7.19
+      ],
+      "notes": "block_phys(d_end=33,ry=0.28,hold=0,defl=0,stop=1,reb=0,ang=138)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1052.5,
+      "clipTimeSec": 119.5,
+      "endClipTimeSec": 119.8,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 14.4,
+      "startCourtM": [
+        2.88,
+        6.34
+      ],
+      "endCourtM": [
+        10.38,
+        0.8
+      ],
+      "normStartM": [
+        2.88,
+        6.34
+      ],
+      "normEndM": [
+        10.38,
+        0.8
+      ],
+      "notes": "viterbi_hit(elim=1057.2s,dt=4.5s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1064.07,
+      "clipTimeSec": 131.07,
+      "endClipTimeSec": 131.53,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 54.5,
+      "startCourtM": [
+        9.32,
+        6.76
+      ],
+      "endCourtM": [
+        17.27,
+        7.6
+      ],
+      "normStartM": [
+        9.32,
+        6.76
+      ],
+      "normEndM": [
+        17.27,
+        7.6
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1076.72,
+      "clipTimeSec": 143.72,
+      "endClipTimeSec": 144.02,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 38.4,
+      "startCourtM": [
+        7.91,
+        0.44
+      ],
+      "endCourtM": [
+        11.69,
+        3.44
+      ],
+      "normStartM": [
+        7.91,
+        0.44
+      ],
+      "normEndM": [
+        11.69,
+        3.44
+      ],
+      "notes": "viterbi_hit(elim=1081.2s,dt=4.2s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1085.52,
+      "clipTimeSec": 152.52,
+      "endClipTimeSec": 153.02,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 26.8,
+      "startCourtM": [
+        9.2,
+        0.41
+      ],
+      "endCourtM": [
+        17.48,
+        2.3
+      ],
+      "normStartM": [
+        9.2,
+        0.41
+      ],
+      "normEndM": [
+        17.48,
+        2.3
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s06-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1086.7,
+      "clipTimeSec": 153.7,
+      "endClipTimeSec": 154.05,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 10.3,
+      "startCourtM": [
+        16.89,
+        2.75
+      ],
+      "endCourtM": [
+        9.34,
+        6.15
+      ],
+      "normStartM": [
+        1.11,
+        6.25
+      ],
+      "normEndM": [
+        8.66,
+        2.85
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s07-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 7,
+      "half": 1,
+      "timeSec": 1143.37,
+      "clipTimeSec": 31.37,
+      "endClipTimeSec": 31.63,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N2",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 31.6,
+      "startCourtM": [
+        3.48,
+        6.21
+      ],
+      "endCourtM": [
+        17.26,
+        2.34
+      ],
+      "normStartM": [
+        3.48,
+        6.21
+      ],
+      "normEndM": [
+        17.26,
+        2.34
+      ],
+      "notes": "viterbi_hit(elim=1146.5s,dt=2.9s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s07-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 7,
+      "half": 1,
+      "timeSec": 1144.8,
+      "clipTimeSec": 32.8,
+      "endClipTimeSec": 33.48,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N5",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F6",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 58.6,
+      "startCourtM": [
+        14.01,
+        7.62
+      ],
+      "endCourtM": [
+        0.27,
+        9.4
+      ],
+      "normStartM": [
+        3.99,
+        1.38
+      ],
+      "normEndM": [
+        17.73,
+        -0.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s07-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 7,
+      "half": 1,
+      "timeSec": 1171.1,
+      "clipTimeSec": 59.1,
+      "endClipTimeSec": 59.53,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 11.5,
+      "startCourtM": [
+        2.94,
+        6.4
+      ],
+      "endCourtM": [
+        11.63,
+        0.6
+      ],
+      "normStartM": [
+        2.94,
+        6.4
+      ],
+      "normEndM": [
+        11.63,
+        0.6
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s07-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 7,
+      "half": 1,
+      "timeSec": 1223.25,
+      "clipTimeSec": 111.25,
+      "endClipTimeSec": 111.53,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 41.5,
+      "startCourtM": [
+        3.0,
+        9.29
+      ],
+      "endCourtM": [
+        17.1,
+        9.8
+      ],
+      "normStartM": [
+        3.0,
+        9.29
+      ],
+      "normEndM": [
+        17.1,
+        9.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1328.32,
+      "clipTimeSec": 29.32,
+      "endClipTimeSec": 29.52,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.5,
+      "startCourtM": [
+        2.89,
+        2.48
+      ],
+      "endCourtM": [
+        17.22,
+        0.34
+      ],
+      "normStartM": [
+        2.89,
+        2.48
+      ],
+      "normEndM": [
+        17.22,
+        0.34
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1329.73,
+      "clipTimeSec": 30.73,
+      "endClipTimeSec": 31.08,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 63.7,
+      "startCourtM": [
+        7.31,
+        9.79
+      ],
+      "endCourtM": [
+        17.66,
+        2.82
+      ],
+      "normStartM": [
+        7.31,
+        9.79
+      ],
+      "normEndM": [
+        17.66,
+        2.82
+      ],
+      "notes": "viterbi_hit(elim=1335.5s,dt=5.4s,dpx=12)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1329.75,
+      "clipTimeSec": 30.75,
+      "endClipTimeSec": 30.9,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.2,
+      "startCourtM": [
+        4.76,
+        5.01
+      ],
+      "endCourtM": [
+        16.76,
+        0.15
+      ],
+      "normStartM": [
+        4.76,
+        5.01
+      ],
+      "normEndM": [
+        16.76,
+        0.15
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1361.77,
+      "clipTimeSec": 62.77,
+      "endClipTimeSec": 63.17,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N4",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 53.2,
+      "startCourtM": [
+        3.42,
+        8.71
+      ],
+      "endCourtM": [
+        16.31,
+        8.56
+      ],
+      "normStartM": [
+        3.42,
+        8.71
+      ],
+      "normEndM": [
+        16.31,
+        8.56
+      ],
+      "notes": "block_phys(d_end=6,ry=0.51,hold=0,defl=0,stop=1,reb=0,ang=68)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1361.82,
+      "clipTimeSec": 62.82,
+      "endClipTimeSec": 62.95,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N5",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 34.8,
+      "startCourtM": [
+        16.63,
+        0.51
+      ],
+      "endCourtM": [
+        8.83,
+        4.04
+      ],
+      "normStartM": [
+        1.37,
+        8.49
+      ],
+      "normEndM": [
+        9.17,
+        4.96
+      ],
+      "notes": "viterbi_hit(elim=1373.5s,dt=11.5s,dpx=12)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1361.83,
+      "clipTimeSec": 62.83,
+      "endClipTimeSec": 63.18,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "PUE-N2",
+      "throwerPlayerId": null,
+      "targetName": "SWE-F2",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 48.7,
+      "startCourtM": [
+        16.97,
+        5.68
+      ],
+      "endCourtM": [
+        3.35,
+        8.75
+      ],
+      "normStartM": [
+        1.03,
+        3.32
+      ],
+      "normEndM": [
+        14.65,
+        0.25
+      ],
+      "notes": "viterbi_hit(elim=1374.5s,dt=12.3s,dpx=4)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1363.02,
+      "clipTimeSec": 64.02,
+      "endClipTimeSec": 64.27,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 64.4,
+      "startCourtM": [
+        8.81,
+        6.46
+      ],
+      "endCourtM": [
+        19.0,
+        1.89
+      ],
+      "normStartM": [
+        8.81,
+        6.46
+      ],
+      "normEndM": [
+        19.0,
+        1.89
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1376.15,
+      "clipTimeSec": 77.15,
+      "endClipTimeSec": 77.3,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.4,
+      "startCourtM": [
+        9.13,
+        3.31
+      ],
+      "endCourtM": [
+        17.54,
+        0.72
+      ],
+      "normStartM": [
+        9.13,
+        3.31
+      ],
+      "normEndM": [
+        17.54,
+        0.72
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1403.67,
+      "clipTimeSec": 104.67,
+      "endClipTimeSec": 105.08,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N5",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 52.2,
+      "startCourtM": [
+        8.98,
+        0.86
+      ],
+      "endCourtM": [
+        18.66,
+        1.64
+      ],
+      "normStartM": [
+        8.98,
+        0.86
+      ],
+      "normEndM": [
+        18.66,
+        1.64
+      ],
+      "notes": "viterbi_hit(elim=1404.5s,dt=0.4s,dpx=1)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s08-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 8,
+      "half": 1,
+      "timeSec": 1411.68,
+      "clipTimeSec": 112.68,
+      "endClipTimeSec": 113.05,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "PUE-N1",
+      "targetPlayerId": null,
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 74.6,
+      "startCourtM": [
+        9.2,
+        1.08
+      ],
+      "endCourtM": [
+        18.83,
+        2.76
+      ],
+      "normStartM": [
+        9.2,
+        1.08
+      ],
+      "normEndM": [
+        18.83,
+        2.76
+      ],
+      "notes": "set_end_hit(alive=1,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s09-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 1625.0,
+      "clipTimeSec": 26.0,
+      "endClipTimeSec": 26.18,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 52.0,
+      "startCourtM": [
+        3.37,
+        1.88
+      ],
+      "endCourtM": [
+        17.2,
+        1.32
+      ],
+      "normStartM": [
+        3.37,
+        1.88
+      ],
+      "normEndM": [
+        17.2,
+        1.32
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s09-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 1654.87,
+      "clipTimeSec": 55.87,
+      "endClipTimeSec": 56.07,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 21.0,
+      "startCourtM": [
+        9.13,
+        3.9
+      ],
+      "endCourtM": [
+        6.53,
+        1.84
+      ],
+      "normStartM": [
+        9.13,
+        3.9
+      ],
+      "normEndM": [
+        6.53,
+        1.84
+      ],
+      "notes": "viterbi_catch(t=1664.5s,dt=9.4s,d_end=161)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s09-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 1669.62,
+      "clipTimeSec": 70.62,
+      "endClipTimeSec": 70.93,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Killander",
+      "targetPlayerId": "swe-60-killander",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 48.8,
+      "startCourtM": [
+        9.19,
+        5.56
+      ],
+      "endCourtM": [
+        17.35,
+        3.81
+      ],
+      "normStartM": [
+        9.19,
+        5.56
+      ],
+      "normEndM": [
+        17.35,
+        3.81
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s09-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 1670.42,
+      "clipTimeSec": 71.42,
+      "endClipTimeSec": 71.57,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "SWE-N6",
+      "throwerPlayerId": null,
+      "targetName": "PUE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 57.0,
+      "startCourtM": [
+        12.53,
+        9.74
+      ],
+      "endCourtM": [
+        8.96,
+        5.29
+      ],
+      "normStartM": [
+        5.47,
+        -0.74
+      ],
+      "normEndM": [
+        9.04,
+        3.71
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1750.08,
+      "clipTimeSec": 35.08,
+      "endClipTimeSec": 35.33,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "Khan",
+      "throwerPlayerId": "swe-38-khan",
+      "targetName": "PUE-F2",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 27.8,
+      "startCourtM": [
+        16.59,
+        0.61
+      ],
+      "endCourtM": [
+        8.56,
+        4.13
+      ],
+      "normStartM": [
+        1.41,
+        8.39
+      ],
+      "normEndM": [
+        9.44,
+        4.87
+      ],
+      "notes": "block_phys(d_end=26,ry=0.41,hold=1,defl=0,stop=0,reb=1,ang=146)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1751.63,
+      "clipTimeSec": 36.63,
+      "endClipTimeSec": 36.93,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 69.8,
+      "startCourtM": [
+        9.19,
+        0.8
+      ],
+      "endCourtM": [
+        17.33,
+        2.49
+      ],
+      "normStartM": [
+        9.19,
+        0.8
+      ],
+      "normEndM": [
+        17.33,
+        2.49
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1777.82,
+      "clipTimeSec": 62.82,
+      "endClipTimeSec": 63.12,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "Lindskog",
+      "throwerPlayerId": "swe-94-lindskog",
+      "targetName": "PUE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 50.6,
+      "startCourtM": [
+        17.29,
+        3.29
+      ],
+      "endCourtM": [
+        8.92,
+        6.07
+      ],
+      "normStartM": [
+        0.71,
+        5.71
+      ],
+      "normEndM": [
+        9.08,
+        2.93
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1781.07,
+      "clipTimeSec": 66.07,
+      "endClipTimeSec": 66.28,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 38.4,
+      "startCourtM": [
+        5.08,
+        1.82
+      ],
+      "endCourtM": [
+        17.59,
+        2.4
+      ],
+      "normStartM": [
+        5.08,
+        1.82
+      ],
+      "normEndM": [
+        17.59,
+        2.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1792.82,
+      "clipTimeSec": 77.82,
+      "endClipTimeSec": 78.17,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 55.6,
+      "startCourtM": [
+        4.94,
+        7.57
+      ],
+      "endCourtM": [
+        17.49,
+        9.61
+      ],
+      "normStartM": [
+        4.94,
+        7.57
+      ],
+      "normEndM": [
+        17.49,
+        9.61
+      ],
+      "notes": "block_phys(d_end=1,ry=0.36,hold=7,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1830.02,
+      "clipTimeSec": 115.02,
+      "endClipTimeSec": 115.33,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 33.3,
+      "startCourtM": [
+        8.6,
+        2.4
+      ],
+      "endCourtM": [
+        17.33,
+        2.91
+      ],
+      "normStartM": [
+        8.6,
+        2.4
+      ],
+      "normEndM": [
+        17.33,
+        2.91
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1874.2,
+      "clipTimeSec": 159.2,
+      "endClipTimeSec": 159.4,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 17.6,
+      "startCourtM": [
+        7.22,
+        6.91
+      ],
+      "endCourtM": [
+        16.45,
+        1.89
+      ],
+      "normStartM": [
+        7.22,
+        6.91
+      ],
+      "normEndM": [
+        16.45,
+        1.89
+      ],
+      "notes": "block_phys(d_end=4,ry=0.82,hold=3,defl=1,stop=0,reb=1,ang=171)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1903.1,
+      "clipTimeSec": 188.1,
+      "endClipTimeSec": 188.57,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 42.1,
+      "startCourtM": [
+        5.15,
+        3.36
+      ],
+      "endCourtM": [
+        17.22,
+        2.36
+      ],
+      "normStartM": [
+        5.15,
+        3.36
+      ],
+      "normEndM": [
+        17.22,
+        2.36
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1915.27,
+      "clipTimeSec": 200.27,
+      "endClipTimeSec": 200.73,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.0,
+      "startCourtM": [
+        1.7,
+        3.22
+      ],
+      "endCourtM": [
+        16.99,
+        1.28
+      ],
+      "normStartM": [
+        1.7,
+        3.22
+      ],
+      "normEndM": [
+        16.99,
+        1.28
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1932.23,
+      "clipTimeSec": 217.23,
+      "endClipTimeSec": 217.77,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 56.7,
+      "startCourtM": [
+        9.17,
+        1.51
+      ],
+      "endCourtM": [
+        17.41,
+        1.44
+      ],
+      "normStartM": [
+        9.17,
+        1.51
+      ],
+      "normEndM": [
+        17.41,
+        1.44
+      ],
+      "notes": "fullteam_catch(elim=1940.5s,dt=7.7s,d_end=42)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s10-e11",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 1942.92,
+      "clipTimeSec": 227.92,
+      "endClipTimeSec": 228.15,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.8,
+      "startCourtM": [
+        7.41,
+        0.82
+      ],
+      "endCourtM": [
+        17.24,
+        1.87
+      ],
+      "normStartM": [
+        7.41,
+        0.82
+      ],
+      "normEndM": [
+        17.24,
+        1.87
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 1987.57,
+      "clipTimeSec": 9.57,
+      "endClipTimeSec": 10.0,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Killander",
+      "targetPlayerId": "swe-60-killander",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 36.0,
+      "startCourtM": [
+        7.76,
+        7.73
+      ],
+      "endCourtM": [
+        17.78,
+        7.08
+      ],
+      "normStartM": [
+        7.76,
+        7.73
+      ],
+      "normEndM": [
+        17.78,
+        7.08
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2076.03,
+      "clipTimeSec": 98.03,
+      "endClipTimeSec": 98.32,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.8,
+      "startCourtM": [
+        9.26,
+        0.98
+      ],
+      "endCourtM": [
+        16.59,
+        1.17
+      ],
+      "normStartM": [
+        9.26,
+        0.98
+      ],
+      "normEndM": [
+        16.59,
+        1.17
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2119.52,
+      "clipTimeSec": 141.52,
+      "endClipTimeSec": 141.72,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 16.3,
+      "startCourtM": [
+        8.63,
+        4.2
+      ],
+      "endCourtM": [
+        16.52,
+        1.92
+      ],
+      "normStartM": [
+        8.63,
+        4.2
+      ],
+      "normEndM": [
+        16.52,
+        1.92
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2119.55,
+      "clipTimeSec": 141.55,
+      "endClipTimeSec": 141.77,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.2,
+      "startCourtM": [
+        7.09,
+        1.41
+      ],
+      "endCourtM": [
+        16.51,
+        2.33
+      ],
+      "normStartM": [
+        7.09,
+        1.41
+      ],
+      "normEndM": [
+        16.51,
+        2.33
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2189.37,
+      "clipTimeSec": 211.37,
+      "endClipTimeSec": 211.6,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 27.0,
+      "startCourtM": [
+        4.04,
+        2.19
+      ],
+      "endCourtM": [
+        17.3,
+        0.5
+      ],
+      "normStartM": [
+        4.04,
+        2.19
+      ],
+      "normEndM": [
+        17.3,
+        0.5
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2211.35,
+      "clipTimeSec": 233.35,
+      "endClipTimeSec": 233.75,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 59.6,
+      "startCourtM": [
+        6.46,
+        3.27
+      ],
+      "endCourtM": [
+        15.7,
+        9.18
+      ],
+      "normStartM": [
+        6.46,
+        3.27
+      ],
+      "normEndM": [
+        15.7,
+        9.18
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2217.23,
+      "clipTimeSec": 239.23,
+      "endClipTimeSec": 239.8,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 20.3,
+      "startCourtM": [
+        7.26,
+        1.5
+      ],
+      "endCourtM": [
+        14.65,
+        0.67
+      ],
+      "normStartM": [
+        7.26,
+        1.5
+      ],
+      "normEndM": [
+        14.65,
+        0.67
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s11-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 2233.13,
+      "clipTimeSec": 255.13,
+      "endClipTimeSec": 255.33,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 20.9,
+      "startCourtM": [
+        9.24,
+        0.46
+      ],
+      "endCourtM": [
+        15.92,
+        1.32
+      ],
+      "normStartM": [
+        9.24,
+        0.46
+      ],
+      "normEndM": [
+        15.92,
+        1.32
+      ],
+      "notes": "fullteam_catch(elim=2239.5s,dt=6.2s,d_end=36)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2357.92,
+      "clipTimeSec": 39.92,
+      "endClipTimeSec": 40.15,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 12.2,
+      "startCourtM": [
+        7.2,
+        0.21
+      ],
+      "endCourtM": [
+        15.1,
+        -0.4
+      ],
+      "normStartM": [
+        7.2,
+        0.21
+      ],
+      "normEndM": [
+        15.1,
+        -0.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2392.88,
+      "clipTimeSec": 74.88,
+      "endClipTimeSec": 75.25,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "Lindskog",
+      "throwerPlayerId": "swe-94-lindskog",
+      "targetName": "PUE-F3",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 31.6,
+      "startCourtM": [
+        11.7,
+        4.25
+      ],
+      "endCourtM": [
+        7.2,
+        0.21
+      ],
+      "normStartM": [
+        6.3,
+        4.75
+      ],
+      "normEndM": [
+        10.8,
+        8.79
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2394.25,
+      "clipTimeSec": 76.25,
+      "endClipTimeSec": 76.67,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.9,
+      "startCourtM": [
+        6.61,
+        6.96
+      ],
+      "endCourtM": [
+        15.18,
+        0.76
+      ],
+      "normStartM": [
+        6.61,
+        6.96
+      ],
+      "normEndM": [
+        15.18,
+        0.76
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2395.22,
+      "clipTimeSec": 77.22,
+      "endClipTimeSec": 77.58,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F6",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 11.6,
+      "startCourtM": [
+        6.67,
+        6.92
+      ],
+      "endCourtM": [
+        16.19,
+        1.07
+      ],
+      "normStartM": [
+        6.67,
+        6.92
+      ],
+      "normEndM": [
+        16.19,
+        1.07
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2395.77,
+      "clipTimeSec": 77.77,
+      "endClipTimeSec": 78.1,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Lindskog",
+      "targetPlayerId": "swe-94-lindskog",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 40.4,
+      "startCourtM": [
+        1.66,
+        2.36
+      ],
+      "endCourtM": [
+        16.7,
+        5.35
+      ],
+      "normStartM": [
+        1.66,
+        2.36
+      ],
+      "normEndM": [
+        16.7,
+        5.35
+      ],
+      "notes": "block_phys(d_end=12,ry=0.34,hold=6,defl=0,stop=0,reb=1,ang=20)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2414.37,
+      "clipTimeSec": 96.37,
+      "endClipTimeSec": 96.88,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-N5",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 49.3,
+      "startCourtM": [
+        8.98,
+        3.06
+      ],
+      "endCourtM": [
+        17.77,
+        6.17
+      ],
+      "normStartM": [
+        8.98,
+        3.06
+      ],
+      "normEndM": [
+        17.77,
+        6.17
+      ],
+      "notes": "block_phys(d_end=8,ry=0.67,hold=1,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2415.8,
+      "clipTimeSec": 97.8,
+      "endClipTimeSec": 98.4,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.4,
+      "startCourtM": [
+        7.25,
+        0.43
+      ],
+      "endCourtM": [
+        17.26,
+        2.11
+      ],
+      "normStartM": [
+        7.25,
+        0.43
+      ],
+      "normEndM": [
+        17.26,
+        2.11
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2440.12,
+      "clipTimeSec": 122.12,
+      "endClipTimeSec": 122.37,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 38.8,
+      "startCourtM": [
+        7.2,
+        0.21
+      ],
+      "endCourtM": [
+        17.1,
+        1.14
+      ],
+      "normStartM": [
+        7.2,
+        0.21
+      ],
+      "normEndM": [
+        17.1,
+        1.14
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2441.35,
+      "clipTimeSec": 123.35,
+      "endClipTimeSec": 123.73,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Killander",
+      "targetPlayerId": "swe-60-killander",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 54.7,
+      "startCourtM": [
+        7.11,
+        6.91
+      ],
+      "endCourtM": [
+        17.62,
+        2.97
+      ],
+      "normStartM": [
+        7.11,
+        6.91
+      ],
+      "normEndM": [
+        17.62,
+        2.97
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2452.63,
+      "clipTimeSec": 134.63,
+      "endClipTimeSec": 134.85,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "Modin",
+      "throwerPlayerId": "swe-12-modin",
+      "targetName": "PUE-F3",
+      "targetPlayerId": null,
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 37.4,
+      "startCourtM": [
+        11.82,
+        2.1
+      ],
+      "endCourtM": [
+        7.2,
+        0.21
+      ],
+      "normStartM": [
+        6.18,
+        6.9
+      ],
+      "normEndM": [
+        10.8,
+        8.79
+      ],
+      "notes": "block_phys(d_end=10,ry=0.37,hold=7,defl=0,stop=1,reb=0,ang=90)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e11",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2457.17,
+      "clipTimeSec": 139.17,
+      "endClipTimeSec": 139.57,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.5,
+      "startCourtM": [
+        7.2,
+        0.21
+      ],
+      "endCourtM": [
+        16.32,
+        3.67
+      ],
+      "normStartM": [
+        7.2,
+        0.21
+      ],
+      "normEndM": [
+        16.32,
+        3.67
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s12-e12",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 12,
+      "half": 2,
+      "timeSec": 2474.67,
+      "clipTimeSec": 156.67,
+      "endClipTimeSec": 156.97,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.4,
+      "startCourtM": [
+        7.2,
+        0.21
+      ],
+      "endCourtM": [
+        17.26,
+        0.64
+      ],
+      "normStartM": [
+        7.2,
+        0.21
+      ],
+      "normEndM": [
+        17.26,
+        0.64
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s13-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 13,
+      "half": 2,
+      "timeSec": 2625.07,
+      "clipTimeSec": 117.07,
+      "endClipTimeSec": 117.33,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Killander",
+      "targetPlayerId": "swe-60-killander",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 57.0,
+      "startCourtM": [
+        7.34,
+        6.39
+      ],
+      "endCourtM": [
+        16.26,
+        9.3
+      ],
+      "normStartM": [
+        7.34,
+        6.39
+      ],
+      "normEndM": [
+        16.26,
+        9.3
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s13-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 13,
+      "half": 2,
+      "timeSec": 2672.57,
+      "clipTimeSec": 164.57,
+      "endClipTimeSec": 165.07,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 35.4,
+      "startCourtM": [
+        9.26,
+        1.33
+      ],
+      "endCourtM": [
+        16.79,
+        1.81
+      ],
+      "normStartM": [
+        9.26,
+        1.33
+      ],
+      "normEndM": [
+        16.79,
+        1.81
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s13-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 13,
+      "half": 2,
+      "timeSec": 2700.85,
+      "clipTimeSec": 192.85,
+      "endClipTimeSec": 193.27,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 53.0,
+      "startCourtM": [
+        5.86,
+        5.68
+      ],
+      "endCourtM": [
+        16.58,
+        5.3
+      ],
+      "normStartM": [
+        5.86,
+        5.68
+      ],
+      "normEndM": [
+        16.58,
+        5.3
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2761.53,
+      "clipTimeSec": 17.53,
+      "endClipTimeSec": 17.85,
+      "teamId": "sweden",
+      "defTeamId": "puerto-rico",
+      "isNearThrow": true,
+      "throwerName": "Modin",
+      "throwerPlayerId": "swe-12-modin",
+      "targetName": "PUE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 60.9,
+      "startCourtM": [
+        17.12,
+        2.18
+      ],
+      "endCourtM": [
+        7.26,
+        5.09
+      ],
+      "normStartM": [
+        0.88,
+        6.82
+      ],
+      "normEndM": [
+        10.74,
+        3.91
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2881.43,
+      "clipTimeSec": 137.43,
+      "endClipTimeSec": 137.7,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 60.4,
+      "startCourtM": [
+        7.59,
+        6.18
+      ],
+      "endCourtM": [
+        18.03,
+        8.22
+      ],
+      "normStartM": [
+        7.59,
+        6.18
+      ],
+      "normEndM": [
+        18.03,
+        8.22
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2905.63,
+      "clipTimeSec": 161.63,
+      "endClipTimeSec": 162.13,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F5",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.1,
+      "startCourtM": [
+        7.05,
+        1.56
+      ],
+      "endCourtM": [
+        14.36,
+        1.78
+      ],
+      "normStartM": [
+        7.05,
+        1.56
+      ],
+      "normEndM": [
+        14.36,
+        1.78
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2920.82,
+      "clipTimeSec": 176.82,
+      "endClipTimeSec": 177.07,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 43.8,
+      "startCourtM": [
+        9.35,
+        0.33
+      ],
+      "endCourtM": [
+        17.19,
+        0.7
+      ],
+      "normStartM": [
+        9.35,
+        0.33
+      ],
+      "normEndM": [
+        17.19,
+        0.7
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2927.9,
+      "clipTimeSec": 183.9,
+      "endClipTimeSec": 184.13,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 42.2,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        14.16,
+        1.44
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        14.16,
+        1.44
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2928.18,
+      "clipTimeSec": 184.18,
+      "endClipTimeSec": 184.45,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 20.1,
+      "startCourtM": [
+        7.62,
+        2.92
+      ],
+      "endCourtM": [
+        14.33,
+        1.17
+      ],
+      "normStartM": [
+        7.62,
+        2.92
+      ],
+      "normEndM": [
+        14.33,
+        1.17
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2931.53,
+      "clipTimeSec": 187.53,
+      "endClipTimeSec": 187.78,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 8.2,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        14.69,
+        0.92
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        14.69,
+        0.92
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e08",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2946.57,
+      "clipTimeSec": 202.57,
+      "endClipTimeSec": 202.97,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 13.7,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        15.76,
+        0.52
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        15.76,
+        0.52
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e09",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2954.03,
+      "clipTimeSec": 210.03,
+      "endClipTimeSec": 210.28,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.0,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        13.56,
+        0.85
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        13.56,
+        0.85
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e10",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2963.63,
+      "clipTimeSec": 219.63,
+      "endClipTimeSec": 219.85,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.5,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        14.16,
+        1.7
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        14.16,
+        1.7
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e11",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2963.88,
+      "clipTimeSec": 219.88,
+      "endClipTimeSec": 220.1,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F6",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 16.9,
+      "startCourtM": [
+        7.13,
+        6.07
+      ],
+      "endCourtM": [
+        14.75,
+        3.04
+      ],
+      "normStartM": [
+        7.13,
+        6.07
+      ],
+      "normEndM": [
+        14.75,
+        3.04
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e12",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2968.73,
+      "clipTimeSec": 224.73,
+      "endClipTimeSec": 225.13,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.8,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        14.68,
+        2.28
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        14.68,
+        2.28
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e13",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2986.07,
+      "clipTimeSec": 242.07,
+      "endClipTimeSec": 242.37,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 16.0,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        13.65,
+        0.63
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        13.65,
+        0.63
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s14-e14",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 14,
+      "half": 2,
+      "timeSec": 2996.87,
+      "clipTimeSec": 252.87,
+      "endClipTimeSec": 253.47,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F3",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.6,
+      "startCourtM": [
+        5.17,
+        -0.74
+      ],
+      "endCourtM": [
+        17.0,
+        1.55
+      ],
+      "normStartM": [
+        5.17,
+        -0.74
+      ],
+      "normEndM": [
+        17.0,
+        1.55
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e01",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3059.02,
+      "clipTimeSec": 21.02,
+      "endClipTimeSec": 21.37,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "Modin",
+      "targetPlayerId": "swe-12-modin",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.7,
+      "startCourtM": [
+        9.34,
+        3.11
+      ],
+      "endCourtM": [
+        16.41,
+        2.35
+      ],
+      "normStartM": [
+        9.34,
+        3.11
+      ],
+      "normEndM": [
+        16.41,
+        2.35
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e02",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3098.62,
+      "clipTimeSec": 60.62,
+      "endClipTimeSec": 60.88,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F2",
+      "throwerPlayerId": null,
+      "targetName": "SWE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.9,
+      "startCourtM": [
+        9.25,
+        0.04
+      ],
+      "endCourtM": [
+        17.05,
+        1.04
+      ],
+      "normStartM": [
+        9.25,
+        0.04
+      ],
+      "normEndM": [
+        17.05,
+        1.04
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e03",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3102.9,
+      "clipTimeSec": 64.9,
+      "endClipTimeSec": 65.12,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "SWE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 50.6,
+      "startCourtM": [
+        7.92,
+        6.5
+      ],
+      "endCourtM": [
+        15.44,
+        7.61
+      ],
+      "normStartM": [
+        7.92,
+        6.5
+      ],
+      "normEndM": [
+        15.44,
+        7.61
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e04",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3149.38,
+      "clipTimeSec": 111.38,
+      "endClipTimeSec": 111.93,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F4",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.3,
+      "startCourtM": [
+        7.25,
+        2.63
+      ],
+      "endCourtM": [
+        16.24,
+        1.85
+      ],
+      "normStartM": [
+        7.25,
+        2.63
+      ],
+      "normEndM": [
+        16.24,
+        1.85
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e05",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3152.38,
+      "clipTimeSec": 114.38,
+      "endClipTimeSec": 114.82,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 27.7,
+      "startCourtM": [
+        7.7,
+        6.06
+      ],
+      "endCourtM": [
+        17.76,
+        8.19
+      ],
+      "normStartM": [
+        7.7,
+        6.06
+      ],
+      "normEndM": [
+        17.76,
+        8.19
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e06",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3153.63,
+      "clipTimeSec": 115.63,
+      "endClipTimeSec": 115.9,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F1",
+      "throwerPlayerId": null,
+      "targetName": "SWE-N2",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 57.6,
+      "startCourtM": [
+        7.77,
+        6.0
+      ],
+      "endCourtM": [
+        16.6,
+        8.14
+      ],
+      "normStartM": [
+        7.77,
+        6.0
+      ],
+      "normEndM": [
+        16.6,
+        8.14
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-men-pur-s15-e07",
+      "matchId": "wc2026-foam-men-pur",
+      "setNum": 15,
+      "half": 2,
+      "timeSec": 3212.8,
+      "clipTimeSec": 174.8,
+      "endClipTimeSec": 175.57,
+      "teamId": "puerto-rico",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "PUE-F6",
+      "throwerPlayerId": null,
+      "targetName": "Sj\u00f6berg",
+      "targetPlayerId": "swe-78-sjoberg",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.3,
+      "startCourtM": [
+        9.27,
+        1.83
+      ],
+      "endCourtM": [
+        16.92,
+        0.96
+      ],
+      "normStartM": [
+        9.27,
+        1.83
+      ],
+      "normEndM": [
+        16.92,
+        0.96
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    }
+  ]
 }

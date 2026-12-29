@@ -36,6 +36,7 @@ SQLITE_PATH = V2_DIR / "outputs" / "canonical" / "wc2026_sweden.sqlite"
 
 PUBLISHED_MATCH_IDS = (
     "wc2026-swe-eng",
+    "wc2026-foam-men-pur",
     "wc2026-foam-women-eng",
     "wc2026-foam-mixed-hkg",
     "wc2026-foam-mixed-tpe",
