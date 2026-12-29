@@ -57,6 +57,18 @@ function formatStampId() {
   return `${stamp}_${rnd}`;
 }
 
+function sanitizeSessionId(raw) {
+  const s = String(raw || "").trim();
+  return /^[0-9]{8}_[0-9]{6}_[a-f0-9]{6}$/.test(s) ? s : null;
+}
+
+function extractSetNum(key, fallbackSetNum) {
+  const m = /(?:^|-)s(\d{1,2})(?:-|$)/i.exec(String(key || ""));
+  if (m) return Number(m[1]);
+  const n = Number(fallbackSetNum);
+  return Number.isFinite(n) && n > 0 ? Math.trunc(n) : null;
+}
+
 function formatMmSsTag(sec) {
   const s = Math.max(0, Number(sec) || 0);
   const m = Math.floor(s / 60);
@@ -64,12 +76,12 @@ function formatMmSsTag(sec) {
   return `${String(m).padStart(2, "0")}-${String(r).padStart(2, "0")}`;
 }
 
-// Lightweight in-memory IP rate limit: 30 POSTs / hour / IP
+// Lightweight in-memory IP rate limit: 300 POSTs / hour / IP (supports background auto-upload)
 const postBuckets = new Map();
 function checkRateLimit(ip) {
   const now = Date.now();
   const windowMs = 60 * 60 * 1000;
-  const maxReqs = 30;
+  const maxReqs = 300;
   const list = (postBuckets.get(ip) || []).filter((ts) => now - ts < windowMs);
   if (list.length >= maxReqs) {
     postBuckets.set(ip, list);
@@ -78,6 +90,139 @@ function checkRateLimit(ip) {
   list.push(now);
   postBuckets.set(ip, list);
   return true;
+}
+
+let annotationCountsCache = { ts: 0, data: null };
+const ANNOTATION_COUNTS_TTL_MS = 60 * 1000;
+
+function invalidateAnnotationCountsCache() {
+  annotationCountsCache = { ts: 0, data: null };
+}
+
+function emptyBucket() {
+  return { total: 0, clips: 0, markers: 0, lineups: 0, responses: 0, flags: 0 };
+}
+
+function addCount(matchRec, setNum, field, delta = 1) {
+  if (!delta) return;
+  matchRec[field] += delta;
+  matchRec.total += delta;
+  if (setNum !== null && setNum > 0) {
+    const key = String(setNum);
+    if (!matchRec.bySet[key]) matchRec.bySet[key] = emptyBucket();
+    matchRec.bySet[key][field] += delta;
+    matchRec.bySet[key].total += delta;
+  }
+}
+
+function accumulateSubmissionCounts(byMatch, sub) {
+  const matchId = sanitizeMatchId(sub?.matchId);
+  if (!matchId) return;
+  if (!byMatch[matchId]) {
+    byMatch[matchId] = { ...emptyBucket(), submissions: 0, bySet: {} };
+  }
+  const mRec = byMatch[matchId];
+  mRec.submissions += 1;
+  const fallbackSet = sub.setNum ?? null;
+
+  if (Array.isArray(sub.clipFiles)) {
+    for (const c of sub.clipFiles) {
+      const sn = extractSetNum(c?.queueItemId || c?.eventId || "", c?.setNum ?? fallbackSet);
+      addCount(mRec, sn, "clips", 1);
+    }
+  }
+
+  if (Array.isArray(sub.markers)) {
+    for (const mk of sub.markers) {
+      const sn = extractSetNum(mk?.queueItemId || mk?.eventId || "", mk?.setNum ?? fallbackSet);
+      addCount(mRec, sn, "markers", 1);
+    }
+  }
+
+  const countedLineupKeys = new Set();
+  if (sub.lineupSelections && typeof sub.lineupSelections === "object") {
+    for (const [k, val] of Object.entries(sub.lineupSelections)) {
+      if (val && typeof val === "object" && Object.values(val).some((v) => String(v || "").trim())) {
+        countedLineupKeys.add(k);
+        addCount(mRec, extractSetNum(k, fallbackSet), "lineups", 1);
+      }
+    }
+  }
+
+  if (sub.queueResponses && typeof sub.queueResponses === "object") {
+    for (const [k, val] of Object.entries(sub.queueResponses)) {
+      if (countedLineupKeys.has(k)) continue;
+      if (
+        val &&
+        typeof val === "object" &&
+        (val.status === "done" || val.action || String(val.note || "").trim())
+      ) {
+        addCount(mRec, extractSetNum(k, fallbackSet), "responses", 1);
+      }
+    }
+  }
+
+  if (sub.eventFeedback && typeof sub.eventFeedback === "object") {
+    const sn = extractSetNum(sub.eventFeedback.eventId || "", fallbackSet);
+    addCount(mRec, sn, "flags", 1);
+  }
+}
+
+async function computeAnnotationCounts() {
+  const now = Date.now();
+  if (annotationCountsCache.data && now - annotationCountsCache.ts < ANNOTATION_COUNTS_TTL_MS) {
+    return annotationCountsCache.data;
+  }
+
+  const byMatch = {};
+  if (bucket) {
+    const [files] = await bucket.getFiles({ prefix: "submissions/", maxResults: 2000 });
+    const jsonFiles = files.filter((f) => f.name.endsWith("/submission.json"));
+    const batchSize = 20;
+    for (let i = 0; i < jsonFiles.length; i += batchSize) {
+      const batch = jsonFiles.slice(i, i + batchSize);
+      const docs = await Promise.all(
+        batch.map(async (f) => {
+          try {
+            const [buf] = await f.download();
+            return JSON.parse(buf.toString("utf-8"));
+          } catch {
+            return null;
+          }
+        }),
+      );
+      for (const doc of docs) {
+        if (doc) accumulateSubmissionCounts(byMatch, doc);
+      }
+    }
+  } else if (fs.existsSync(LOCAL_ROOT)) {
+    const matchDirs = (await fsp.readdir(LOCAL_ROOT, { withFileTypes: true }))
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name);
+    for (const md of matchDirs) {
+      const dirPath = path.join(LOCAL_ROOT, md);
+      const subs = await fsp.readdir(dirPath, { withFileTypes: true });
+      for (const sd of subs) {
+        if (!sd.isDirectory()) continue;
+        const sp = path.join(dirPath, sd.name, "submission.json");
+        if (!fs.existsSync(sp)) continue;
+        try {
+          const doc = JSON.parse(await fsp.readFile(sp, "utf-8"));
+          accumulateSubmissionCounts(byMatch, doc);
+        } catch {
+          // skip unreadable record
+        }
+      }
+    }
+  }
+
+  const result = {
+    ok: true,
+    generatedAt: new Date().toISOString(),
+    byMatch,
+  };
+  annotationCountsCache = { ts: now, data: result };
+  return result;
 }
 
 const upload = multer({
@@ -106,6 +251,16 @@ app.get("/api/health", (_req, res) => {
     mode: bucket ? "gcs" : "local",
     pinRequired: Boolean(TEAM_FEEDBACK_PIN),
   });
+});
+
+app.get("/api/annotation-counts", async (_req, res) => {
+  try {
+    const data = await computeAnnotationCounts();
+    res.json(data);
+  } catch (err) {
+    console.error("GET /api/annotation-counts error:", err);
+    res.status(500).json({ error: "Failed to compute annotation counts" });
+  }
 });
 
 function toSummary(sub) {
@@ -253,26 +408,68 @@ app.post(
         return;
       }
 
-      const submissionId = formatStampId();
+      const requestedSessionId = sanitizeSessionId(payload.sessionId);
+      const submissionId = requestedSessionId || formatStampId();
       const savedAt = new Date().toISOString();
-      const authorName = sanitizeAuthor(payload.authorName);
+      const incomingAuthor = sanitizeAuthor(payload.authorName);
       const clipsMeta = Array.isArray(payload.clipsMeta) ? payload.clipsMeta : [];
-      const savedClips = [];
 
       const gcsPrefix = `submissions/${matchId}/${submissionId}`;
       const localDir = path.join(LOCAL_ROOT, matchId, submissionId);
+
+      // Load existing session submission when auto-uploading incrementally into the same session
+      let existing = null;
+      if (requestedSessionId) {
+        try {
+          if (bucket) {
+            const subFile = bucket.file(`${gcsPrefix}/submission.json`);
+            const [exists] = await subFile.exists();
+            if (exists) {
+              const [buf] = await subFile.download();
+              existing = JSON.parse(buf.toString("utf-8"));
+            }
+          } else {
+            const sp = path.join(localDir, "submission.json");
+            if (fs.existsSync(sp)) {
+              existing = JSON.parse(await fsp.readFile(sp, "utf-8"));
+            }
+          }
+        } catch {
+          existing = null;
+        }
+      }
+
+      const existingClips = Array.isArray(existing?.clipFiles) ? existing.clipFiles : [];
+      const clipNoteUpdates =
+        payload.clipNoteUpdates && typeof payload.clipNoteUpdates === "object"
+          ? payload.clipNoteUpdates
+          : {};
+      const mergedClips = existingClips.map((c) => {
+        if (c?.clientClipId && Object.prototype.hasOwnProperty.call(clipNoteUpdates, c.clientClipId)) {
+          return { ...c, note: String(clipNoteUpdates[c.clientClipId] || "").slice(0, 500) };
+        }
+        return c;
+      });
+      const existingClipIds = new Set(mergedClips.map((c) => c?.clientClipId).filter(Boolean));
+
       if (!bucket && files.length > 0) {
         await fsp.mkdir(path.join(localDir, "clips"), { recursive: true });
       } else if (!bucket) {
         await fsp.mkdir(localDir, { recursive: true });
       }
 
+      let addedClipCount = 0;
       for (let i = 0; i < files.length; i += 1) {
         const f = files[i];
         const meta = clipsMeta[i] || {};
+        const clientClipId = meta.clientClipId ? String(meta.clientClipId).slice(0, 64) : null;
+        if (clientClipId && existingClipIds.has(clientClipId)) {
+          continue;
+        }
+        const clipNum = mergedClips.length + 1;
         const ext = mimeToExt(f.mimetype, f.originalname);
         const mmssTag = formatMmSsTag(meta.clipTimeSec ?? meta.matchTimeSec ?? 0);
-        const relPath = `clips/${String(i + 1).padStart(3, "0")}_${mmssTag}.${ext}`;
+        const relPath = `clips/${String(clipNum).padStart(3, "0")}_${mmssTag}.${ext}`;
 
         if (bucket) {
           await bucket.file(`${gcsPrefix}/${relPath}`).save(f.buffer, {
@@ -283,8 +480,10 @@ app.post(
           await fsp.writeFile(path.join(localDir, relPath), f.buffer);
         }
 
-        savedClips.push({
-          clientClipId: meta.clientClipId ? String(meta.clientClipId).slice(0, 64) : null,
+        if (clientClipId) existingClipIds.add(clientClipId);
+        addedClipCount += 1;
+        mergedClips.push({
+          clientClipId,
           file: relPath,
           mimeType: f.mimetype || "audio/webm",
           sizeBytes: f.size,
@@ -298,21 +497,66 @@ app.post(
         });
       }
 
+      // Merge markers by clientClipId so retries/note updates stay idempotent
+      const existingMarkers = Array.isArray(existing?.markers) ? existing.markers : [];
+      const incomingMarkers = Array.isArray(payload.markers) ? payload.markers : [];
+      const markerMap = new Map();
+      const unnamedMarkers = [];
+      for (const mk of [...existingMarkers, ...incomingMarkers]) {
+        if (!mk || typeof mk !== "object") continue;
+        if (mk.clientClipId) {
+          const noteOverride = Object.prototype.hasOwnProperty.call(clipNoteUpdates, mk.clientClipId)
+            ? String(clipNoteUpdates[mk.clientClipId] || "").slice(0, 500)
+            : mk.note;
+          markerMap.set(mk.clientClipId, { ...mk, note: noteOverride });
+        } else {
+          unnamedMarkers.push(mk);
+        }
+      }
+      const mergedMarkers = [...markerMap.values(), ...unnamedMarkers].slice(0, 200);
+
+      const authorName =
+        incomingAuthor !== "Anonymous" || !existing?.authorName
+          ? incomingAuthor
+          : existing.authorName;
+
+      const mergedLineups = {
+        ...(existing?.lineupSelections && typeof existing.lineupSelections === "object"
+          ? existing.lineupSelections
+          : {}),
+        ...(payload.lineupSelections && typeof payload.lineupSelections === "object"
+          ? payload.lineupSelections
+          : {}),
+      };
+      const mergedResponses = {
+        ...(existing?.queueResponses && typeof existing.queueResponses === "object"
+          ? existing.queueResponses
+          : {}),
+        ...(payload.queueResponses && typeof payload.queueResponses === "object"
+          ? payload.queueResponses
+          : {}),
+      };
+      const mergedNote =
+        typeof payload.note === "string"
+          ? payload.note.slice(0, 4000)
+          : String(existing?.note || "").slice(0, 4000);
+
       const record = {
         schema: "dodgeball-stats-submission",
         version: 1,
         submissionId,
+        createdAt: existing?.createdAt || existing?.savedAt || savedAt,
         savedAt,
         matchId,
-        setNum: payload.setNum ?? null,
+        setNum: payload.setNum ?? existing?.setNum ?? null,
         authorName,
-        source: String(payload.source || "annotate").slice(0, 40),
-        note: String(payload.note || "").slice(0, 4000),
-        eventFeedback: payload.eventFeedback || null,
-        lineupSelections: payload.lineupSelections || {},
-        queueResponses: payload.queueResponses || {},
-        markers: Array.isArray(payload.markers) ? payload.markers.slice(0, 200) : [],
-        clipFiles: savedClips,
+        source: String(payload.source || existing?.source || "annotate").slice(0, 40),
+        note: mergedNote,
+        eventFeedback: payload.eventFeedback || existing?.eventFeedback || null,
+        lineupSelections: mergedLineups,
+        queueResponses: mergedResponses,
+        markers: mergedMarkers,
+        clipFiles: mergedClips,
       };
 
       const jsonBuf = Buffer.from(JSON.stringify(record, null, 2) + "\n", "utf-8");
@@ -325,11 +569,14 @@ app.post(
         await fsp.writeFile(path.join(localDir, "submission.json"), jsonBuf);
       }
 
-      res.status(201).json({
+      invalidateAnnotationCountsCache();
+
+      res.status(existing ? 200 : 201).json({
         ok: true,
         submissionId,
         matchId,
-        clipCount: savedClips.length,
+        clipCount: addedClipCount,
+        totalClipCount: mergedClips.length,
         savedAt,
       });
     } catch (err) {

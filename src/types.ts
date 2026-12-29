@@ -315,3 +315,23 @@ export interface SubmissionSummary {
   responseCount: number;
   notePreview: string;
 }
+
+export interface AnnotationCountBucket {
+  total: number;
+  clips: number;
+  markers: number;
+  lineups: number;
+  responses: number;
+  flags: number;
+}
+
+export interface MatchAnnotationCounts extends AnnotationCountBucket {
+  submissions: number;
+  bySet: Record<string, AnnotationCountBucket>;
+}
+
+export interface AnnotationCountsResponse {
+  ok: boolean;
+  generatedAt: string;
+  byMatch: Record<string, MatchAnnotationCounts>;
+}

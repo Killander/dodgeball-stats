@@ -1,6 +1,12 @@
-import type { SubmissionSummary, VoiceClipDraft } from "../types";
+import type {
+  AnnotationCountsResponse,
+  MatchAnnotationCounts,
+  SubmissionSummary,
+  VoiceClipDraft,
+} from "../types";
 
 export interface SubmitPayloadInput {
+  sessionId?: string | null;
   matchId: string;
   setNum: number | null;
   authorName: string;
@@ -16,6 +22,7 @@ export interface SubmitPayloadInput {
   } | null;
   lineupSelections?: Record<string, Record<string, string>>;
   queueResponses?: Record<string, { status: string; action?: string; note?: string; updatedAt: string }>;
+  clipNoteUpdates?: Record<string, string>;
   clips?: VoiceClipDraft[];
 }
 
@@ -24,6 +31,7 @@ export interface SubmitResponse {
   submissionId: string;
   matchId: string;
   clipCount: number;
+  totalClipCount?: number;
   savedAt: string;
 }
 
@@ -72,14 +80,16 @@ export async function submitFeedback(input: SubmitPayloadInput): Promise<SubmitR
   }));
 
   const payload = {
+    sessionId: input.sessionId || null,
     matchId: input.matchId,
     setNum: input.setNum,
     authorName: input.authorName.trim() || "Anonymous",
     source: input.source,
-    note: input.note || "",
+    note: input.note,
     eventFeedback: input.eventFeedback || null,
     lineupSelections: input.lineupSelections || {},
     queueResponses: input.queueResponses || {},
+    clipNoteUpdates: input.clipNoteUpdates || {},
     markers,
     clipsMeta,
   };
@@ -110,4 +120,11 @@ export async function fetchSubmissions(matchId?: string, limit = 20): Promise<Su
   if (!res.ok) throw new Error(`Failed to fetch submissions (${res.status})`);
   const data = (await res.json()) as { submissions?: SubmissionSummary[] };
   return data.submissions || [];
+}
+
+export async function fetchAnnotationCounts(): Promise<Record<string, MatchAnnotationCounts>> {
+  const res = await fetch("/api/annotation-counts");
+  if (!res.ok) throw new Error(`Failed to fetch annotation counts (${res.status})`);
+  const data = (await res.json()) as Partial<AnnotationCountsResponse>;
+  return data.byMatch || {};
 }

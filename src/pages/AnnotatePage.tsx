@@ -6,31 +6,41 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Cloud,
+  CloudOff,
   Download,
   Flag,
   FolderOpen,
+  Loader2,
   Maximize2,
   Mic,
   PanelRightClose,
   PanelRightOpen,
   Play,
-  Send,
+  RefreshCw,
   Square,
   Trash2,
   Upload,
 } from "lucide-react";
 import type {
+  AnnotationCountBucket,
   Catalog,
+  MatchAnnotationCounts,
   MatchData,
   ReviewQueueItem,
   ReviewQueuePayload,
   SubmissionSummary,
   VoiceClipDraft,
 } from "../types";
-import { fetchSubmissions, loadSavedAuthor, saveAuthor, submitFeedback } from "../lib/api";
+import {
+  fetchAnnotationCounts,
+  fetchSubmissions,
+  loadSavedAuthor,
+  saveAuthor,
+  submitFeedback,
+} from "../lib/api";
 import { REACTION_OFFSET_SEC, VoiceClipRecorder } from "../lib/audioRecorder";
 import { formatMmSs, formatMmSsPrecise, getVideoUrl, loadCatalog, loadMatch } from "../lib/data";
-import { handleDialogBackdropClick } from "../lib/dialog";
 import { buildZipBytes } from "../lib/zip";
 
 type SourceMode = "hosted" | "local";
@@ -39,6 +49,7 @@ type PanelTab = "queue" | "timeline";
 interface AnnotateDraftStorage {
   version: 1;
   savedAt: string;
+  sessionId?: string | null;
   dirtyLineups: Record<string, Record<string, string>>;
   queueResponses: Record<string, { status: string; action?: string; note?: string; updatedAt: string }>;
   uploadedLineupSnapshots: Record<string, string>;
@@ -59,6 +70,7 @@ function loadLocalDraft(matchId: string): AnnotateDraftStorage | null {
     return {
       version: 1,
       savedAt: typeof parsed.savedAt === "string" ? parsed.savedAt : "",
+      sessionId: typeof parsed.sessionId === "string" ? parsed.sessionId : null,
       dirtyLineups: parsed.dirtyLineups && typeof parsed.dirtyLineups === "object" ? parsed.dirtyLineups : {},
       queueResponses: parsed.queueResponses && typeof parsed.queueResponses === "object" ? parsed.queueResponses : {},
       uploadedLineupSnapshots:
@@ -76,6 +88,17 @@ function loadLocalDraft(matchId: string): AnnotateDraftStorage | null {
   } catch {
     return null;
   }
+}
+
+function formatAnnotationTooltip(bucket?: AnnotationCountBucket): string {
+  if (!bucket || bucket.total === 0) return "0 annotations — needs support";
+  const parts: string[] = [];
+  if (bucket.clips) parts.push(`${bucket.clips} clip${bucket.clips === 1 ? "" : "s"}`);
+  if (bucket.markers) parts.push(`${bucket.markers} marker${bucket.markers === 1 ? "" : "s"}`);
+  if (bucket.lineups) parts.push(`${bucket.lineups} lineup${bucket.lineups === 1 ? "" : "s"}`);
+  if (bucket.responses) parts.push(`${bucket.responses} answer${bucket.responses === 1 ? "" : "s"}`);
+  if (bucket.flags) parts.push(`${bucket.flags} flag${bucket.flags === 1 ? "" : "s"}`);
+  return `${bucket.total} annotation${bucket.total === 1 ? "" : "s"} (${parts.join(" · ")})`;
 }
 
 function saveLocalDraft(matchId: string, draft: AnnotateDraftStorage): void {
@@ -136,14 +159,18 @@ export function AnnotatePage() {
   const [authorName, setAuthorName] = useState<string>(() => loadSavedAuthor());
   const [sessionNote, setSessionNote] = useState("");
 
-  // Submission & recent drawer
+  // Auto-upload & annotation counts state
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [lastSavedAt, setLastSavedAt] = useState<string | null>(null);
+  const [sessionId, setSessionId] = useState<string | null>(null);
+  const [annotationCounts, setAnnotationCounts] = useState<Record<string, MatchAnnotationCounts>>({});
+  const [countsLoaded, setCountsLoaded] = useState(false);
   const [recentOpen, setRecentOpen] = useState(false);
   const [recentSubs, setRecentSubs] = useState<SubmissionSummary[]>([]);
   const [loadingSubs, setLoadingSubs] = useState(false);
 
-  // Duplicate-prevention state (tracks only edited/confirmed lineups + uploaded snapshots)
+  // Sync tracking state (tracks only edited/confirmed lineups + uploaded snapshots)
   const [dirtyLineupIds, setDirtyLineupIds] = useState<Set<string>>(() => new Set());
   const [uploadedLineupSnapshots, setUploadedLineupSnapshots] = useState<Record<string, string>>(
     {},
@@ -151,17 +178,22 @@ export function AnnotatePage() {
   const [uploadedResponseSnapshots, setUploadedResponseSnapshots] = useState<
     Record<string, string>
   >({});
+  const [uploadedClipNotes, setUploadedClipNotes] = useState<Record<string, string>>({});
   const [lastSubmittedNote, setLastSubmittedNote] = useState("");
-  const [uploadConfirmOpen, setUploadConfirmOpen] = useState(false);
 
   const playerWrapRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const confirmDialogRef = useRef<HTMLDialogElement | null>(null);
   const recorderRef = useRef<VoiceClipRecorder | null>(null);
   const timerRef = useRef<number | null>(null);
   const recMetaRef = useRef<{ setNum: number; clipSec: number; matchSec: number; wasPlaying: boolean; queueItemId: string | null } | null>(null);
   const pendingSeekRef = useRef<{ sec: number; autoPlay: boolean } | null>(null);
   const hydratedMatchIdRef = useRef<string | null>(null);
+  const syncInFlightRef = useRef(false);
+  const syncQueuedRef = useRef(false);
+  const debounceTimerRef = useRef<number | null>(null);
+  const failedFingerprintRef = useRef<string | null>(null);
+  const sessionIdRef = useRef<string | null>(null);
+  sessionIdRef.current = sessionId;
 
   const flashToast = useCallback((msg: string) => {
     setSavedToast(msg);
@@ -173,8 +205,20 @@ export function AnnotatePage() {
     return () => window.clearTimeout(t);
   }, [savedToast]);
 
-  // Load catalog initially
+  const refreshAnnotationCounts = useCallback(() => {
+    fetchAnnotationCounts()
+      .then((byMatch) => {
+        setAnnotationCounts(byMatch);
+        setCountsLoaded(true);
+      })
+      .catch(() => {
+        // non-fatal if offline or backend unavailable in pure Vite dev
+      });
+  }, []);
+
+  // Load catalog + live annotation counts initially
   useEffect(() => {
+    refreshAnnotationCounts();
     loadCatalog()
       .then((cat) => {
         setCatalog(cat);
@@ -184,17 +228,7 @@ export function AnnotatePage() {
         }
       })
       .catch((e) => setSubmitError(String(e)));
-  }, []);
-
-  useEffect(() => {
-    const dialog = confirmDialogRef.current;
-    if (!dialog) return;
-    if (uploadConfirmOpen && !dialog.open) {
-      dialog.showModal();
-    } else if (!uploadConfirmOpen && dialog.open) {
-      dialog.close("");
-    }
-  }, [uploadConfirmOpen]);
+  }, [refreshAnnotationCounts]);
 
   // Load hosted match + its review queue whenever selectedMatchId changes
   useEffect(() => {
@@ -230,8 +264,20 @@ export function AnnotatePage() {
       setQueueResponses(savedDraft?.queueResponses || {});
       setUploadedLineupSnapshots(savedDraft?.uploadedLineupSnapshots || {});
       setUploadedResponseSnapshots(savedDraft?.uploadedResponseSnapshots || {});
+      setUploadedClipNotes({});
+      setSessionId(savedDraft?.sessionId || null);
+      sessionIdRef.current = savedDraft?.sessionId || null;
       setSessionNote(savedDraft?.sessionNote || "");
       setLastSubmittedNote(savedDraft?.lastSubmittedNote || "");
+      setLastSavedAt(savedDraft?.savedAt || null);
+      setSubmitError(null);
+      failedFingerprintRef.current = null;
+      setClips((prev) => {
+        for (const c of prev) {
+          if (c.objectUrl) URL.revokeObjectURL(c.objectUrl);
+        }
+        return [];
+      });
       const maxIdx = q ? Math.max(0, q.items.length - 1) : 0;
       setQueueIdx(Math.min(savedDraft?.queueIdx || 0, maxIdx));
       hydratedMatchIdRef.current = entry.id;
@@ -294,6 +340,7 @@ export function AnnotatePage() {
     saveLocalDraft(selectedMatchId, {
       version: 1,
       savedAt: new Date().toISOString(),
+      sessionId,
       dirtyLineups,
       queueResponses,
       uploadedLineupSnapshots,
@@ -305,6 +352,7 @@ export function AnnotatePage() {
   }, [
     sourceMode,
     selectedMatchId,
+    sessionId,
     lineupSelections,
     dirtyLineupIds,
     queueResponses,
@@ -318,6 +366,7 @@ export function AnnotatePage() {
   useEffect(() => {
     return () => {
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
+      if (debounceTimerRef.current !== null) window.clearTimeout(debounceTimerRef.current);
       recorderRef.current?.dispose();
     };
   }, []);
@@ -442,10 +491,10 @@ export function AnnotatePage() {
     }
   }, []);
 
-  // Desktop keyboard shortcuts (paused whenever typing in input/textarea/select or dialog open)
+  // Desktop keyboard shortcuts (paused whenever typing in input/textarea/select)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (uploadConfirmOpen || isTextInputTarget(e.target)) return;
+      if (isTextInputTarget(e.target)) return;
       const v = videoRef.current;
 
       if (e.code === "KeyV") {
@@ -499,7 +548,7 @@ export function AnnotatePage() {
     };
 
     const onKeyUp = (e: KeyboardEvent) => {
-      if (uploadConfirmOpen || isTextInputTarget(e.target)) return;
+      if (isTextInputTarget(e.target)) return;
       if (e.code === "Space") {
         // Suppress Chromium/Firefox native <video controls> & <button> activation on keyup
         e.preventDefault();
@@ -517,7 +566,7 @@ export function AnnotatePage() {
       window.removeEventListener("keydown", onKeyDown, { capture: true });
       window.removeEventListener("keyup", onKeyUp, { capture: true });
     };
-  }, [uploadConfirmOpen, startRec, stopRec, toggleFullscreen, queue, activeQueueItem, jumpToQueueItem]);
+  }, [startRec, stopRec, toggleFullscreen, queue, activeQueueItem, jumpToQueueItem]);
 
   const addMarker = () => {
     const v = videoRef.current;
@@ -593,6 +642,9 @@ export function AnnotatePage() {
     setLocalVideoName(file.name);
     setSourceMode("local");
     setQueue(null);
+    setSessionId(null);
+    sessionIdRef.current = null;
+    failedFingerprintRef.current = null;
   };
 
   const handleLoadLocalQueue = async (file: File | null) => {
@@ -632,12 +684,82 @@ export function AnnotatePage() {
     return out;
   }, [queueResponses, uploadedResponseSnapshots]);
 
-  const pendingNote = sessionNote.trim() !== lastSubmittedNote ? sessionNote.trim() : "";
+  const pendingClipNoteUpdates = useMemo(() => {
+    const out: Record<string, string> = {};
+    for (const c of uploadedClips) {
+      const prevNote = uploadedClipNotes[c.id] ?? "";
+      if (c.note !== prevNote) {
+        out[c.id] = c.note;
+      }
+    }
+    return out;
+  }, [uploadedClips, uploadedClipNotes]);
+
+  const noteChanged = sessionNote.trim() !== lastSubmittedNote;
+  const pendingNote = noteChanged ? sessionNote.trim() : "";
   const pendingCount =
     pendingClips.length +
     Object.keys(pendingLineups).length +
     Object.keys(pendingResponses).length +
-    (pendingNote ? 1 : 0);
+    Object.keys(pendingClipNoteUpdates).length +
+    (noteChanged ? 1 : 0);
+
+  const pendingFingerprint = useMemo(
+    () =>
+      JSON.stringify({
+        m: sourceMode === "hosted" ? selectedMatchId : "local-video",
+        c: pendingClips.map((c) => c.id),
+        l: pendingLineups,
+        r: pendingResponses,
+        cn: pendingClipNoteUpdates,
+        nc: noteChanged,
+        n: pendingNote,
+      }),
+    [
+      sourceMode,
+      selectedMatchId,
+      pendingClips,
+      pendingLineups,
+      pendingResponses,
+      pendingClipNoteUpdates,
+      noteChanged,
+      pendingNote,
+    ],
+  );
+
+  // Keep latest state in a ref so serialized background auto-uploads never read stale closures
+  const latestSyncRef = useRef({
+    sourceMode,
+    selectedMatchId,
+    selectedSetNum,
+    authorName,
+    sessionNote,
+    pendingClips,
+    pendingLineups,
+    pendingResponses,
+    pendingClipNoteUpdates,
+    noteChanged,
+    pendingNote,
+    pendingCount,
+    pendingFingerprint,
+    recentOpen,
+  });
+  latestSyncRef.current = {
+    sourceMode,
+    selectedMatchId,
+    selectedSetNum,
+    authorName,
+    sessionNote,
+    pendingClips,
+    pendingLineups,
+    pendingResponses,
+    pendingClipNoteUpdates,
+    noteChanged,
+    pendingNote,
+    pendingCount,
+    pendingFingerprint,
+    recentOpen,
+  };
 
   const clearUploadedClips = () => {
     setClips((prev) => {
@@ -649,81 +771,156 @@ export function AnnotatePage() {
     flashToast("Cleared uploaded clips from timeline");
   };
 
-  const executeUpload = async () => {
+  const loadRecent = useCallback(async () => {
+    setLoadingSubs(true);
+    try {
+      const list = await fetchSubmissions(
+        sourceMode === "hosted" ? selectedMatchId : undefined,
+        20,
+      );
+      setRecentSubs(list);
+    } catch {
+      setRecentSubs([]);
+    } finally {
+      setLoadingSubs(false);
+    }
+  }, [sourceMode, selectedMatchId]);
+
+  const executeUpload = useCallback(async () => {
+    const snap = latestSyncRef.current;
+    if (snap.pendingCount === 0) return;
+    if (syncInFlightRef.current) {
+      syncQueuedRef.current = true;
+      return;
+    }
+
+    syncInFlightRef.current = true;
     setSubmitting(true);
     setSubmitError(null);
-    saveAuthor(authorName);
-    const clipsToSend = pendingClips;
+    saveAuthor(snap.authorName);
+
+    const targetMatchId = snap.sourceMode === "hosted" ? snap.selectedMatchId : "local-video";
+    const clipsToSend = snap.pendingClips;
     const clipIds = new Set(clipsToSend.map((c) => c.id));
-    const lineupsToSend = pendingLineups;
-    const responsesToSend = pendingResponses;
-    const noteToSend = pendingNote;
+    const lineupsToSend = snap.pendingLineups;
+    const responsesToSend = snap.pendingResponses;
+    const clipNoteUpdatesToSend = snap.pendingClipNoteUpdates;
+    const isNoteChanged = snap.noteChanged;
+    const noteToSend = isNoteChanged ? snap.pendingNote : undefined;
+    const sentFingerprint = snap.pendingFingerprint;
 
     try {
       const resp = await submitFeedback({
-        matchId: sourceMode === "hosted" ? selectedMatchId : "local-video",
-        setNum: sourceMode === "hosted" ? selectedSetNum : null,
-        authorName,
+        sessionId: sessionIdRef.current,
+        matchId: targetMatchId,
+        setNum: snap.sourceMode === "hosted" ? snap.selectedSetNum : null,
+        authorName: snap.authorName,
         source: "annotate",
         note: noteToSend,
         lineupSelections: lineupsToSend,
         queueResponses: responsesToSend,
+        clipNoteUpdates: clipNoteUpdatesToSend,
         clips: clipsToSend,
       });
 
-      setClips((prev) =>
-        prev.map((c) => (clipIds.has(c.id) ? { ...c, uploaded: true } : c)),
-      );
-      setUploadedLineupSnapshots((prev) => {
-        const next = { ...prev };
-        for (const [id, val] of Object.entries(lineupsToSend)) {
-          next[id] = JSON.stringify(val);
+      failedFingerprintRef.current = null;
+      refreshAnnotationCounts();
+
+      const stillSameMatch =
+        (latestSyncRef.current.sourceMode === "hosted"
+          ? latestSyncRef.current.selectedMatchId
+          : "local-video") === targetMatchId;
+
+      if (stillSameMatch) {
+        if (resp.submissionId && sessionIdRef.current !== resp.submissionId) {
+          sessionIdRef.current = resp.submissionId;
+          setSessionId(resp.submissionId);
         }
-        return next;
-      });
-      setUploadedResponseSnapshots((prev) => {
-        const next = { ...prev };
-        for (const [id, val] of Object.entries(responsesToSend)) {
-          next[id] = JSON.stringify(val);
+        if (clipIds.size > 0) {
+          setClips((prev) =>
+            prev.map((c) => (clipIds.has(c.id) ? { ...c, uploaded: true } : c)),
+          );
+          setUploadedClipNotes((prev) => {
+            const next = { ...prev };
+            for (const c of clipsToSend) next[c.id] = c.note;
+            return next;
+          });
         }
-        return next;
-      });
-      if (noteToSend !== "" || sessionNote.trim() === "") {
-        setLastSubmittedNote(sessionNote.trim());
+        if (Object.keys(clipNoteUpdatesToSend).length > 0) {
+          setUploadedClipNotes((prev) => ({ ...prev, ...clipNoteUpdatesToSend }));
+        }
+        if (Object.keys(lineupsToSend).length > 0) {
+          setUploadedLineupSnapshots((prev) => {
+            const next = { ...prev };
+            for (const [id, val] of Object.entries(lineupsToSend)) {
+              next[id] = JSON.stringify(val);
+            }
+            return next;
+          });
+        }
+        if (Object.keys(responsesToSend).length > 0) {
+          setUploadedResponseSnapshots((prev) => {
+            const next = { ...prev };
+            for (const [id, val] of Object.entries(responsesToSend)) {
+              next[id] = JSON.stringify(val);
+            }
+            return next;
+          });
+        }
+        if (isNoteChanged) {
+          setLastSubmittedNote(snap.pendingNote);
+        }
+        setLastSavedAt(resp.savedAt || new Date().toISOString());
+        if (latestSyncRef.current.recentOpen) void loadRecent();
       }
-
-      flashToast(
-        `Uploaded ${resp.clipCount} new clip(s) (${resp.submissionId}) — marked as Uploaded ✓`,
-      );
-      if (recentOpen) void loadRecent();
     } catch (err) {
-      setSubmitError(err instanceof Error ? err.message : "Failed to submit");
+      failedFingerprintRef.current = sentFingerprint;
+      setSubmitError(err instanceof Error ? err.message : "Auto-upload failed");
     } finally {
-      setSubmitting(false);
+      syncInFlightRef.current = false;
+      if (syncQueuedRef.current) {
+        syncQueuedRef.current = false;
+        window.setTimeout(() => void executeUpload(), 50);
+      } else {
+        setSubmitting(false);
+      }
     }
-  };
+  }, [loadRecent, refreshAnnotationCounts]);
 
-  const handleSubmit = () => {
-    setSubmitError(null);
-    if (pendingCount === 0) {
-      const hadUploads =
-        uploadedClips.length > 0 ||
-        Object.keys(uploadedLineupSnapshots).length > 0 ||
-        Object.keys(uploadedResponseSnapshots).length > 0;
-      setSubmitError(
-        hadUploads
-          ? "Everything in this session is already uploaded. Record a new clip or update a queue item before submitting again."
-          : "Record a voice note, fill in a lineup, or answer at least one queue card before submitting.",
-      );
-      return;
+  // Straight background auto-upload whenever an annotation finishes or changes
+  useEffect(() => {
+    if (recording) return;
+    if (sourceMode === "hosted" && hydratedMatchIdRef.current !== selectedMatchId) return;
+    if (pendingCount === 0) return;
+    if (failedFingerprintRef.current === pendingFingerprint) return;
+
+    if (debounceTimerRef.current !== null) {
+      window.clearTimeout(debounceTimerRef.current);
+      debounceTimerRef.current = null;
     }
 
-    if (uploadedClips.length > 0) {
-      setUploadConfirmOpen(true);
-      return;
+    // New voice clips, markers, or confirmed queue/lineup cards upload immediately; typing/dropdown edits debounce 1.2s
+    const hasImmediateWork = pendingClips.length > 0 || Object.keys(pendingResponses).length > 0;
+    const delayMs = hasImmediateWork ? 0 : 1200;
+
+    if (delayMs === 0) {
+      void executeUpload();
+    } else {
+      debounceTimerRef.current = window.setTimeout(() => {
+        debounceTimerRef.current = null;
+        void executeUpload();
+      }, delayMs);
     }
-    void executeUpload();
-  };
+  }, [
+    recording,
+    sourceMode,
+    selectedMatchId,
+    pendingCount,
+    pendingClips.length,
+    pendingResponses,
+    pendingFingerprint,
+    executeUpload,
+  ]);
 
   const handleDownloadZip = async () => {
     const entries: { name: string; data: Uint8Array | string }[] = [];
@@ -776,22 +973,8 @@ export function AnnotatePage() {
     flashToast("Downloaded local .zip backup");
   };
 
-  const loadRecent = async () => {
-    setLoadingSubs(true);
-    try {
-      const list = await fetchSubmissions(
-        sourceMode === "hosted" ? selectedMatchId : undefined,
-        20,
-      );
-      setRecentSubs(list);
-    } catch {
-      setRecentSubs([]);
-    } finally {
-      setLoadingSubs(false);
-    }
-  };
-
   const doneCount = queue ? queue.items.filter((it) => queueResponses[it.id]?.status === "done").length : 0;
+  const currentMatchCounts = sourceMode === "hosted" ? annotationCounts[selectedMatchId] : undefined;
   const activeLineupMap = activeQueueItem ? lineupSelections[activeQueueItem.id] || {} : {};
   const duplicateNames = useMemo(() => {
     const counts = new Map<string, number>();
@@ -858,22 +1041,28 @@ export function AnnotatePage() {
                 <optgroup label="Tracked Matches">
                   {catalog.matches
                     .filter((m) => m.reviewStatus !== "film-only")
-                    .map((m) => (
-                      <option key={m.id} value={m.id}>
-                        {m.title} ({m.division})
-                      </option>
-                    ))}
+                    .map((m) => {
+                      const cnt = annotationCounts[m.id]?.total ?? 0;
+                      return (
+                        <option key={m.id} value={m.id}>
+                          {m.title} ({m.division}){countsLoaded ? ` · ${cnt} ann.` : ""}
+                        </option>
+                      );
+                    })}
                 </optgroup>
                 {[...new Set(catalog.matches.filter((m) => m.reviewStatus === "film-only").map((m) => m.division))].map(
                   (div) => (
                     <optgroup key={div} label={`Raw Film — ${div}`}>
                       {catalog.matches
                         .filter((m) => m.reviewStatus === "film-only" && m.division === div)
-                        .map((m) => (
-                          <option key={m.id} value={m.id}>
-                            {m.title} [Raw]
-                          </option>
-                        ))}
+                        .map((m) => {
+                          const cnt = annotationCounts[m.id]?.total ?? 0;
+                          return (
+                            <option key={m.id} value={m.id}>
+                              {m.title} [Raw]{countsLoaded ? ` · ${cnt} ann.` : ""}
+                            </option>
+                          );
+                        })}
                     </optgroup>
                   ),
                 )}
@@ -890,11 +1079,18 @@ export function AnnotatePage() {
                   }}
                   className="rounded-lg border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-slate-100 font-mono"
                 >
-                  {match.sets.map((s) => (
-                    <option key={s.setNum} value={s.setNum}>
-                      {s.label ? s.label : `Set ${String(s.setNum).padStart(2, "0")} (H${s.half})`}
-                    </option>
-                  ))}
+                  {match.sets.map((s) => {
+                    const sc = currentMatchCounts?.bySet?.[String(s.setNum)]?.total ?? 0;
+                    const baseLabel = s.label
+                      ? s.label
+                      : `Set ${String(s.setNum).padStart(2, "0")} (H${s.half})`;
+                    return (
+                      <option key={s.setNum} value={s.setNum}>
+                        {baseLabel}
+                        {countsLoaded ? ` · ${sc} ann.` : ""}
+                      </option>
+                    );
+                  })}
                 </select>
               )}
             </>
@@ -960,6 +1156,60 @@ export function AnnotatePage() {
           </button>
         </div>
       </div>
+
+      {/* Per-Video / Per-Set Annotation Coverage Strip */}
+      {sourceMode === "hosted" && match && (
+        <div className="rounded-xl border border-slate-800 bg-slate-900/50 px-3 py-2 flex items-center gap-2 overflow-x-auto thin-scroll text-xs">
+          <span
+            title={formatAnnotationTooltip(currentMatchCounts)}
+            className={`shrink-0 inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-[11px] font-semibold ${
+              (currentMatchCounts?.total ?? 0) > 0
+                ? "border-emerald-500/35 bg-emerald-950/40 text-emerald-300"
+                : "border-slate-700 bg-slate-950 text-slate-400"
+            }`}
+          >
+            Match: {countsLoaded ? currentMatchCounts?.total ?? 0 : "…"} ann.
+          </span>
+          <div className="flex items-center gap-1.5">
+            {match.sets.map((s) => {
+              const bucket = currentMatchCounts?.bySet?.[String(s.setNum)];
+              const cnt = bucket?.total ?? 0;
+              const active = s.setNum === selectedSetNum;
+              const label = s.label ? s.label : `S${String(s.setNum).padStart(2, "0")}`;
+              return (
+                <button
+                  key={s.setNum}
+                  type="button"
+                  title={`${label}: ${formatAnnotationTooltip(bucket)}`}
+                  onClick={() => {
+                    setSelectedSetNum(s.setNum);
+                    setSearchParams(
+                      { match: selectedMatchId, set: String(s.setNum) },
+                      { replace: true },
+                    );
+                  }}
+                  className={`shrink-0 inline-flex items-center gap-1.5 rounded-lg border px-2 py-1 font-mono text-[11px] transition-colors ${
+                    active
+                      ? "border-amber-400 bg-amber-400/15 text-amber-200 font-bold"
+                      : "border-slate-800 bg-slate-950/70 text-slate-300 hover:border-slate-600 hover:text-white"
+                  }`}
+                >
+                  <span>{label}</span>
+                  <span
+                    className={`rounded px-1.5 py-0.2 text-[10px] font-bold ${
+                      cnt > 0
+                        ? "bg-emerald-500/20 text-emerald-300"
+                        : "bg-slate-800 text-slate-500"
+                    }`}
+                  >
+                    {countsLoaded ? cnt : "·"}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Main Split: Video + Queue/Timeline Panel */}
       <div className={`grid gap-4 items-start ${sideOpen ? (theater ? "lg:grid-cols-12" : "xl:grid-cols-12") : "grid-cols-1"}`}>
@@ -1113,7 +1363,10 @@ export function AnnotatePage() {
                 <input
                   type="text"
                   value={authorName}
-                  onChange={(e) => setAuthorName(e.target.value)}
+                  onChange={(e) => {
+                    setAuthorName(e.target.value);
+                    saveAuthor(e.target.value);
+                  }}
                   placeholder="e.g., Gustav, Emmy, Adnan"
                   maxLength={60}
                   className="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white placeholder:text-slate-500"
@@ -1132,12 +1385,46 @@ export function AnnotatePage() {
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="text-xs font-mono text-slate-400">
-                {pendingClips.length} new · {uploadedClips.length} uploaded ·{" "}
-                {Object.keys(pendingLineups).length} lineup(s) · {doneCount} queue done
+              <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-slate-400">
+                {submitting ? (
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-500/40 bg-sky-500/15 px-2.5 py-1 font-sans text-[11px] font-semibold text-sky-200">
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
+                    Auto-uploading...
+                  </span>
+                ) : submitError ? (
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-500/40 bg-rose-500/15 px-2.5 py-1 font-sans text-[11px] font-semibold text-rose-200">
+                    <CloudOff className="h-3.5 w-3.5" aria-hidden="true" />
+                    Sync failed
+                  </span>
+                ) : (
+                  <span
+                    title={lastSavedAt ? `Last saved ${lastSavedAt}` : "Annotations auto-upload in the background"}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/15 px-2.5 py-1 font-sans text-[11px] font-semibold text-emerald-300"
+                  >
+                    <Cloud className="h-3.5 w-3.5" aria-hidden="true" />
+                    {lastSavedAt && pendingCount === 0 ? "Auto-saved ✓" : "Auto-upload ON"}
+                  </span>
+                )}
+                <span>
+                  {uploadedClips.length} uploaded · {pendingClips.length} queued · {doneCount} queue done
+                </span>
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
+                {submitError && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      failedFingerprintRef.current = null;
+                      void executeUpload();
+                    }}
+                    disabled={submitting || recording}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-rose-500 px-3 py-2 text-xs font-bold text-white hover:bg-rose-400 disabled:opacity-50"
+                  >
+                    <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
+                    Retry Sync
+                  </button>
+                )}
                 {uploadedClips.length > 0 && (
                   <button
                     type="button"
@@ -1166,19 +1453,6 @@ export function AnnotatePage() {
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden="true" />
                   Backup .zip
-                </button>
-                <button
-                  type="button"
-                  onClick={handleSubmit}
-                  disabled={submitting || recording}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 disabled:opacity-50"
-                >
-                  <Send className="h-3.5 w-3.5" aria-hidden="true" />
-                  {submitting
-                    ? "Uploading..."
-                    : uploadedClips.length > 0 && pendingClips.length > 0
-                      ? `Submit ${pendingClips.length} New`
-                      : "Submit to Team Queue"}
                 </button>
               </div>
             </div>
@@ -1557,60 +1831,6 @@ export function AnnotatePage() {
           </aside>
         )}
       </div>
-
-      {/* Duplicate-Prevention Confirmation Dialog */}
-      <dialog
-        ref={confirmDialogRef}
-        id="upload-new-only-dialog"
-        closedby="any"
-        aria-labelledby="upload-confirm-title"
-        onClick={(e) => handleDialogBackdropClick(e, () => setUploadConfirmOpen(false))}
-        onClose={(e) => {
-          e.currentTarget.returnValue = "";
-          setUploadConfirmOpen(false);
-        }}
-        className="m-auto w-[min(92vw,460px)] rounded-2xl border border-slate-700 bg-slate-900 p-0 text-slate-100 shadow-2xl"
-      >
-        <div className="p-5 space-y-4">
-          <div className="space-y-1.5">
-            <h2 id="upload-confirm-title" className="text-base font-bold text-white">
-              Upload New Items Only?
-            </h2>
-            <p className="text-xs leading-relaxed text-slate-300">
-              <strong>{uploadedClips.length}</strong> clip(s) were already uploaded earlier in this
-              session. Submitting now will upload <strong>ONLY</strong> your{" "}
-              <strong>{pendingClips.length}</strong> new clip(s)/marker(s)
-              {Object.keys(pendingLineups).length > 0
-                ? `, ${Object.keys(pendingLineups).length} updated lineup(s)`
-                : ""}
-              {Object.keys(pendingResponses).length > 0
-                ? `, ${Object.keys(pendingResponses).length} queue response(s)`
-                : ""}
-              {pendingNote ? ", and your updated session note" : ""} so nothing is duplicated.
-            </p>
-          </div>
-          <div className="flex items-center justify-end gap-2">
-            <button
-              type="button"
-              onClick={() => setUploadConfirmOpen(false)}
-              className="rounded-lg border border-slate-700 bg-slate-800 px-3.5 py-2 text-xs font-medium text-slate-200 hover:bg-slate-700"
-            >
-              Cancel
-            </button>
-            <button
-              type="button"
-              autoFocus
-              onClick={() => {
-                setUploadConfirmOpen(false);
-                void executeUpload();
-              }}
-              className="rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400"
-            >
-              Send Only New
-            </button>
-          </div>
-        </div>
-      </dialog>
     </div>
   );
 }

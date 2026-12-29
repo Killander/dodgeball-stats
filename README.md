@@ -2,7 +2,7 @@
 
 Interactive dodgeball film room, match statistics dashboard, voice/review annotation workspace, and the **DodgeballVision v2.4** computer-vision pipeline for **Team Sweden — WDBF World Championship 2026 (Bangkok)**.
 
-Live deployment: https://dodgeball-stats-266941426246.europe-north1.run.app/
+Live deployment: https://stats.swedenopendodgeball.com/
 
 ---
 
