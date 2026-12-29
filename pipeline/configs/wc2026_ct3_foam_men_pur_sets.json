@@ -1,0 +1,282 @@
+[
+  {
+    "set_num": 1,
+    "half": 1,
+    "start_sec": 31,
+    "init_sec": 33,
+    "rush_sec": 37,
+    "end_sec": 161,
+    "duration_sec": 130,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 16,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=16s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.0031,
+      0.01697
+    ]
+  },
+  {
+    "set_num": 2,
+    "half": 1,
+    "start_sec": 167,
+    "init_sec": 169,
+    "rush_sec": 173,
+    "end_sec": 285,
+    "duration_sec": 118,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 7,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=7s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00289,
+      0.01752
+    ]
+  },
+  {
+    "set_num": 3,
+    "half": 1,
+    "start_sec": 302,
+    "init_sec": 304,
+    "rush_sec": 308,
+    "end_sec": 485,
+    "duration_sec": 183,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 19,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=19s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.0024,
+      0.01767
+    ]
+  },
+  {
+    "set_num": 4,
+    "half": 1,
+    "start_sec": 487,
+    "init_sec": 489,
+    "rush_sec": 493,
+    "end_sec": 640,
+    "duration_sec": 153,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 4,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=4s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00257,
+      0.01606
+    ]
+  },
+  {
+    "set_num": 5,
+    "half": 1,
+    "start_sec": 646,
+    "init_sec": 648,
+    "rush_sec": 652,
+    "end_sec": 915,
+    "duration_sec": 269,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 7,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=7s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00244,
+      0.01725
+    ]
+  },
+  {
+    "set_num": 6,
+    "half": 1,
+    "start_sec": 922,
+    "init_sec": 924,
+    "rush_sec": 928,
+    "end_sec": 1092,
+    "duration_sec": 170,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 8,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=8s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00256,
+      0.01584
+    ]
+  },
+  {
+    "set_num": 7,
+    "half": 1,
+    "start_sec": 1100,
+    "init_sec": 1102,
+    "rush_sec": 1106,
+    "end_sec": 1254,
+    "duration_sec": 154,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 10,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=10s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00217,
+      0.01616
+    ]
+  },
+  {
+    "set_num": 8,
+    "half": 1,
+    "start_sec": 1262,
+    "init_sec": 1264,
+    "rush_sec": 1268,
+    "end_sec": 1520,
+    "duration_sec": 258,
+    "near_team": "Puerto Rico",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 10,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=10s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00275,
+      0.01869
+    ]
+  },
+  {
+    "set_num": 9,
+    "half": 2,
+    "start_sec": 1703,
+    "init_sec": 1705,
+    "rush_sec": 1709,
+    "end_sec": 1997,
+    "duration_sec": 294,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 6,
+    "plateau_len_s": 32,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=32s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.09433,
+      0.0014
+    ]
+  },
+  {
+    "set_num": 10,
+    "half": 2,
+    "start_sec": 2023,
+    "init_sec": 2025,
+    "rush_sec": 2029,
+    "end_sec": 2236,
+    "duration_sec": 213,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 6,
+    "plateau_len_s": 28,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=28s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.10366,
+      0.09223
+    ]
+  },
+  {
+    "set_num": 11,
+    "half": 2,
+    "start_sec": 2313,
+    "init_sec": 2315,
+    "rush_sec": 2319,
+    "end_sec": 2483,
+    "duration_sec": 170,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 6,
+    "plateau_len_s": 79,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=79s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.08473,
+      0.00501
+    ]
+  },
+  {
+    "set_num": 12,
+    "half": 2,
+    "start_sec": 2505,
+    "init_sec": 2507,
+    "rush_sec": 2511,
+    "end_sec": 2709,
+    "duration_sec": 204,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 7,
+    "plateau_len_s": 23,
+    "confidence": "high",
+    "notes": "auto_rush(peak=7, plat=23s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.08874,
+      0.00058
+    ]
+  },
+  {
+    "set_num": 13,
+    "half": 2,
+    "start_sec": 2740,
+    "init_sec": 2742,
+    "rush_sec": 2746,
+    "end_sec": 3016,
+    "duration_sec": 276,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 6,
+    "plateau_len_s": 33,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=33s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.0858,
+      0.01597
+    ]
+  },
+  {
+    "set_num": 14,
+    "half": 2,
+    "start_sec": 3020,
+    "init_sec": 3022,
+    "rush_sec": 3026,
+    "end_sec": 3221,
+    "duration_sec": 201,
+    "near_team": "Sweden",
+    "far_team": "Puerto Rico",
+    "peak_center_balls": 3,
+    "plateau_len_s": 6,
+    "confidence": "med",
+    "notes": "auto_rush(peak=3, plat=6s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.10138,
+      0.03285
+    ]
+  }
+]

@@ -9,12 +9,14 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 from pathlib import Path
 
-DEFAULT_BUCKET = "gs://opendodgeball-stats-feedback/submissions/"
-DEFAULT_DEST = Path("/home/ckillander/Projects/Dodgeball/DodgeballVision/v2/feedback_inbox")
-DEFAULT_PROJECT = "opendodgeball-stats"
+REPO_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_BUCKET = os.environ.get("DODGEBALL_FEEDBACK_BUCKET", "gs://opendodgeball-stats-feedback/submissions/")
+DEFAULT_DEST = Path(os.environ.get("DODGEBALL_FEEDBACK_DIR", str(REPO_DIR / "pipeline" / "feedback_inbox")))
+DEFAULT_PROJECT = os.environ.get("GCP_PROJECT_ID", "opendodgeball-stats")
 
 
 def main() -> None:

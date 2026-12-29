@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import time
@@ -12,9 +13,9 @@ import imageio_ffmpeg
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = REPO_DIR / "scripts" / "raw_film_matches.json"
-SRC_DIR = Path("/run/media/ckillander/Stuff/Dodgeball Videos/2026-12 World Championship Bangkok/Dodgeball Live/Sweden")
-CACHE_DIR = Path("/run/media/ckillander/Stuff/Dodgeball Videos/r2_web_cache")
-R2_BUCKET = "r2-dodgeball:opendodgeball-stats-videos"
+SRC_DIR = Path(os.environ.get("DODGEBALL_VIDEOS_DIR", str(REPO_DIR / "pipeline" / "videos" / "Dodgeball Live" / "Sweden")))
+CACHE_DIR = Path(os.environ.get("DODGEBALL_CACHE_DIR", str(REPO_DIR / "pipeline" / "r2_web_cache")))
+R2_BUCKET = os.environ.get("R2_BUCKET", "r2-dodgeball:opendodgeball-stats-videos")
 
 
 def list_r2_existing() -> dict[str, int]:

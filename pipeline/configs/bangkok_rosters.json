@@ -1,0 +1,131 @@
+{
+  "match_name": "WDBF WC 2026 Bangkok — Foam Men: Sweden vs England",
+  "video_path": "videos/Dodgeball Live/Sweden/2026-12-07 Foam VM Men Sweden vs England 11:30 - 12:40.mp4",
+  "court_json": "configs/bangkok_court2.json",
+  "sweden_squad": {
+    "11": "Lundholm",
+    "12": "Modin",
+    "21": "Bostrom",
+    "32": "Bridger",
+    "38": "Khan",
+    "50": "Johansson",
+    "60": "Killander",
+    "71": "Aberg",
+    "78": "Sjoberg",
+    "87": "Wiechel",
+    "89": "Hammarstrom",
+    "94": "Browall",
+    "96": "Olsson"
+  },
+  "england_verified_jerseys": {
+    "2": "Skinner",
+    "12": "Holmes",
+    "13": "Llewellyn",
+    "22": "O'Regan",
+    "28": "Zareh",
+    "29": "Wilkie",
+    "30": "Adejunmobi",
+    "31": "Newton",
+    "34": "ENG-34",
+    "42": "Wiehl",
+    "66": "Gillingham"
+  },
+  "set_near_lineups": {
+    "1": [
+      {"name": "ENG-34", "jersey": "34"},
+      {"name": "Wiehl", "jersey": "42"},
+      {"name": "O'Regan", "jersey": "22"},
+      {"name": "Gillingham", "jersey": "66"},
+      {"name": "Holmes", "jersey": "12"},
+      {"name": "Zareh", "jersey": "28"}
+    ],
+    "2": [
+      {"name": "ENG-34", "jersey": "34"},
+      {"name": "Skinner", "jersey": "2"},
+      {"name": "Gillingham", "jersey": "66"},
+      {"name": "O'Regan", "jersey": "22"},
+      {"name": "Holmes", "jersey": "12"},
+      {"name": "Zareh", "jersey": "28"}
+    ],
+    "3": [
+      {"name": "ENG-34", "jersey": "34"},
+      {"name": "Skinner", "jersey": "2"},
+      {"name": "Adejunmobi", "jersey": "30"},
+      {"name": "O'Regan", "jersey": "22"},
+      {"name": "Gillingham", "jersey": "66"},
+      {"name": "Zareh", "jersey": "28"}
+    ],
+    "4": [
+      {"name": "ENG-34", "jersey": "34"},
+      {"name": "Skinner", "jersey": "2"},
+      {"name": "Adejunmobi", "jersey": "30"},
+      {"name": "O'Regan", "jersey": "22"},
+      {"name": "Gillingham", "jersey": "66"},
+      {"name": "Zareh", "jersey": "28"}
+    ],
+    "5": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Bridger", "jersey": "32"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Bostrom", "jersey": "21"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "6": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Bridger", "jersey": "32"},
+      {"name": "Hammarstrom", "jersey": "89"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "7": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Bridger", "jersey": "32"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Khan", "jersey": "38"},
+      {"name": "Hammarstrom", "jersey": "89"}
+    ],
+    "8": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Bridger", "jersey": "32"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Hammarstrom", "jersey": "89"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "9": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Bridger", "jersey": "32"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Bostrom", "jersey": "21"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "10": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Wiechel", "jersey": "87"},
+      {"name": "Sjoberg", "jersey": "78"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Bostrom", "jersey": "21"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "11": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Modin", "jersey": "12"},
+      {"name": "Sjoberg", "jersey": "78"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Bostrom", "jersey": "21"},
+      {"name": "Khan", "jersey": "38"}
+    ],
+    "12": [
+      {"name": "Olsson", "jersey": "96"},
+      {"name": "Modin", "jersey": "12"},
+      {"name": "Sjoberg", "jersey": "78"},
+      {"name": "Johansson", "jersey": "50"},
+      {"name": "Bostrom", "jersey": "21"},
+      {"name": "Khan", "jersey": "38"}
+    ]
+  }
+}

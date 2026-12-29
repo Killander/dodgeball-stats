@@ -4,6 +4,9 @@ dist
 .env
 .env.*
 *.mp4
+*.webm
 .local_submissions
 *.tsbuildinfo
 .DS_Store
+pipeline
+killswitch

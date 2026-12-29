@@ -7,7 +7,8 @@ synchronized multi-ball throws (`<= 0.7 s`), and copies per-match `review_queue.
 files into `public/data/queues/<matchId>.json`.
 
 Usage:
-  /home/ckillander/Projects/Dodgeball/DodgeballVision/ai_venv/bin/python scripts/export_from_v2.py
+  python3 scripts/export_from_v2.py
+  DODGEBALL_OUTPUTS_DIR=/path/to/outputs python3 scripts/export_from_v2.py
 """
 from __future__ import annotations
 
@@ -21,18 +22,20 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-V2_DIR = Path("/home/ckillander/Projects/Dodgeball/DodgeballVision/v2")
-sys.path.insert(0, str(V2_DIR))
-from court import CourtGeometry  # noqa: E402
-
 REPO_DIR = Path(__file__).resolve().parent.parent
+PIPELINE_DIR = REPO_DIR / "pipeline"
+sys.path.insert(0, str(PIPELINE_DIR))
+from court import CourtGeometry  # noqa: E402
+from paths import get_outputs_dir, get_pipeline_dir, resolve_manifest_entry  # noqa: E402
+
+V2_DIR = get_pipeline_dir()
 DATA_DIR = REPO_DIR / "public" / "data"
 MANIFEST_PATHS = (
-    V2_DIR / "configs" / "wc2026_tier_a_foam_manifest.json",
-    V2_DIR / "configs" / "wc2026_tier_a_cloth_manifest.json",
+    PIPELINE_DIR / "configs" / "wc2026_tier_a_foam_manifest.json",
+    PIPELINE_DIR / "configs" / "wc2026_tier_a_cloth_manifest.json",
 )
-ROSTERS_WC2026 = V2_DIR / "configs" / "wc2026_sweden_rosters.json"
-SQLITE_PATH = V2_DIR / "outputs" / "canonical" / "wc2026_sweden.sqlite"
+ROSTERS_WC2026 = PIPELINE_DIR / "configs" / "wc2026_sweden_rosters.json"
+SQLITE_PATH = get_outputs_dir(V2_DIR) / "canonical" / "wc2026_sweden.sqlite"
 
 PUBLISHED_MATCH_IDS = (
     "wc2026-swe-eng",
@@ -386,7 +389,8 @@ def export_all_matches(only_ids: set[str] | None = None) -> None:
     tot_events_all = 0
     exported_web_mids: set[str] = set()
 
-    for entry in manifest:
+    for raw_entry in manifest:
+        entry = resolve_manifest_entry(raw_entry, base_dir=V2_DIR)
         manifest_mid = entry["match_id"]
         # Preserve legacy URL/GCS folder for verified Sweden vs England baseline
         web_mid = entry.get("legacy_ev_prefix", manifest_mid)

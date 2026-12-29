@@ -1,0 +1,621 @@
+{
+  "source": "wc2026.swedenopendodgeball.com/teams",
+  "generated_at": "2026-12-21T01:28:31+00:00",
+  "note": "Exact names preserved from Sweden-Dodgeball-WC2026 site.ts. Note: Cloth squads use first names/nicknames in site.ts.",
+  "divisions": {
+    "cloth-men": {
+      "division_label": "Cloth / Men's",
+      "format": "Cloth",
+      "coaches": [],
+      "player_count": 12,
+      "missing_jersey": [],
+      "single_token_names": [
+        "Ben",
+        "Axel",
+        "Joel",
+        "Bob",
+        "CJ",
+        "Poyser",
+        "Yiannis",
+        "Elvin",
+        "Edmund",
+        "Santi",
+        "Fai",
+        "Will"
+      ],
+      "players": [
+        {
+          "name": "Santi",
+          "surname": "Santi",
+          "surname_ascii": "Santi",
+          "jersey": "2",
+          "role": "Player"
+        },
+        {
+          "name": "Ben",
+          "surname": "Ben",
+          "surname_ascii": "Ben",
+          "jersey": "6",
+          "role": "Player"
+        },
+        {
+          "name": "Fai",
+          "surname": "Fai",
+          "surname_ascii": "Fai",
+          "jersey": "7",
+          "role": "Player"
+        },
+        {
+          "name": "Will",
+          "surname": "Will",
+          "surname_ascii": "Will",
+          "jersey": "8",
+          "role": "Player"
+        },
+        {
+          "name": "Bob",
+          "surname": "Bob",
+          "surname_ascii": "Bob",
+          "jersey": "20",
+          "role": "Player"
+        },
+        {
+          "name": "Axel",
+          "surname": "Axel",
+          "surname_ascii": "Axel",
+          "jersey": "29",
+          "role": "Player"
+        },
+        {
+          "name": "Poyser",
+          "surname": "Poyser",
+          "surname_ascii": "Poyser",
+          "jersey": "30",
+          "role": "Player"
+        },
+        {
+          "name": "Joel",
+          "surname": "Joel",
+          "surname_ascii": "Joel",
+          "jersey": "40",
+          "role": "Player"
+        },
+        {
+          "name": "Yiannis",
+          "surname": "Yiannis",
+          "surname_ascii": "Yiannis",
+          "jersey": "76",
+          "role": "Player"
+        },
+        {
+          "name": "CJ",
+          "surname": "CJ",
+          "surname_ascii": "CJ",
+          "jersey": "78",
+          "role": "Player"
+        },
+        {
+          "name": "Elvin",
+          "surname": "Elvin",
+          "surname_ascii": "Elvin",
+          "jersey": "83",
+          "role": "Player"
+        },
+        {
+          "name": "Edmund",
+          "surname": "Edmund",
+          "surname_ascii": "Edmund",
+          "jersey": "97",
+          "role": "Player"
+        }
+      ],
+      "by_jersey": {
+        "2": "Santi",
+        "6": "Ben",
+        "7": "Fai",
+        "8": "Will",
+        "20": "Bob",
+        "29": "Axel",
+        "30": "Poyser",
+        "40": "Joel",
+        "76": "Yiannis",
+        "78": "CJ",
+        "83": "Elvin",
+        "97": "Edmund"
+      }
+    },
+    "cloth-mixed": {
+      "division_label": "Cloth / Mixed",
+      "format": "Cloth",
+      "coaches": [],
+      "player_count": 14,
+      "missing_jersey": [],
+      "single_token_names": [
+        "Axel",
+        "Ben",
+        "Bob",
+        "Poyser",
+        "Fai",
+        "Santi",
+        "Joel",
+        "Yiannis",
+        "Edmund",
+        "Will",
+        "Karin",
+        "Sigrid",
+        "Lina",
+        "Emilia"
+      ],
+      "players": [
+        {
+          "name": "Santi",
+          "surname": "Santi",
+          "surname_ascii": "Santi",
+          "jersey": "2",
+          "role": "Player"
+        },
+        {
+          "name": "Ben",
+          "surname": "Ben",
+          "surname_ascii": "Ben",
+          "jersey": "6",
+          "role": "Player"
+        },
+        {
+          "name": "Fai",
+          "surname": "Fai",
+          "surname_ascii": "Fai",
+          "jersey": "7",
+          "role": "Player"
+        },
+        {
+          "name": "Will",
+          "surname": "Will",
+          "surname_ascii": "Will",
+          "jersey": "8",
+          "role": "Player"
+        },
+        {
+          "name": "Bob",
+          "surname": "Bob",
+          "surname_ascii": "Bob",
+          "jersey": "20",
+          "role": "Player"
+        },
+        {
+          "name": "Axel",
+          "surname": "Axel",
+          "surname_ascii": "Axel",
+          "jersey": "29",
+          "role": "Player"
+        },
+        {
+          "name": "Poyser",
+          "surname": "Poyser",
+          "surname_ascii": "Poyser",
+          "jersey": "30",
+          "role": "Player"
+        },
+        {
+          "name": "Karin",
+          "surname": "Karin",
+          "surname_ascii": "Karin",
+          "jersey": "35",
+          "role": "Player"
+        },
+        {
+          "name": "Joel",
+          "surname": "Joel",
+          "surname_ascii": "Joel",
+          "jersey": "40",
+          "role": "Player"
+        },
+        {
+          "name": "Emilia",
+          "surname": "Emilia",
+          "surname_ascii": "Emilia",
+          "jersey": "52",
+          "role": "Player"
+        },
+        {
+          "name": "Lina",
+          "surname": "Lina",
+          "surname_ascii": "Lina",
+          "jersey": "72",
+          "role": "Player"
+        },
+        {
+          "name": "Yiannis",
+          "surname": "Yiannis",
+          "surname_ascii": "Yiannis",
+          "jersey": "76",
+          "role": "Player"
+        },
+        {
+          "name": "Sigrid",
+          "surname": "Sigrid",
+          "surname_ascii": "Sigrid",
+          "jersey": "86",
+          "role": "Player"
+        },
+        {
+          "name": "Edmund",
+          "surname": "Edmund",
+          "surname_ascii": "Edmund",
+          "jersey": "97",
+          "role": "Player"
+        }
+      ],
+      "by_jersey": {
+        "2": "Santi",
+        "6": "Ben",
+        "7": "Fai",
+        "8": "Will",
+        "20": "Bob",
+        "29": "Axel",
+        "30": "Poyser",
+        "35": "Karin",
+        "40": "Joel",
+        "52": "Emilia",
+        "72": "Lina",
+        "76": "Yiannis",
+        "86": "Sigrid",
+        "97": "Edmund"
+      }
+    },
+    "foam-men": {
+      "division_label": "Foam / Men's",
+      "format": "Foam",
+      "coaches": [
+        {
+          "name": "Emmy Öhrn",
+          "role": "Coach"
+        },
+        {
+          "name": "Julia Ellen Rollfelt",
+          "role": "Assistant coach"
+        }
+      ],
+      "player_count": 13,
+      "missing_jersey": [],
+      "single_token_names": [],
+      "players": [
+        {
+          "name": "Jonas Lundholm",
+          "surname": "Lundholm",
+          "surname_ascii": "Lundholm",
+          "jersey": "11",
+          "role": "Player"
+        },
+        {
+          "name": "Joel Modin",
+          "surname": "Modin",
+          "surname_ascii": "Modin",
+          "jersey": "12",
+          "role": "Player"
+        },
+        {
+          "name": "William Boström",
+          "surname": "Boström",
+          "surname_ascii": "Bostrom",
+          "jersey": "21",
+          "role": "Player"
+        },
+        {
+          "name": "Jonathan Bridger",
+          "surname": "Bridger",
+          "surname_ascii": "Bridger",
+          "jersey": "32",
+          "role": "Player"
+        },
+        {
+          "name": "Adnan Khan",
+          "surname": "Khan",
+          "surname_ascii": "Khan",
+          "jersey": "38",
+          "role": "Player"
+        },
+        {
+          "name": "Michael Johansson",
+          "surname": "Johansson",
+          "surname_ascii": "Johansson",
+          "jersey": "50",
+          "role": "Player"
+        },
+        {
+          "name": "Christoffer Killander",
+          "surname": "Killander",
+          "surname_ascii": "Killander",
+          "jersey": "60",
+          "role": "Player"
+        },
+        {
+          "name": "Tim Åberg (Waffox)",
+          "surname": "Åberg",
+          "surname_ascii": "Aberg",
+          "jersey": "71",
+          "role": "Player"
+        },
+        {
+          "name": "Carl Johan Sjöberg",
+          "surname": "Sjöberg",
+          "surname_ascii": "Sjoberg",
+          "jersey": "78",
+          "role": "Player"
+        },
+        {
+          "name": "Ludvig Wiechel",
+          "surname": "Wiechel",
+          "surname_ascii": "Wiechel",
+          "jersey": "87",
+          "role": "Player"
+        },
+        {
+          "name": "Viktor Hammarström",
+          "surname": "Hammarström",
+          "surname_ascii": "Hammarstrom",
+          "jersey": "89",
+          "role": "Player"
+        },
+        {
+          "name": "Albin Browall Lindskog",
+          "surname": "Lindskog",
+          "surname_ascii": "Lindskog",
+          "jersey": "94",
+          "role": "Player"
+        },
+        {
+          "name": "Gustav Olsson",
+          "surname": "Olsson",
+          "surname_ascii": "Olsson",
+          "jersey": "96",
+          "role": "Captain"
+        }
+      ],
+      "by_jersey": {
+        "11": "Lundholm",
+        "12": "Modin",
+        "21": "Boström",
+        "32": "Bridger",
+        "38": "Khan",
+        "50": "Johansson",
+        "60": "Killander",
+        "71": "Åberg",
+        "78": "Sjöberg",
+        "87": "Wiechel",
+        "89": "Hammarström",
+        "94": "Lindskog",
+        "96": "Olsson"
+      }
+    },
+    "foam-women": {
+      "division_label": "Foam / Women's",
+      "format": "Foam",
+      "coaches": [
+        {
+          "name": "Gustav Olsson",
+          "role": "Coach"
+        },
+        {
+          "name": "Ludvig Wiechel",
+          "role": "Assistant coach"
+        }
+      ],
+      "player_count": 9,
+      "missing_jersey": [],
+      "single_token_names": [],
+      "players": [
+        {
+          "name": "Emmy Öhrn",
+          "surname": "Öhrn",
+          "surname_ascii": "Ohrn",
+          "jersey": "16",
+          "role": "Captain"
+        },
+        {
+          "name": "Amandine Gady",
+          "surname": "Gady",
+          "surname_ascii": "Gady",
+          "jersey": "17",
+          "role": "Player"
+        },
+        {
+          "name": "Emilia Chegini",
+          "surname": "Chegini",
+          "surname_ascii": "Chegini",
+          "jersey": "52",
+          "role": "Player"
+        },
+        {
+          "name": "Julia Ellen Rollfelt",
+          "surname": "Rollfelt",
+          "surname_ascii": "Rollfelt",
+          "jersey": "66",
+          "role": "Player"
+        },
+        {
+          "name": "Angelica Johansson",
+          "surname": "Johansson",
+          "surname_ascii": "Johansson",
+          "jersey": "70",
+          "role": "Player"
+        },
+        {
+          "name": "Lina Eriksson",
+          "surname": "Eriksson",
+          "surname_ascii": "Eriksson",
+          "jersey": "72",
+          "role": "Player"
+        },
+        {
+          "name": "Sigrid Uggla",
+          "surname": "Uggla",
+          "surname_ascii": "Uggla",
+          "jersey": "86",
+          "role": "Player"
+        },
+        {
+          "name": "Elissa Wardrop",
+          "surname": "Wardrop",
+          "surname_ascii": "Wardrop",
+          "jersey": "88",
+          "role": "Player"
+        },
+        {
+          "name": "Kajsa Lundgren",
+          "surname": "Lundgren",
+          "surname_ascii": "Lundgren",
+          "jersey": "95",
+          "role": "Player"
+        }
+      ],
+      "by_jersey": {
+        "16": "Öhrn",
+        "17": "Gady",
+        "52": "Chegini",
+        "66": "Rollfelt",
+        "70": "Johansson",
+        "72": "Eriksson",
+        "86": "Uggla",
+        "88": "Wardrop",
+        "95": "Lundgren"
+      }
+    },
+    "foam-mixed": {
+      "division_label": "Foam / Mixed",
+      "format": "Foam",
+      "coaches": [
+        {
+          "name": "Joel Modin",
+          "role": "Assistant coach"
+        }
+      ],
+      "player_count": 13,
+      "missing_jersey": [],
+      "single_token_names": [],
+      "players": [
+        {
+          "name": "Emmy Öhrn",
+          "surname": "Öhrn",
+          "surname_ascii": "Ohrn",
+          "jersey": "16",
+          "role": "Player"
+        },
+        {
+          "name": "Amandine Gady",
+          "surname": "Gady",
+          "surname_ascii": "Gady",
+          "jersey": "17",
+          "role": "Player"
+        },
+        {
+          "name": "William Boström",
+          "surname": "Boström",
+          "surname_ascii": "Bostrom",
+          "jersey": "21",
+          "role": "Player"
+        },
+        {
+          "name": "Adnan Khan",
+          "surname": "Khan",
+          "surname_ascii": "Khan",
+          "jersey": "38",
+          "role": "Player"
+        },
+        {
+          "name": "Michael Johansson",
+          "surname": "Johansson",
+          "surname_ascii": "Johansson",
+          "jersey": "50",
+          "role": "Captain"
+        },
+        {
+          "name": "Julia Ellen Rollfelt",
+          "surname": "Rollfelt",
+          "surname_ascii": "Rollfelt",
+          "jersey": "66",
+          "role": "Player"
+        },
+        {
+          "name": "Sigrid Uggla",
+          "surname": "Uggla",
+          "surname_ascii": "Uggla",
+          "jersey": "86",
+          "role": "Player"
+        },
+        {
+          "name": "Ludvig Wiechel",
+          "surname": "Wiechel",
+          "surname_ascii": "Wiechel",
+          "jersey": "87",
+          "role": "Player"
+        },
+        {
+          "name": "Elissa Wardrop",
+          "surname": "Wardrop",
+          "surname_ascii": "Wardrop",
+          "jersey": "88",
+          "role": "Player"
+        },
+        {
+          "name": "Viktor Hammarström",
+          "surname": "Hammarström",
+          "surname_ascii": "Hammarstrom",
+          "jersey": "89",
+          "role": "Player"
+        },
+        {
+          "name": "Albin Browall Lindskog",
+          "surname": "Lindskog",
+          "surname_ascii": "Lindskog",
+          "jersey": "94",
+          "role": "Player"
+        },
+        {
+          "name": "Kajsa Lundgren",
+          "surname": "Lundgren",
+          "surname_ascii": "Lundgren",
+          "jersey": "95",
+          "role": "Player"
+        },
+        {
+          "name": "Gustav Olsson",
+          "surname": "Olsson",
+          "surname_ascii": "Olsson",
+          "jersey": "96",
+          "role": "Player"
+        }
+      ],
+      "by_jersey": {
+        "16": "Öhrn",
+        "17": "Gady",
+        "21": "Boström",
+        "38": "Khan",
+        "50": "Johansson",
+        "66": "Rollfelt",
+        "86": "Uggla",
+        "87": "Wiechel",
+        "88": "Wardrop",
+        "89": "Hammarström",
+        "94": "Lindskog",
+        "95": "Lundgren",
+        "96": "Olsson"
+      }
+    }
+  },
+  "foam_men_cross_check": {
+    "compared_against": "configs/bangkok_rosters.json",
+    "bangkok_count": 13,
+    "site_ts_count": 13,
+    "only_in_bangkok_rosters": [],
+    "only_in_site_ts": [],
+    "surname_differences": [
+      {
+        "jersey": "94",
+        "bangkok_rosters": "Browall",
+        "site_ts_surname": "Lindskog",
+        "site_ts_full": "Albin Browall Lindskog"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "set_num": 1,
+    "half": 1,
+    "start_sec": 0,
+    "init_sec": 1,
+    "rush_sec": 5,
+    "end_sec": 174,
+    "duration_sec": 174,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 4,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=4s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.0014,
+      0.01496
+    ]
+  },
+  {
+    "set_num": 2,
+    "half": 1,
+    "start_sec": 187,
+    "init_sec": 189,
+    "rush_sec": 193,
+    "end_sec": 298,
+    "duration_sec": 111,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 14,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=14s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00136,
+      0.01239
+    ]
+  },
+  {
+    "set_num": 3,
+    "half": 1,
+    "start_sec": 314,
+    "init_sec": 316,
+    "rush_sec": 320,
+    "end_sec": 483,
+    "duration_sec": 169,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 17,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=17s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00176,
+      0.01547
+    ]
+  },
+  {
+    "set_num": 4,
+    "half": 1,
+    "start_sec": 496,
+    "init_sec": 498,
+    "rush_sec": 502,
+    "end_sec": 611,
+    "duration_sec": 115,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 14,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=14s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00159,
+      0.01288
+    ]
+  },
+  {
+    "set_num": 5,
+    "half": 1,
+    "start_sec": 696,
+    "init_sec": 698,
+    "rush_sec": 702,
+    "end_sec": 922,
+    "duration_sec": 226,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 87,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=87s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00154,
+      0.01539
+    ]
+  },
+  {
+    "set_num": 6,
+    "half": 1,
+    "start_sec": 937,
+    "init_sec": 939,
+    "rush_sec": 943,
+    "end_sec": 1167,
+    "duration_sec": 230,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 17,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=17s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.002,
+      0.01345
+    ]
+  },
+  {
+    "set_num": 7,
+    "half": 1,
+    "start_sec": 1243,
+    "init_sec": 1245,
+    "rush_sec": 1249,
+    "end_sec": 1442,
+    "duration_sec": 199,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 78,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=78s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00229,
+      0.0143
+    ]
+  },
+  {
+    "set_num": 8,
+    "half": 1,
+    "start_sec": 1457,
+    "init_sec": 1459,
+    "rush_sec": 1463,
+    "end_sec": 1593,
+    "duration_sec": 136,
+    "near_team": "Hong Kong",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 15,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=15s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00152,
+      0.01203
+    ]
+  },
+  {
+    "set_num": 9,
+    "half": 2,
+    "start_sec": 1886,
+    "init_sec": 1888,
+    "rush_sec": 1892,
+    "end_sec": 2210,
+    "duration_sec": 324,
+    "near_team": "Sweden",
+    "far_team": "Hong Kong",
+    "peak_center_balls": 4,
+    "plateau_len_s": 50,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=50s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.02174,
+      0.0
+    ]
+  },
+  {
+    "set_num": 10,
+    "half": 2,
+    "start_sec": 2222,
+    "init_sec": 2224,
+    "rush_sec": 2228,
+    "end_sec": 2479,
+    "duration_sec": 257,
+    "near_team": "Sweden",
+    "far_team": "Hong Kong",
+    "peak_center_balls": 5,
+    "plateau_len_s": 13,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=13s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.02231,
+      0.0
+    ]
+  },
+  {
+    "set_num": 11,
+    "half": 2,
+    "start_sec": 2500,
+    "init_sec": 2502,
+    "rush_sec": 2506,
+    "end_sec": 2737,
+    "duration_sec": 237,
+    "near_team": "Sweden",
+    "far_team": "Hong Kong",
+    "peak_center_balls": 5,
+    "plateau_len_s": 23,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=23s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.01811,
+      2e-05
+    ]
+  },
+  {
+    "set_num": 12,
+    "half": 2,
+    "start_sec": 2824,
+    "init_sec": 2826,
+    "rush_sec": 2830,
+    "end_sec": 3049,
+    "duration_sec": 225,
+    "near_team": "Sweden",
+    "far_team": "Hong Kong",
+    "peak_center_balls": 6,
+    "plateau_len_s": 89,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=89s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.02108,
+      0.0
+    ]
+  },
+  {
+    "set_num": 13,
+    "half": 2,
+    "start_sec": 3122,
+    "init_sec": 3124,
+    "rush_sec": 3128,
+    "end_sec": 3368,
+    "duration_sec": 246,
+    "near_team": "Sweden",
+    "far_team": "Hong Kong",
+    "peak_center_balls": 4,
+    "plateau_len_s": 23,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=23s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.02563,
+      0.0
+    ]
+  }
+]

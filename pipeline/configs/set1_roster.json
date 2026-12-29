@@ -1,0 +1,33 @@
+{
+  "video_name": "Kungsholmen_vs_Göteborg_set1",
+  "init_frame_sec": 3.5,
+  "set_start_sec": 4.5,
+  "ground_truth_csv": "ground_truth/GROUND_TRUTH_SET_1.csv",
+  "ground_truth_offset_sec": 5.0,
+  "teams": {
+    "Red": {
+      "side": "near",
+      "color_bgr": [40, 40, 230],
+      "players": [
+        {"id": "R1", "name": "Olsson", "jersey": "3", "init_order_lr": 0},
+        {"id": "R2", "name": "Cajsa", "jersey": "95", "init_order_lr": 1},
+        {"id": "R3", "name": "Frid", "jersey": "66", "init_order_lr": 2},
+        {"id": "R4", "name": "CJ", "jersey": "78", "init_order_lr": 3},
+        {"id": "R5", "name": "Julia", "jersey": "66", "init_order_lr": 4},
+        {"id": "R6", "name": "Bill", "jersey": "", "init_order_lr": 5}
+      ]
+    },
+    "Teal": {
+      "side": "far",
+      "color_bgr": [210, 195, 50],
+      "players": [
+        {"id": "T1", "name": "William", "jersey": "", "init_order_lr": 0},
+        {"id": "T2", "name": "Christoffer", "jersey": "", "init_order_lr": 1},
+        {"id": "T3", "name": "Darko", "jersey": "", "init_order_lr": 2},
+        {"id": "T4", "name": "Tamara", "jersey": "", "init_order_lr": 3},
+        {"id": "T5", "name": "Arfors", "jersey": "", "init_order_lr": 4},
+        {"id": "T6", "name": "Michelle", "jersey": "", "init_order_lr": 5}
+      ]
+    }
+  }
+}

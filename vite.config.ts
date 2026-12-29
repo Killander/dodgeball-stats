@@ -3,16 +3,18 @@ import path from "node:path";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 
-const V2_OUT = "/home/ckillander/Projects/Dodgeball/DodgeballVision/v2/outputs";
+const V2_OUT = process.env.DODGEBALL_OUTPUTS_DIR || path.resolve(__dirname, "pipeline", "outputs");
 
 const LOCAL_VIDEO_ROOTS: Record<string, string> = {
-  "wc2026-swe-eng": process.env.LOCAL_WC2026_VIDEOS || `${V2_OUT}/bangkok_swe_eng`,
-  "wc2026-foam-women-eng": `${V2_OUT}/wc2026_ct1_foam_women_eng`,
-  "wc2026-foam-mixed-hkg": `${V2_OUT}/wc2026_ct2_foam_mixed_hkg`,
-  "wc2026-foam-mixed-ind": `${V2_OUT}/wc2026_ct3_foam_mixed_ind`,
-  "wc2026-foam-women-ita": `${V2_OUT}/wc2026_ct3_foam_women_ita`,
-  "wc2026-foam-mixed-jpn": `${V2_OUT}/wc2026_ct3_foam_mixed_jpn`,
-  "wc2026-foam-men-pur": `${V2_OUT}/wc2026_ct3_foam_men_pur`,
+  "wc2026-swe-eng": process.env.LOCAL_WC2026_VIDEOS || path.join(V2_OUT, "bangkok_swe_eng"),
+  "wc2026-foam-women-eng": path.join(V2_OUT, "wc2026_ct1_foam_women_eng"),
+  "wc2026-foam-mixed-hkg": path.join(V2_OUT, "wc2026_ct2_foam_mixed_hkg"),
+  "wc2026-foam-mixed-ind": path.join(V2_OUT, "wc2026_ct3_foam_mixed_ind"),
+  "wc2026-foam-women-ita": path.join(V2_OUT, "wc2026_ct3_foam_women_ita"),
+  "wc2026-foam-mixed-jpn": path.join(V2_OUT, "wc2026_ct3_foam_mixed_jpn"),
+  "wc2026-foam-men-pur": path.join(V2_OUT, "wc2026_ct3_yt_foam_men_pur"),
+  "wc2026-foam-mixed-tpe": path.join(V2_OUT, "wc2026_ct4_yt_tpe"),
+  "wc2026-cloth-mixed-fra": path.join(V2_OUT, "wc2026_ct1_cloth_mixed_fra"),
 };
 
 /** Serve local rendered MP4s with HTTP 206 byte-range support during dev/preview without bundling them into dist/. */

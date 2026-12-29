@@ -1,0 +1,26 @@
+{
+  "corners_px": {
+    "FL": [
+      963,
+      250
+    ],
+    "FR": [
+      1321,
+      293
+    ],
+    "NR": [
+      1113,
+      996
+    ],
+    "NL": [
+      277,
+      616
+    ]
+  },
+  "length_m": 18.0,
+  "width_m": 9.0,
+  "attack_line_offset_m": 3.0,
+  "image_width": 1920,
+  "image_height": 1080,
+  "out_side": "left"
+}

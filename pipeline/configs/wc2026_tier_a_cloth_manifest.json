@@ -1,0 +1,25 @@
+[
+  {
+    "match_id": "wc2026-cloth-mixed-fra",
+    "status": "done_v2.4",
+    "tournament": "WDBF WC 2026 Bangkok",
+    "division": "cloth-mixed",
+    "division_label": "Cloth Mixed",
+    "ruleset": "cloth",
+    "team_a": "Sweden",
+    "team_b": "France",
+    "opponent_match_key": "France",
+    "opponent_jersey_color": "blue",
+    "opponent_color_bgr": [
+      180,
+      90,
+      40
+    ],
+    "video_path": "videos/Dodgeball Live/Sweden/France vs Sweden [Cloth Mixed].mp4",
+    "court_json": "configs/wc2026_ct1_cloth_mixed_fra_court.json",
+    "sets_json": "configs/wc2026_ct1_cloth_mixed_fra_sets.json",
+    "ball_model": "runs/dodgeball_yolo11s_1280_bangkok_cloth_pink_v2/weights/best.pt",
+    "outputs_dir": "outputs/wc2026_ct1_cloth_mixed_fra",
+    "pipeline_version": "DodgeballVision v2.4"
+  }
+]

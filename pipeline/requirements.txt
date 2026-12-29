@@ -1,0 +1,36 @@
+# DodgeballVision v2.4 Python pipeline dependencies
+# Tested on Python 3.12 + NVIDIA RTX 3080 (10 GB VRAM, CUDA 12.x).
+#
+# Recommended setup:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   # Install CUDA-enabled PyTorch first (pick your CUDA version from pytorch.org):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r pipeline/requirements.txt
+#
+# Optional local VLM fallback for hard-to-read jerseys (requires Ollama):
+#   ollama pull qwen3-vl:8b-instruct
+
+# Core CV & tracking
+torch>=2.5.0
+torchvision>=0.20.0
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+scipy>=1.13.0
+lap>=0.5.0
+pillow>=10.0.0
+PyYAML>=6.0.0
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Near-court jersey OCR
+rapidocr-onnxruntime>=1.2.0
+onnxruntime>=1.18.0
+
+# Video encoding & downloading
+imageio-ffmpeg>=0.5.0
+yt-dlp>=2025.0.0
+
+# Optional voice-annotation transcription (faster-whisper)
+faster-whisper>=1.1.0
+av>=12.0.0

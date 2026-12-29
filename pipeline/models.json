@@ -1,0 +1,38 @@
+{
+  "baseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev/models",
+  "models": [
+    {
+      "id": "v2_multigym",
+      "run_name": "dodgeball_yolo11s_1280_v2_multigym",
+      "r2_file": "dodgeball_yolo11s_1280_v2_multigym.pt",
+      "ball_color": "green",
+      "description": "Default green WDBF foam ball detector (Bangkok Ct 2, Kungsholmen, Foam Open).",
+      "local_rel_path": "runs/dodgeball_yolo11s_1280_v2_multigym/weights/best.pt",
+      "url": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev/models/dodgeball_yolo11s_1280_v2_multigym.pt",
+      "size_bytes": 19243994,
+      "sha256": "1042776cd683a879d4e0a7a88fe23ebc14a8674ca2ee372079f941e76a4cbd66"
+    },
+    {
+      "id": "bangkok_blue_foam_v2",
+      "run_name": "dodgeball_yolo11s_1280_bangkok_blue_foam_v2",
+      "r2_file": "dodgeball_yolo11s_1280_bangkok_blue_foam_v2.pt",
+      "ball_color": "blue",
+      "description": "Blue WDBF foam ball detector (Bangkok Ct 1 / Ct 3 / Ct 4).",
+      "local_rel_path": "runs/dodgeball_yolo11s_1280_bangkok_blue_foam_v2/weights/best.pt",
+      "url": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev/models/dodgeball_yolo11s_1280_bangkok_blue_foam_v2.pt",
+      "size_bytes": 19242010,
+      "sha256": "e7c998e70f65e2f81ad0f97335ff34ea6ed5b0f02f301101451072a9264077ef"
+    },
+    {
+      "id": "bangkok_cloth_pink_v2",
+      "run_name": "dodgeball_yolo11s_1280_bangkok_cloth_pink_v2",
+      "r2_file": "dodgeball_yolo11s_1280_bangkok_cloth_pink_v2.pt",
+      "ball_color": "crimson_pink",
+      "description": "Crimson/pink WDBF cloth ball detector (Bangkok Cloth Ct 1).",
+      "local_rel_path": "runs/dodgeball_yolo11s_1280_bangkok_cloth_pink_v2/weights/best.pt",
+      "url": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev/models/dodgeball_yolo11s_1280_bangkok_cloth_pink_v2.pt",
+      "size_bytes": 19241754,
+      "sha256": "e376d0caab0f8d7f393396fb1e0e73538a70272700f3f09edbc921e68b78718a"
+    }
+  ]
+}

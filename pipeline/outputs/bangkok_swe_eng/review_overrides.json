@@ -1,0 +1,157 @@
+{
+  "matchId": "wc2026-swe-eng",
+  "appliedFromExportedAt": "2026-12-18T12:33:00Z",
+  "set_far_lineups": {
+    "1": [
+      {"slot": "F1", "name": "Khan", "jersey": "38"},
+      {"slot": "F2", "name": "Bostrom", "jersey": "21"},
+      {"slot": "F3", "name": "Johansson", "jersey": "50"},
+      {"slot": "F4", "name": "Bridger", "jersey": "32"},
+      {"slot": "F5", "name": "Wiechel", "jersey": "87"},
+      {"slot": "F6", "name": "Olsson", "jersey": "96"}
+    ],
+    "2": [
+      {"slot": "F1", "name": "Khan", "jersey": "38"},
+      {"slot": "F2", "name": "Bostrom", "jersey": "21"},
+      {"slot": "F3", "name": "Johansson", "jersey": "50"},
+      {"slot": "F4", "name": "Bridger", "jersey": "32"},
+      {"slot": "F5", "name": "Wiechel", "jersey": "87"},
+      {"slot": "F6", "name": "Olsson", "jersey": "96"}
+    ],
+    "4": [
+      {"slot": "F1", "name": "Khan", "jersey": "38"},
+      {"slot": "F2", "name": "Bostrom", "jersey": "21"},
+      {"slot": "F3", "name": "Johansson", "jersey": "50"},
+      {"slot": "F4", "name": "Bridger", "jersey": "32"},
+      {"slot": "F5", "name": "Wiechel", "jersey": "87"},
+      {"slot": "F6", "name": "Olsson", "jersey": "96"}
+    ]
+  },
+  "set_near_lineups": {},
+  "event_overrides": {
+    "wc2026-swe-eng-s01-e03": {
+      "target": "Johansson",
+      "notes": "human_review: #12 Holmes hit Johansson (Olsson countered #12)"
+    },
+    "wc2026-swe-eng-s01-e04": {
+      "thrower": "Olsson",
+      "target": "Holmes",
+      "result": "Hit",
+      "notes": "human_review: confirmed Olsson counter hit on #12 Holmes"
+    },
+    "wc2026-swe-eng-s01-e21": {
+      "thrower": "Olsson",
+      "result": "Hit",
+      "notes": "human_review: confirmed Olsson hit (fumbled catch)"
+    },
+    "wc2026-swe-eng-s01-e28": {
+      "thrower": "Wiechel",
+      "target": "ENG-34",
+      "result": "Hit",
+      "notes": "human_review: confirmed Ludvig Wiechel hit on #34"
+    },
+    "wc2026-swe-eng-s02-e10": {
+      "thrower": "Bridger",
+      "target": "Zareh",
+      "result": "Hit",
+      "notes": "human_review: Jonathan Bridger double-hit (hit #28 Zareh, deflected onto #22 O'Regan)"
+    },
+    "wc2026-swe-eng-s02-e13": {
+      "thrower": "Wiechel",
+      "target": "Gillingham",
+      "result": "Hit",
+      "notes": "human_review: Ludvig Wiechel hit #66 Gillingham (far crossover corrected from Olsson->Skinner)"
+    },
+    "wc2026-swe-eng-s04-e12": {
+      "thrower": "Olsson",
+      "result": "Miss",
+      "isBlock": false,
+      "notes": "human_review: Olsson throw missed both pos 3 & 4 (not a Hit by Khan)"
+    },
+    "wc2026-swe-eng-s04-e13": {
+      "thrower": "Bridger",
+      "target": "O'Regan",
+      "result": "Miss",
+      "notes": "human_review: Jonathan Bridger throw dodged by #22 O'Regan (Whisper heard Johansson, but #50 Trooper exited at 13:24 with 0 SWE catches)"
+    },
+    "wc2026-swe-eng-s04-e15": {
+      "thrower": "Khan",
+      "result": "Hit",
+      "notes": "human_review: confirmed Adnan Khan hit on England pos 3"
+    },
+    "wc2026-swe-eng-s06-e05": {
+      "thrower": "Khan",
+      "target": "ENG-F1",
+      "result": "Hit",
+      "notes": "human_review (Adnan Khan): confirmed Adnan Khan hit on England F1 at 00:41"
+    },
+    "wc2026-swe-eng-s06-e07": {
+      "thrower": "Olsson",
+      "target": "ENG-F6",
+      "result": "Hit",
+      "notes": "human_review (Adnan Khan): Olsson hit on England F6 (walks off right sideline at 00:45-00:47; was misattributed to Johansson Miss)"
+    }
+  },
+  "added_events_by_set": {
+    "2": [
+      {
+        "time_sec": 406.14,
+        "end_t": 406.99,
+        "team": "Sweden",
+        "thrower": "Bridger",
+        "thrower_id": "F4",
+        "target": "O'Regan",
+        "target_id": "N4",
+        "result": "Hit",
+        "is_block": false,
+        "peak_speed_mps": 0.0,
+        "notes": "human_review: second victim of Bridger double-hit (deflected off #28 Zareh fumbled catch)",
+        "human_added": true
+      }
+    ],
+    "4": [
+      {
+        "time_sec": 799.0,
+        "end_t": 799.7,
+        "team": "England",
+        "thrower": "Adejunmobi",
+        "thrower_id": "N3",
+        "target": "Johansson",
+        "target_id": "F3",
+        "result": "Hit",
+        "is_block": false,
+        "peak_speed_mps": 0.0,
+        "notes": "human_review: opening rush hit by #30 Adejunmobi on #50 Michael 'Trooper' Johansson",
+        "human_added": true
+      },
+      {
+        "time_sec": 800.1,
+        "end_t": 801.3,
+        "team": "England",
+        "thrower": "Gillingham",
+        "thrower_id": "N5",
+        "target": "Wiechel",
+        "target_id": "F5",
+        "result": "Hit",
+        "is_block": false,
+        "peak_speed_mps": 0.0,
+        "notes": "human_review: opening rush hit by #66 Gillingham on Ludvig Wiechel",
+        "human_added": true
+      },
+      {
+        "time_sec": 981.7,
+        "end_t": 984.2,
+        "team": "England",
+        "thrower": "O'Regan",
+        "thrower_id": "N4",
+        "target": "Bridger",
+        "target_id": "F4",
+        "result": "Catch",
+        "is_block": false,
+        "peak_speed_mps": 0.0,
+        "notes": "human_review (Adnan Khan): pop-up catch by Jonathan Bridger on far right at 03:11 (O'Regan exits right, Sweden re-enters at 03:13)",
+        "human_added": true
+      }
+    ]
+  }
+}

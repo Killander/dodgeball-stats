@@ -1,0 +1,262 @@
+[
+  {
+    "set_num": 1,
+    "half": 1,
+    "start_sec": 395,
+    "init_sec": 397,
+    "rush_sec": 401,
+    "end_sec": 560,
+    "duration_sec": 165,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 18,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=18s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00204,
+      0.02103
+    ]
+  },
+  {
+    "set_num": 2,
+    "half": 1,
+    "start_sec": 576,
+    "init_sec": 578,
+    "rush_sec": 582,
+    "end_sec": 816,
+    "duration_sec": 240,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 17,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=17s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00152,
+      0.02049
+    ]
+  },
+  {
+    "set_num": 3,
+    "half": 1,
+    "start_sec": 893,
+    "init_sec": 895,
+    "rush_sec": 899,
+    "end_sec": 1005,
+    "duration_sec": 112,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 79,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=79s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00151,
+      0.02146
+    ]
+  },
+  {
+    "set_num": 4,
+    "half": 1,
+    "start_sec": 1024,
+    "init_sec": 1026,
+    "rush_sec": 1030,
+    "end_sec": 1172,
+    "duration_sec": 148,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 21,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=21s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00131,
+      0.02248
+    ]
+  },
+  {
+    "set_num": 5,
+    "half": 1,
+    "start_sec": 1193,
+    "init_sec": 1195,
+    "rush_sec": 1199,
+    "end_sec": 1334,
+    "duration_sec": 141,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 23,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=23s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00132,
+      0.02288
+    ]
+  },
+  {
+    "set_num": 6,
+    "half": 1,
+    "start_sec": 1346,
+    "init_sec": 1348,
+    "rush_sec": 1352,
+    "end_sec": 1519,
+    "duration_sec": 173,
+    "near_team": "England",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 12,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=12s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00156,
+      0.02356
+    ]
+  },
+  {
+    "set_num": 7,
+    "half": 2,
+    "start_sec": 1738,
+    "init_sec": 1740,
+    "rush_sec": 1744,
+    "end_sec": 1851,
+    "duration_sec": 113,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 6,
+    "plateau_len_s": 74,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=74s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.05742,
+      0.00043
+    ]
+  },
+  {
+    "set_num": 8,
+    "half": 2,
+    "start_sec": 1879,
+    "init_sec": 1881,
+    "rush_sec": 1885,
+    "end_sec": 2137,
+    "duration_sec": 258,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 6,
+    "plateau_len_s": 30,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=30s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.06537,
+      0.00142
+    ]
+  },
+  {
+    "set_num": 9,
+    "half": 2,
+    "start_sec": 2223,
+    "init_sec": 2225,
+    "rush_sec": 2229,
+    "end_sec": 2386,
+    "duration_sec": 163,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 6,
+    "plateau_len_s": 88,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=88s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.05279,
+      0.0
+    ]
+  },
+  {
+    "set_num": 10,
+    "half": 2,
+    "start_sec": 2405,
+    "init_sec": 2407,
+    "rush_sec": 2411,
+    "end_sec": 2571,
+    "duration_sec": 166,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 6,
+    "plateau_len_s": 21,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=21s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.06965,
+      0.00013
+    ]
+  },
+  {
+    "set_num": 11,
+    "half": 2,
+    "start_sec": 2679,
+    "init_sec": 2681,
+    "rush_sec": 2685,
+    "end_sec": 2904,
+    "duration_sec": 225,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 6,
+    "plateau_len_s": 110,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=110s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.07447,
+      8e-05
+    ]
+  },
+  {
+    "set_num": 12,
+    "half": 2,
+    "start_sec": 2965,
+    "init_sec": 2967,
+    "rush_sec": 2971,
+    "end_sec": 3095,
+    "duration_sec": 130,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 5,
+    "plateau_len_s": 63,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=63s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.06218,
+      0.00011
+    ]
+  },
+  {
+    "set_num": 13,
+    "half": 2,
+    "start_sec": 3113,
+    "init_sec": 3115,
+    "rush_sec": 3119,
+    "end_sec": 3359,
+    "duration_sec": 246,
+    "near_team": "Sweden",
+    "far_team": "England",
+    "peak_center_balls": 5,
+    "plateau_len_s": 20,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=20s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.07006,
+      0.00023
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "set_num": 1,
+    "half": 1,
+    "start_sec": 15,
+    "init_sec": 17,
+    "rush_sec": 21,
+    "end_sec": 220,
+    "duration_sec": 205,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 3,
+    "plateau_len_s": 2,
+    "confidence": "med",
+    "notes": "auto_rush(peak=3, plat=2s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.098,
+      0.02114
+    ]
+  },
+  {
+    "set_num": 2,
+    "half": 1,
+    "start_sec": 224,
+    "init_sec": 226,
+    "rush_sec": 230,
+    "end_sec": 359,
+    "duration_sec": 135,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 4,
+    "plateau_len_s": 6,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=6s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.08719,
+      0.03493
+    ]
+  },
+  {
+    "set_num": 3,
+    "half": 1,
+    "start_sec": 370,
+    "init_sec": 372,
+    "rush_sec": 376,
+    "end_sec": 508,
+    "duration_sec": 138,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 5,
+    "plateau_len_s": 13,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=13s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.09938,
+      0.01801
+    ]
+  },
+  {
+    "set_num": 4,
+    "half": 1,
+    "start_sec": 519,
+    "init_sec": 521,
+    "rush_sec": 525,
+    "end_sec": 637,
+    "duration_sec": 118,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 6,
+    "plateau_len_s": 13,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=13s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.10017,
+      0.02777
+    ]
+  },
+  {
+    "set_num": 5,
+    "half": 1,
+    "start_sec": 647,
+    "init_sec": 649,
+    "rush_sec": 653,
+    "end_sec": 930,
+    "duration_sec": 283,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 6,
+    "plateau_len_s": 12,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=12s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.09595,
+      0.02733
+    ]
+  },
+  {
+    "set_num": 6,
+    "half": 1,
+    "start_sec": 941,
+    "init_sec": 943,
+    "rush_sec": 947,
+    "end_sec": 1107,
+    "duration_sec": 166,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 6,
+    "plateau_len_s": 13,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=13s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.0633,
+      0.00015
+    ]
+  },
+  {
+    "set_num": 7,
+    "half": 1,
+    "start_sec": 1108,
+    "init_sec": 1110,
+    "rush_sec": 1114,
+    "end_sec": 1315,
+    "duration_sec": 207,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 4,
+    "plateau_len_s": 2,
+    "confidence": "med",
+    "notes": "auto_rush(peak=4, plat=2s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.08056,
+      0.00062
+    ]
+  },
+  {
+    "set_num": 8,
+    "half": 1,
+    "start_sec": 1322,
+    "init_sec": 1324,
+    "rush_sec": 1328,
+    "end_sec": 1428,
+    "duration_sec": 106,
+    "near_team": "Sweden",
+    "far_team": "India",
+    "peak_center_balls": 6,
+    "plateau_len_s": 9,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=9s)",
+    "auto_swe_side_raw": "near",
+    "auto_yellow_scores": [
+      0.08147,
+      0.00082
+    ]
+  },
+  {
+    "set_num": 9,
+    "half": 2,
+    "start_sec": 1760,
+    "init_sec": 1762,
+    "rush_sec": 1766,
+    "end_sec": 2048,
+    "duration_sec": 288,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 4,
+    "plateau_len_s": 3,
+    "confidence": "high",
+    "notes": "auto_rush(peak=4, plat=3s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00143,
+      0.01689
+    ]
+  },
+  {
+    "set_num": 10,
+    "half": 2,
+    "start_sec": 2058,
+    "init_sec": 2060,
+    "rush_sec": 2064,
+    "end_sec": 2219,
+    "duration_sec": 161,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 11,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=11s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00535,
+      0.01653
+    ]
+  },
+  {
+    "set_num": 11,
+    "half": 2,
+    "start_sec": 2233,
+    "init_sec": 2235,
+    "rush_sec": 2239,
+    "end_sec": 2408,
+    "duration_sec": 175,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 16,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=16s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00247,
+      0.02711
+    ]
+  },
+  {
+    "set_num": 12,
+    "half": 2,
+    "start_sec": 2424,
+    "init_sec": 2426,
+    "rush_sec": 2430,
+    "end_sec": 2656,
+    "duration_sec": 232,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 18,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=18s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00171,
+      0.01918
+    ]
+  },
+  {
+    "set_num": 13,
+    "half": 2,
+    "start_sec": 2672,
+    "init_sec": 2674,
+    "rush_sec": 2678,
+    "end_sec": 2884,
+    "duration_sec": 212,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 6,
+    "plateau_len_s": 18,
+    "confidence": "high",
+    "notes": "auto_rush(peak=6, plat=18s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.00228,
+      0.02192
+    ]
+  },
+  {
+    "set_num": 14,
+    "half": 2,
+    "start_sec": 2902,
+    "init_sec": 2904,
+    "rush_sec": 2908,
+    "end_sec": 3068,
+    "duration_sec": 166,
+    "near_team": "India",
+    "far_team": "Sweden",
+    "peak_center_balls": 5,
+    "plateau_len_s": 20,
+    "confidence": "high",
+    "notes": "auto_rush(peak=5, plat=20s)",
+    "auto_swe_side_raw": "far",
+    "auto_yellow_scores": [
+      0.0043,
+      0.01734
+    ]
+  }
+]
