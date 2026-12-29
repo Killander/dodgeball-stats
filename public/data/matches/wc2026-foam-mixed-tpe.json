@@ -6,15 +6,19 @@
   "date": "2026-12-09",
   "venue": "Ct 4 \u2014 Union Hall, Bangkok",
   "courtName": "Ct 4",
-  "reviewStatus": "film-only",
+  "reviewStatus": "auto-draft",
   "officialResult": "L",
   "officialScore": "3\u20138",
+  "viterbiMatched": 13,
+  "viterbiTotal": 89,
+  "sweNearOcrCoverage": 1.0,
+  "swedenBallShare": 0.547,
+  "queueFile": "/data/queues/wc2026-foam-mixed-tpe.json",
   "focusTeamId": "sweden",
   "teamAId": "sweden",
   "teamBId": "chinese-taipei",
-  "originalVideoUrl": "",
-  "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
-  "pipelineVersion": "Raw Film",
+  "originalVideoUrl": "https://drive.google.com/drive/search?q=Sweden%20vs%20Chinese%20Taipei%20[Foam%20Mixed%20-%20YT%20UxJHeTEqV0c]",
+  "pipelineVersion": "DodgeballVision v2.4",
   "court": {
     "lengthM": 18.0,
     "widthM": 9.0,
@@ -22,45 +26,2719 @@
   },
   "teamTotals": {
     "sweden": {
-      "throws": 0,
-      "hits": 0,
-      "blocksMade": 0,
-      "catchesMade": 0,
-      "misses": 0,
-      "hitRate": 0.0
+      "throws": 53,
+      "hits": 3,
+      "blocksMade": 7,
+      "catchesMade": 4,
+      "misses": 43,
+      "hitRate": 0.057
     },
     "chinese-taipei": {
-      "throws": 0,
-      "hits": 0,
-      "blocksMade": 0,
-      "catchesMade": 0,
-      "misses": 0,
-      "hitRate": 0.0
+      "throws": 57,
+      "hits": 9,
+      "blocksMade": 4,
+      "catchesMade": 4,
+      "misses": 39,
+      "hitRate": 0.158
     }
   },
   "sets": [
     {
       "setNum": 1,
       "half": 1,
-      "startSec": 0.0,
-      "rushSec": 0.0,
-      "endSec": 3414.0,
-      "durationSec": 3414,
-      "playDurationSec": 3414.0,
+      "startSec": 487.0,
+      "rushSec": 493.0,
+      "endSec": 620.0,
+      "durationSec": 133,
+      "playDurationSec": 127.0,
       "nearTeamId": "sweden",
       "farTeamId": "chinese-taipei",
-      "videoFile": "full_match.mp4",
-      "label": "Full Match",
-      "notes": "",
-      "nearLineup": [],
+      "winnerTeamId": "draw",
+      "swedenBallShare": 0.964,
+      "videoFile": "set01_verified.mp4",
+      "notes": "H1 S01 visually verified from YT UxJHeTEqV0c",
+      "nearLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-95-lundgren",
+          "name": "Lundgren",
+          "jersey": "95",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N6"
+        }
+      ],
       "farLineup": [],
+      "playerStints": {
+        "swe-38-khan": {
+          "courtTimeSec": 38.3,
+          "setDurationSec": 127.0,
+          "survivalPct": 0.302,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              38.3
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 127.0,
+          "setDurationSec": 127.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              127.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-95-lundgren": {
+          "courtTimeSec": 124.2,
+          "setDurationSec": 127.0,
+          "survivalPct": 0.978,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              124.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 29.5,
+          "setDurationSec": 127.0,
+          "survivalPct": 0.232,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              29.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-66-rollfelt": {
+          "courtTimeSec": 89.2,
+          "setDurationSec": 127.0,
+          "survivalPct": 0.702,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              89.2
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 25.9,
+          "setDurationSec": 127.0,
+          "survivalPct": 0.204,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              25.9
+            ]
+          ],
+          "side": "near"
+        }
+      },
       "teamStats": {
         "sweden": {
-          "throws": 0,
+          "throws": 4,
           "hits": 0,
           "blocksMade": 0,
           "catchesMade": 0,
+          "misses": 3,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 7,
+          "hits": 2,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 5,
+          "hitRate": 0.286
+        }
+      },
+      "viterbiHitsCount": 8,
+      "unmatchedViterbiCount": 6,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 487.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 492.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 493.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 494.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 24.5,
+          "matchSec": 511.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 29.5,
+          "matchSec": 516.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 31.5,
+          "matchSec": 518.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 41.5,
+          "matchSec": 528.5,
+          "teamA": 3,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 101.5,
+          "matchSec": 588.5,
+          "teamA": 2,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 133.0,
+          "matchSec": 620.0,
+          "teamA": 2,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 2,
+      "half": 1,
+      "startSec": 670.0,
+      "rushSec": 676.0,
+      "endSec": 822.0,
+      "durationSec": 152,
+      "playDurationSec": 146.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "chinese-taipei",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.941,
+      "videoFile": "set02_verified.mp4",
+      "notes": "H1 S02 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-95-lundgren",
+          "name": "Lundgren",
+          "jersey": "95",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 91.0,
+          "setDurationSec": 146.0,
+          "survivalPct": 0.623,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              80.7
+            ],
+            [
+              135.7,
+              146.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 146.0,
+          "setDurationSec": 146.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              146.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-95-lundgren": {
+          "courtTimeSec": 146.0,
+          "setDurationSec": 146.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              146.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 113.4,
+          "setDurationSec": 146.0,
+          "survivalPct": 0.777,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              105.7
+            ],
+            [
+              138.3,
+              146.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-66-rollfelt": {
+          "courtTimeSec": 131.7,
+          "setDurationSec": 146.0,
+          "survivalPct": 0.902,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              68.5
+            ],
+            [
+              82.8,
+              146.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 91.6,
+          "setDurationSec": 146.0,
+          "survivalPct": 0.627,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              86.6
+            ],
+            [
+              138.3,
+              143.2
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 8,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 6,
+          "hitRate": 0.125
+        }
+      },
+      "viterbiHitsCount": 6,
+      "unmatchedViterbiCount": 5,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 670.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 675.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 676.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 677.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 75.5,
+          "matchSec": 745.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 81.5,
+          "matchSec": 751.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 86.5,
+          "matchSec": 756.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 139.5,
+          "matchSec": 809.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 152.0,
+          "matchSec": 822.0,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 3,
+      "half": 1,
+      "startSec": 838.0,
+      "rushSec": 844.0,
+      "endSec": 1058.0,
+      "durationSec": 220,
+      "playDurationSec": 214.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "chinese-taipei",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.972,
+      "videoFile": "set03_verified.mp4",
+      "notes": "H1 S03 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-95-lundgren",
+          "name": "Lundgren",
+          "jersey": "95",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-38-khan": {
+          "courtTimeSec": 26.1,
+          "setDurationSec": 214.0,
+          "survivalPct": 0.122,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              26.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 214.0,
+          "setDurationSec": 214.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              214.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-66-rollfelt": {
+          "courtTimeSec": 214.0,
+          "setDurationSec": 214.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              214.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 214.0,
+          "setDurationSec": 214.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              214.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 159.9,
+          "setDurationSec": 214.0,
+          "survivalPct": 0.747,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              159.9
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-95-lundgren": {
+          "courtTimeSec": 214.0,
+          "setDurationSec": 214.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              214.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 1,
           "misses": 0,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 10,
+          "hits": 1,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 6,
+          "hitRate": 0.1
+        }
+      },
+      "viterbiHitsCount": 7,
+      "unmatchedViterbiCount": 5,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 838.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 843.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 844.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 845.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 30.5,
+          "matchSec": 868.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 120.5,
+          "matchSec": 958.5,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 158.5,
+          "matchSec": 996.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 193.5,
+          "matchSec": 1031.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 201.5,
+          "matchSec": 1039.5,
+          "teamA": 4,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 210.5,
+          "matchSec": 1048.5,
+          "teamA": 5,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 220.0,
+          "matchSec": 1058.0,
+          "teamA": 5,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 4,
+      "half": 1,
+      "startSec": 1072.0,
+      "rushSec": 1078.0,
+      "endSec": 1342.0,
+      "durationSec": 270,
+      "playDurationSec": 264.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "chinese-taipei",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.959,
+      "videoFile": "set04_verified.mp4",
+      "notes": "H1 S04 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-95-lundgren",
+          "name": "Lundgren",
+          "jersey": "95",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 56.5,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.214,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              56.5
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 250.4,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.948,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              81.0
+            ],
+            [
+              94.6,
+              264.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-95-lundgren": {
+          "courtTimeSec": 145.1,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.55,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              123.4
+            ],
+            [
+              134.2,
+              155.9
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-66-rollfelt": {
+          "courtTimeSec": 80.7,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.306,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              47.7
+            ],
+            [
+              56.6,
+              89.6
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 180.8,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.685,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              180.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 163.8,
+          "setDurationSec": 264.0,
+          "survivalPct": 0.62,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              70.8
+            ],
+            [
+              123.4,
+              216.4
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 4,
+          "hits": 1,
+          "blocksMade": 2,
+          "catchesMade": 1,
+          "misses": 3,
+          "hitRate": 0.25
+        },
+        "chinese-taipei": {
+          "throws": 10,
+          "hits": 2,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 6,
+          "hitRate": 0.2
+        }
+      },
+      "viterbiHitsCount": 7,
+      "unmatchedViterbiCount": 4,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1072.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 1077.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1078.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 1079.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 57.5,
+          "matchSec": 1129.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 79.5,
+          "matchSec": 1151.5,
+          "teamA": 4,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 81.5,
+          "matchSec": 1153.5,
+          "teamA": 3,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 82.5,
+          "matchSec": 1154.5,
+          "teamA": 3,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 117.5,
+          "matchSec": 1189.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 200.5,
+          "matchSec": 1272.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 207.5,
+          "matchSec": 1279.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 235.5,
+          "matchSec": 1307.5,
+          "teamA": 3,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 270.0,
+          "matchSec": 1342.0,
+          "teamA": 3,
+          "teamB": 2,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 5,
+      "half": 1,
+      "startSec": 1359.0,
+      "rushSec": 1365.0,
+      "endSec": 1635.0,
+      "durationSec": 276,
+      "playDurationSec": 270.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "chinese-taipei",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.951,
+      "videoFile": "set05_verified.mp4",
+      "notes": "H1 S05 visually verified (followed by Sweden huddle)",
+      "nearLineup": [
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-95-lundgren",
+          "name": "Lundgren",
+          "jersey": "95",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-38-khan",
+          "name": "Khan",
+          "jersey": "38",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-96-olsson": {
+          "courtTimeSec": 206.8,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.766,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              178.8
+            ],
+            [
+              242.0,
+              270.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 209.8,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.777,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              179.7
+            ],
+            [
+              239.8,
+              270.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-66-rollfelt": {
+          "courtTimeSec": 123.6,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.458,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              91.2
+            ],
+            [
+              237.6,
+              270.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-95-lundgren": {
+          "courtTimeSec": 257.0,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.952,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              231.3
+            ],
+            [
+              244.2,
+              270.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 30.8,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.114,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              30.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-38-khan": {
+          "courtTimeSec": 200.4,
+          "setDurationSec": 270.0,
+          "survivalPct": 0.742,
+          "survived": true,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              15.8
+            ],
+            [
+              85.4,
+              270.0
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 2,
+          "catchesMade": 2,
+          "misses": 1,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 9,
+          "hits": 1,
+          "blocksMade": 1,
+          "catchesMade": 2,
+          "misses": 5,
+          "hitRate": 0.111
+        }
+      },
+      "viterbiHitsCount": 7,
+      "unmatchedViterbiCount": 6,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1359.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 1364.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1365.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 1366.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 20.5,
+          "matchSec": 1379.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 21.5,
+          "matchSec": 1380.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 56.5,
+          "matchSec": 1415.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 111.5,
+          "matchSec": 1470.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 171.5,
+          "matchSec": 1530.5,
+          "teamA": 3,
+          "teamB": 3,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 228.5,
+          "matchSec": 1587.5,
+          "teamA": 2,
+          "teamB": 4,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 239.5,
+          "matchSec": 1598.5,
+          "teamA": 3,
+          "teamB": 3,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 240.5,
+          "matchSec": 1599.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 243.5,
+          "matchSec": 1602.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 246.5,
+          "matchSec": 1605.5,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 276.0,
+          "matchSec": 1635.0,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 6,
+      "half": 1,
+      "startSec": 1710.0,
+      "rushSec": 1716.0,
+      "endSec": 1894.0,
+      "durationSec": 184,
+      "playDurationSec": 178.0,
+      "nearTeamId": "sweden",
+      "farTeamId": "chinese-taipei",
+      "winnerTeamId": "chinese-taipei",
+      "swedenBallShare": 0.951,
+      "videoFile": "set06_verified.mp4",
+      "notes": "H1 S06 visually verified (halftime at 1895s)",
+      "nearLineup": [
+        {
+          "playerId": "swe-66-rollfelt",
+          "name": "Rollfelt",
+          "jersey": "66",
+          "slot": "N1"
+        },
+        {
+          "playerId": "swe-16-ohrn",
+          "name": "\u00d6hrn",
+          "jersey": "16",
+          "slot": "N2"
+        },
+        {
+          "playerId": "swe-88-wardrop",
+          "name": "Wardrop",
+          "jersey": "88",
+          "slot": "N3"
+        },
+        {
+          "playerId": "swe-96-olsson",
+          "name": "Olsson",
+          "jersey": "96",
+          "slot": "N4"
+        },
+        {
+          "playerId": "swe-21-bostrom",
+          "name": "Bostr\u00f6m",
+          "jersey": "21",
+          "slot": "N5"
+        },
+        {
+          "playerId": "swe-50-johansson",
+          "name": "Johansson",
+          "jersey": "50",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "swe-66-rollfelt": {
+          "courtTimeSec": 93.7,
+          "setDurationSec": 178.0,
+          "survivalPct": 0.526,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              93.7
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-16-ohrn": {
+          "courtTimeSec": 88.8,
+          "setDurationSec": 178.0,
+          "survivalPct": 0.499,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              88.8
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-88-wardrop": {
+          "courtTimeSec": 88.0,
+          "setDurationSec": 178.0,
+          "survivalPct": 0.494,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              88.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-96-olsson": {
+          "courtTimeSec": 14.1,
+          "setDurationSec": 178.0,
+          "survivalPct": 0.079,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              14.1
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-21-bostrom": {
+          "courtTimeSec": 178.0,
+          "setDurationSec": 178.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              178.0
+            ]
+          ],
+          "side": "near"
+        },
+        "swe-50-johansson": {
+          "courtTimeSec": 31.9,
+          "setDurationSec": 178.0,
+          "survivalPct": 0.179,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              31.9
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 3,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 9,
+          "hits": 2,
+          "blocksMade": 1,
+          "catchesMade": 0,
+          "misses": 7,
+          "hitRate": 0.222
+        }
+      },
+      "viterbiHitsCount": 8,
+      "unmatchedViterbiCount": 6,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 1710.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 1715.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 1716.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 1717.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 18.5,
+          "matchSec": 1728.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 74.5,
+          "matchSec": 1784.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 94.5,
+          "matchSec": 1804.5,
+          "teamA": 3,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 97.5,
+          "matchSec": 1807.5,
+          "teamA": 2,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 159.5,
+          "matchSec": 1869.5,
+          "teamA": 1,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 184.0,
+          "matchSec": 1894.0,
+          "teamA": 1,
+          "teamB": 3,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 7,
+      "half": 2,
+      "startSec": 2080.0,
+      "rushSec": 2086.0,
+      "endSec": 2468.0,
+      "durationSec": 388,
+      "playDurationSec": 382.0,
+      "nearTeamId": "chinese-taipei",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.058,
+      "videoFile": "set07_verified.mp4",
+      "notes": "H2 S07 visually verified (full set to 2468s)",
+      "nearLineup": [
+        {
+          "playerId": "chi-00-chi-n1",
+          "name": "CHI-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "chi-00-chi-n2",
+          "name": "CHI-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "chi-00-chi-n3",
+          "name": "CHI-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "chi-00-chi-n4",
+          "name": "CHI-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "chi-00-chi-n5",
+          "name": "CHI-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "chi-00-chi-n6",
+          "name": "CHI-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "chi-00-chi-n1": {
+          "courtTimeSec": 110.8,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.29,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              110.8
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n2": {
+          "courtTimeSec": 39.4,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.103,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              16.6
+            ],
+            [
+              240.7,
+              263.5
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n3": {
+          "courtTimeSec": 143.9,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.377,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              143.9
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n4": {
+          "courtTimeSec": 232.6,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.609,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              232.6
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n5": {
+          "courtTimeSec": 233.2,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.61,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              233.2
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n6": {
+          "courtTimeSec": 0,
+          "setDurationSec": 382.0,
+          "survivalPct": 0.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 10,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 10,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 6,
+      "unmatchedViterbiCount": 6,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2080.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 2085.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 2086.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 2086.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 2087.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 8.5,
+          "matchSec": 2088.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 16.5,
+          "matchSec": 2096.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 124.5,
+          "matchSec": 2204.5,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 192.5,
+          "matchSec": 2272.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 229.5,
+          "matchSec": 2309.5,
+          "teamA": 4,
+          "teamB": 2,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 236.5,
+          "matchSec": 2316.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 254.5,
+          "matchSec": 2334.5,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 388.0,
+          "matchSec": 2468.0,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 8,
+      "half": 2,
+      "startSec": 2502.0,
+      "rushSec": 2508.0,
+      "endSec": 2848.0,
+      "durationSec": 346,
+      "playDurationSec": 340.0,
+      "nearTeamId": "chinese-taipei",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.078,
+      "videoFile": "set08_verified.mp4",
+      "notes": "H2 S08 visually verified (full set to 2848s)",
+      "nearLineup": [
+        {
+          "playerId": "chi-00-chi-n1",
+          "name": "CHI-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "chi-00-chi-n2",
+          "name": "CHI-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "chi-00-chi-n3",
+          "name": "CHI-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "chi-00-chi-n4",
+          "name": "CHI-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "chi-00-chi-n5",
+          "name": "CHI-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "chi-00-chi-n6",
+          "name": "CHI-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "chi-00-chi-n1": {
+          "courtTimeSec": 138.7,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.408,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              138.7
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n2": {
+          "courtTimeSec": 266.1,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.783,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              266.1
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n3": {
+          "courtTimeSec": 2.4,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.007,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n4": {
+          "courtTimeSec": 2.4,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.007,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n5": {
+          "courtTimeSec": 2.4,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.007,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n6": {
+          "courtTimeSec": 2.4,
+          "setDurationSec": 340.0,
+          "survivalPct": 0.007,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 7,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 6,
+          "hitRate": 0.143
+        },
+        "chinese-taipei": {
+          "throws": 2,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 11,
+      "unmatchedViterbiCount": 10,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2502.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 2507.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 2508.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 2509.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 8.5,
+          "matchSec": 2510.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 2511.5,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 66.5,
+          "matchSec": 2568.5,
+          "teamA": 6,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 218.5,
+          "matchSec": 2720.5,
+          "teamA": 5,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 220.5,
+          "matchSec": 2722.5,
+          "teamA": 4,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 221.5,
+          "matchSec": 2723.5,
+          "teamA": 3,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 222.5,
+          "matchSec": 2724.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 223.5,
+          "matchSec": 2725.5,
+          "teamA": 1,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 346.0,
+          "matchSec": 2848.0,
+          "teamA": 1,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 9,
+      "half": 2,
+      "startSec": 2946.0,
+      "rushSec": 2952.0,
+      "endSec": 3235.0,
+      "durationSec": 289,
+      "playDurationSec": 283.0,
+      "nearTeamId": "chinese-taipei",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.032,
+      "videoFile": "set09_verified.mp4",
+      "notes": "H2 S09 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "chi-00-chi-n1",
+          "name": "CHI-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "chi-00-chi-n2",
+          "name": "CHI-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "chi-00-chi-n3",
+          "name": "CHI-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "chi-00-chi-n4",
+          "name": "CHI-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "chi-00-chi-n5",
+          "name": "CHI-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "chi-00-chi-n6",
+          "name": "CHI-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "chi-00-chi-n1": {
+          "courtTimeSec": 20.2,
+          "setDurationSec": 283.0,
+          "survivalPct": 0.071,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              20.2
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n2": {
+          "courtTimeSec": 147.2,
+          "setDurationSec": 283.0,
+          "survivalPct": 0.52,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              16.4
+            ],
+            [
+              61.3,
+              192.0
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n3": {
+          "courtTimeSec": 17.4,
+          "setDurationSec": 283.0,
+          "survivalPct": 0.061,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              17.4
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n4": {
+          "courtTimeSec": 55.5,
+          "setDurationSec": 283.0,
+          "survivalPct": 0.196,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              55.5
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n5": {
+          "courtTimeSec": 283.0,
+          "setDurationSec": 283.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              283.0
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n6": {
+          "courtTimeSec": 0,
+          "setDurationSec": 283.0,
+          "survivalPct": 0.0,
+          "survived": false,
+          "reentries": 0,
+          "stints": [],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 8,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 8,
+          "hitRate": 0.0
+        },
+        "chinese-taipei": {
+          "throws": 1,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 1,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 9,
+      "unmatchedViterbiCount": 9,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 2946.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 2951.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 2951.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 2952.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 2953.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 8.5,
+          "matchSec": 2954.5,
+          "teamA": 4,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 2955.5,
+          "teamA": 3,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 14.5,
+          "matchSec": 2960.5,
+          "teamA": 3,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 15.5,
+          "matchSec": 2961.5,
+          "teamA": 3,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 187.5,
+          "matchSec": 3133.5,
+          "teamA": 4,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 240.5,
+          "matchSec": 3186.5,
+          "teamA": 3,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 245.5,
+          "matchSec": 3191.5,
+          "teamA": 3,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 289.0,
+          "matchSec": 3235.0,
+          "teamA": 3,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 10,
+      "half": 2,
+      "startSec": 3308.0,
+      "rushSec": 3314.0,
+      "endSec": 3660.0,
+      "durationSec": 352,
+      "playDurationSec": 346.0,
+      "nearTeamId": "chinese-taipei",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.071,
+      "videoFile": "set10_verified.mp4",
+      "notes": "H2 S10 visually verified",
+      "nearLineup": [
+        {
+          "playerId": "chi-00-chi-n1",
+          "name": "CHI-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "chi-00-chi-n2",
+          "name": "CHI-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "chi-00-chi-n3",
+          "name": "CHI-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "chi-00-chi-n4",
+          "name": "CHI-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "chi-00-chi-n5",
+          "name": "CHI-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "chi-00-chi-n6",
+          "name": "CHI-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "chi-00-chi-n1": {
+          "courtTimeSec": 8.1,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.023,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              8.1
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n2": {
+          "courtTimeSec": 36.5,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.105,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              23.4
+            ],
+            [
+              279.2,
+              292.3
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n3": {
+          "courtTimeSec": 30.7,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.089,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              30.7
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n4": {
+          "courtTimeSec": 2.4,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.007,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n5": {
+          "courtTimeSec": 32.1,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.093,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ],
+            [
+              152.8,
+              182.5
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n6": {
+          "courtTimeSec": 20.2,
+          "setDurationSec": 346.0,
+          "survivalPct": 0.058,
+          "survived": false,
+          "reentries": 1,
+          "stints": [
+            [
+              0.0,
+              2.4
+            ],
+            [
+              255.0,
+              272.8
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 8,
+          "hits": 1,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 6,
+          "hitRate": 0.125
+        },
+        "chinese-taipei": {
+          "throws": 0,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 1,
+          "misses": 0,
+          "hitRate": 0.0
+        }
+      },
+      "viterbiHitsCount": 10,
+      "unmatchedViterbiCount": 9,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 3308.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 5.5,
+          "matchSec": 3313.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 3314.5,
+          "teamA": 6,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 3315.5,
+          "teamA": 6,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 8.5,
+          "matchSec": 3316.5,
+          "teamA": 6,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 3317.5,
+          "teamA": 6,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 10.5,
+          "matchSec": 3318.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 46.5,
+          "matchSec": 3354.5,
+          "teamA": 4,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 58.5,
+          "matchSec": 3366.5,
+          "teamA": 4,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 158.5,
+          "matchSec": 3466.5,
+          "teamA": 3,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 180.5,
+          "matchSec": 3488.5,
+          "teamA": 3,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 209.5,
+          "matchSec": 3517.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 256.5,
+          "matchSec": 3564.5,
+          "teamA": 1,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 270.5,
+          "matchSec": 3578.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 282.5,
+          "matchSec": 3590.5,
+          "teamA": 1,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 310.5,
+          "matchSec": 3618.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 352.0,
+          "matchSec": 3660.0,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
+    },
+    {
+      "setNum": 11,
+      "half": 2,
+      "startSec": 3695.0,
+      "rushSec": 3702.0,
+      "endSec": 3845.0,
+      "durationSec": 150,
+      "playDurationSec": 143.0,
+      "nearTeamId": "chinese-taipei",
+      "farTeamId": "sweden",
+      "winnerTeamId": "sweden",
+      "swedenBallShare": 0.035,
+      "videoFile": "set11_verified.mp4",
+      "notes": "H2 S11 final set visually verified (handshakes at 3850s)",
+      "nearLineup": [
+        {
+          "playerId": "chi-00-chi-n1",
+          "name": "CHI-N1",
+          "jersey": "",
+          "slot": "N1"
+        },
+        {
+          "playerId": "chi-00-chi-n2",
+          "name": "CHI-N2",
+          "jersey": "",
+          "slot": "N2"
+        },
+        {
+          "playerId": "chi-00-chi-n3",
+          "name": "CHI-N3",
+          "jersey": "",
+          "slot": "N3"
+        },
+        {
+          "playerId": "chi-00-chi-n4",
+          "name": "CHI-N4",
+          "jersey": "",
+          "slot": "N4"
+        },
+        {
+          "playerId": "chi-00-chi-n5",
+          "name": "CHI-N5",
+          "jersey": "",
+          "slot": "N5"
+        },
+        {
+          "playerId": "chi-00-chi-n6",
+          "name": "CHI-N6",
+          "jersey": "",
+          "slot": "N6"
+        }
+      ],
+      "farLineup": [],
+      "playerStints": {
+        "chi-00-chi-n1": {
+          "courtTimeSec": 4.0,
+          "setDurationSec": 143.0,
+          "survivalPct": 0.028,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              4.0
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n2": {
+          "courtTimeSec": 143.0,
+          "setDurationSec": 143.0,
+          "survivalPct": 1.0,
+          "survived": true,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              143.0
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n3": {
+          "courtTimeSec": 0.1,
+          "setDurationSec": 143.0,
+          "survivalPct": 0.001,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              0.1
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n4": {
+          "courtTimeSec": 49.9,
+          "setDurationSec": 143.0,
+          "survivalPct": 0.349,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              49.9
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n5": {
+          "courtTimeSec": 1.7,
+          "setDurationSec": 143.0,
+          "survivalPct": 0.012,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              1.7
+            ]
+          ],
+          "side": "near"
+        },
+        "chi-00-chi-n6": {
+          "courtTimeSec": 1.5,
+          "setDurationSec": 143.0,
+          "survivalPct": 0.01,
+          "survived": false,
+          "reentries": 0,
+          "stints": [
+            [
+              0.0,
+              1.5
+            ]
+          ],
+          "side": "near"
+        }
+      },
+      "teamStats": {
+        "sweden": {
+          "throws": 2,
+          "hits": 0,
+          "blocksMade": 0,
+          "catchesMade": 0,
+          "misses": 2,
           "hitRate": 0.0
         },
         "chinese-taipei": {
@@ -72,10 +2750,4400 @@
           "hitRate": 0.0
         }
       },
-      "viterbiHitsCount": 0,
-      "unmatchedViterbiCount": 0,
-      "momentum": []
+      "viterbiHitsCount": 10,
+      "unmatchedViterbiCount": 10,
+      "momentum": [
+        {
+          "clipSec": 0.0,
+          "matchSec": 3695.0,
+          "teamA": 6,
+          "teamB": 6,
+          "kind": "Start"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 3701.5,
+          "teamA": 6,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 6.5,
+          "matchSec": 3701.5,
+          "teamA": 5,
+          "teamB": 5,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 7.5,
+          "matchSec": 3702.5,
+          "teamA": 5,
+          "teamB": 4,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 8.5,
+          "matchSec": 3703.5,
+          "teamA": 5,
+          "teamB": 3,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 9.5,
+          "matchSec": 3704.5,
+          "teamA": 5,
+          "teamB": 2,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 10.5,
+          "matchSec": 3705.5,
+          "teamA": 5,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 21.5,
+          "matchSec": 3716.5,
+          "teamA": 4,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 23.5,
+          "matchSec": 3718.5,
+          "teamA": 3,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 39.5,
+          "matchSec": 3734.5,
+          "teamA": 2,
+          "teamB": 1,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 51.5,
+          "matchSec": 3746.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Hit"
+        },
+        {
+          "clipSec": 62.5,
+          "matchSec": 3757.5,
+          "teamA": 1,
+          "teamB": 1,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 121.5,
+          "matchSec": 3816.5,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "Catch"
+        },
+        {
+          "clipSec": 150.0,
+          "matchSec": 3845.0,
+          "teamA": 2,
+          "teamB": 0,
+          "kind": "End"
+        }
+      ]
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 509.29,
+      "clipTimeSec": 22.29,
+      "endClipTimeSec": 22.56,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 17.8,
+      "startCourtM": [
+        9.2,
+        5.13
+      ],
+      "endCourtM": [
+        17.46,
+        4.48
+      ],
+      "normStartM": [
+        9.2,
+        5.13
+      ],
+      "normEndM": [
+        17.46,
+        4.48
+      ],
+      "notes": "viterbi_hit(elim=516.5s,dt=6.9s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 537.82,
+      "clipTimeSec": 50.82,
+      "endClipTimeSec": 50.97,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 22.7,
+      "startCourtM": [
+        16.24,
+        4.31
+      ],
+      "endCourtM": [
+        8.51,
+        5.67
+      ],
+      "normStartM": [
+        1.76,
+        4.69
+      ],
+      "normEndM": [
+        9.49,
+        3.33
+      ],
+      "notes": "block_phys(d_end=25,ry=0.19,hold=0,defl=1,stop=0,reb=1,ang=93)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 537.89,
+      "clipTimeSec": 50.89,
+      "endClipTimeSec": 51.4,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.3,
+      "startCourtM": [
+        2.32,
+        7.98
+      ],
+      "endCourtM": [
+        17.01,
+        8.08
+      ],
+      "normStartM": [
+        2.32,
+        7.98
+      ],
+      "normEndM": [
+        17.01,
+        8.08
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 552.84,
+      "clipTimeSec": 65.84,
+      "endClipTimeSec": 66.1,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Rollfelt",
+      "targetPlayerId": "swe-66-rollfelt",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.0,
+      "startCourtM": [
+        7.7,
+        1.89
+      ],
+      "endCourtM": [
+        16.58,
+        5.28
+      ],
+      "normStartM": [
+        7.7,
+        1.89
+      ],
+      "normEndM": [
+        16.58,
+        5.28
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 564.31,
+      "clipTimeSec": 77.31,
+      "endClipTimeSec": 77.91,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.2,
+      "startCourtM": [
+        16.04,
+        3.64
+      ],
+      "endCourtM": [
+        4.42,
+        7.61
+      ],
+      "normStartM": [
+        1.96,
+        5.36
+      ],
+      "normEndM": [
+        13.58,
+        1.39
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 571.62,
+      "clipTimeSec": 84.62,
+      "endClipTimeSec": 85.1,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.0,
+      "startCourtM": [
+        17.18,
+        4.05
+      ],
+      "endCourtM": [
+        8.76,
+        6.67
+      ],
+      "normStartM": [
+        0.82,
+        4.95
+      ],
+      "normEndM": [
+        9.24,
+        2.33
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 584.93,
+      "clipTimeSec": 97.93,
+      "endClipTimeSec": 98.43,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 19.3,
+      "startCourtM": [
+        8.86,
+        4.44
+      ],
+      "endCourtM": [
+        17.22,
+        7.77
+      ],
+      "normStartM": [
+        8.86,
+        4.44
+      ],
+      "normEndM": [
+        17.22,
+        7.77
+      ],
+      "notes": "viterbi_hit(elim=588.5s,dt=3.1s,dpx=4)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 585.59,
+      "clipTimeSec": 98.59,
+      "endClipTimeSec": 98.87,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.0,
+      "startCourtM": [
+        4.55,
+        8.8
+      ],
+      "endCourtM": [
+        17.25,
+        7.8
+      ],
+      "normStartM": [
+        4.55,
+        8.8
+      ],
+      "normEndM": [
+        17.25,
+        7.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 606.87,
+      "clipTimeSec": 119.87,
+      "endClipTimeSec": 120.22,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 54.3,
+      "startCourtM": [
+        7.7,
+        1.89
+      ],
+      "endCourtM": [
+        16.46,
+        0.02
+      ],
+      "normStartM": [
+        7.7,
+        1.89
+      ],
+      "normEndM": [
+        16.46,
+        0.02
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 610.86,
+      "clipTimeSec": 123.86,
+      "endClipTimeSec": 124.03,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.5,
+      "startCourtM": [
+        1.66,
+        2.0
+      ],
+      "endCourtM": [
+        8.21,
+        6.37
+      ],
+      "normStartM": [
+        1.66,
+        2.0
+      ],
+      "normEndM": [
+        8.21,
+        6.37
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s01-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 1,
+      "half": 1,
+      "timeSec": 610.96,
+      "clipTimeSec": 123.96,
+      "endClipTimeSec": 124.14,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Lundgren",
+      "throwerPlayerId": "swe-95-lundgren",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 16.5,
+      "startCourtM": [
+        7.11,
+        6.29
+      ],
+      "endCourtM": [
+        4.92,
+        7.57
+      ],
+      "normStartM": [
+        10.89,
+        2.71
+      ],
+      "normEndM": [
+        13.08,
+        1.43
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 677.26,
+      "clipTimeSec": 7.26,
+      "endClipTimeSec": 7.88,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 12.0,
+      "startCourtM": [
+        1.12,
+        7.53
+      ],
+      "endCourtM": [
+        17.43,
+        4.02
+      ],
+      "normStartM": [
+        1.12,
+        7.53
+      ],
+      "normEndM": [
+        17.43,
+        4.02
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 691.52,
+      "clipTimeSec": 21.52,
+      "endClipTimeSec": 21.82,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Rollfelt",
+      "targetPlayerId": "swe-66-rollfelt",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.5,
+      "startCourtM": [
+        2.68,
+        6.33
+      ],
+      "endCourtM": [
+        14.84,
+        8.73
+      ],
+      "normStartM": [
+        2.68,
+        6.33
+      ],
+      "normEndM": [
+        14.84,
+        8.73
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 736.37,
+      "clipTimeSec": 66.37,
+      "endClipTimeSec": 66.55,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.3,
+      "startCourtM": [
+        1.9,
+        3.65
+      ],
+      "endCourtM": [
+        17.51,
+        1.6
+      ],
+      "normStartM": [
+        1.9,
+        3.65
+      ],
+      "normEndM": [
+        17.51,
+        1.6
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 737.07,
+      "clipTimeSec": 67.07,
+      "endClipTimeSec": 67.24,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Johansson",
+      "throwerPlayerId": "swe-50-johansson",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 24.5,
+      "startCourtM": [
+        16.5,
+        4.52
+      ],
+      "endCourtM": [
+        7.02,
+        4.47
+      ],
+      "normStartM": [
+        1.5,
+        4.48
+      ],
+      "normEndM": [
+        10.98,
+        4.53
+      ],
+      "notes": "viterbi_catch(t=745.5s,dt=8.3s,d_end=16)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 772.56,
+      "clipTimeSec": 102.56,
+      "endClipTimeSec": 102.82,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 38.4,
+      "startCourtM": [
+        6.81,
+        1.43
+      ],
+      "endCourtM": [
+        16.8,
+        -0.11
+      ],
+      "normStartM": [
+        6.81,
+        1.43
+      ],
+      "normEndM": [
+        16.8,
+        -0.11
+      ],
+      "notes": "block_phys(d_end=29,ry=0.38,hold=1,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 776.68,
+      "clipTimeSec": 106.68,
+      "endClipTimeSec": 107.31,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 10.5,
+      "startCourtM": [
+        -0.82,
+        9.12
+      ],
+      "endCourtM": [
+        11.47,
+        8.12
+      ],
+      "normStartM": [
+        -0.82,
+        9.12
+      ],
+      "normEndM": [
+        11.47,
+        8.12
+      ],
+      "notes": "viterbi_hit(elim=779.7s,dt=2.4s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 788.6,
+      "clipTimeSec": 118.6,
+      "endClipTimeSec": 118.7,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F1",
+      "targetPlayerId": "chi-00-chi-f1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.4,
+      "startCourtM": [
+        16.64,
+        4.14
+      ],
+      "endCourtM": [
+        9.01,
+        5.88
+      ],
+      "normStartM": [
+        1.36,
+        4.86
+      ],
+      "normEndM": [
+        8.99,
+        3.12
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 790.39,
+      "clipTimeSec": 120.39,
+      "endClipTimeSec": 120.72,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 36.8,
+      "startCourtM": [
+        -0.71,
+        6.36
+      ],
+      "endCourtM": [
+        13.65,
+        9.06
+      ],
+      "normStartM": [
+        -0.71,
+        6.36
+      ],
+      "normEndM": [
+        13.65,
+        9.06
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 795.88,
+      "clipTimeSec": 125.88,
+      "endClipTimeSec": 126.05,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 60.6,
+      "startCourtM": [
+        -0.9,
+        8.87
+      ],
+      "endCourtM": [
+        16.15,
+        2.49
+      ],
+      "normStartM": [
+        -0.9,
+        8.87
+      ],
+      "normEndM": [
+        16.15,
+        2.49
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 795.93,
+      "clipTimeSec": 125.93,
+      "endClipTimeSec": 126.1,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 34.0,
+      "startCourtM": [
+        0.02,
+        5.46
+      ],
+      "endCourtM": [
+        16.12,
+        2.5
+      ],
+      "normStartM": [
+        0.02,
+        5.46
+      ],
+      "normEndM": [
+        16.12,
+        2.5
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s02-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 2,
+      "half": 1,
+      "timeSec": 803.52,
+      "clipTimeSec": 133.52,
+      "endClipTimeSec": 133.87,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "\u00d6hrn",
+      "throwerPlayerId": "swe-16-ohrn",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 31.1,
+      "startCourtM": [
+        9.59,
+        0.93
+      ],
+      "endCourtM": [
+        0.75,
+        2.03
+      ],
+      "normStartM": [
+        8.41,
+        8.07
+      ],
+      "normEndM": [
+        17.25,
+        6.97
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 845.79,
+      "clipTimeSec": 7.79,
+      "endClipTimeSec": 7.96,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 14.3,
+      "startCourtM": [
+        1.14,
+        9.34
+      ],
+      "endCourtM": [
+        12.84,
+        8.61
+      ],
+      "normStartM": [
+        1.14,
+        9.34
+      ],
+      "normEndM": [
+        12.84,
+        8.61
+      ],
+      "notes": "block_phys(d_end=15,ry=0.65,hold=1,defl=1,stop=0,reb=1,ang=142)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 852.08,
+      "clipTimeSec": 14.08,
+      "endClipTimeSec": 14.43,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 13.4,
+      "startCourtM": [
+        3.7,
+        1.86
+      ],
+      "endCourtM": [
+        17.42,
+        2.08
+      ],
+      "normStartM": [
+        3.7,
+        1.86
+      ],
+      "normEndM": [
+        17.42,
+        2.08
+      ],
+      "notes": "block_phys(d_end=0,ry=0.56,hold=4,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 871.17,
+      "clipTimeSec": 33.17,
+      "endClipTimeSec": 33.55,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 27.0,
+      "startCourtM": [
+        1.59,
+        1.43
+      ],
+      "endCourtM": [
+        17.36,
+        2.1
+      ],
+      "normStartM": [
+        1.59,
+        1.43
+      ],
+      "normEndM": [
+        17.36,
+        2.1
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 893.78,
+      "clipTimeSec": 55.78,
+      "endClipTimeSec": 55.94,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 30.1,
+      "startCourtM": [
+        8.91,
+        8.76
+      ],
+      "endCourtM": [
+        17.56,
+        8.14
+      ],
+      "normStartM": [
+        8.91,
+        8.76
+      ],
+      "normEndM": [
+        17.56,
+        8.14
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 894.96,
+      "clipTimeSec": 56.96,
+      "endClipTimeSec": 57.24,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.9,
+      "startCourtM": [
+        7.71,
+        7.19
+      ],
+      "endCourtM": [
+        17.32,
+        4.86
+      ],
+      "normStartM": [
+        7.71,
+        7.19
+      ],
+      "normEndM": [
+        17.32,
+        4.86
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 953.14,
+      "clipTimeSec": 115.14,
+      "endClipTimeSec": 115.45,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 16.6,
+      "startCourtM": [
+        9.08,
+        2.17
+      ],
+      "endCourtM": [
+        17.38,
+        2.56
+      ],
+      "normStartM": [
+        9.08,
+        2.17
+      ],
+      "normEndM": [
+        17.38,
+        2.56
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 955.99,
+      "clipTimeSec": 117.99,
+      "endClipTimeSec": 118.24,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Khan",
+      "targetPlayerId": "swe-38-khan",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 33.0,
+      "startCourtM": [
+        0.08,
+        9.36
+      ],
+      "endCourtM": [
+        17.2,
+        8.49
+      ],
+      "normStartM": [
+        0.08,
+        9.36
+      ],
+      "normEndM": [
+        17.2,
+        8.49
+      ],
+      "notes": "fullteam_catch(elim=958.5s,dt=2.3s,d_end=30)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 983.33,
+      "clipTimeSec": 145.33,
+      "endClipTimeSec": 145.67,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 43.7,
+      "startCourtM": [
+        -0.15,
+        3.27
+      ],
+      "endCourtM": [
+        17.66,
+        2.13
+      ],
+      "normStartM": [
+        -0.15,
+        3.27
+      ],
+      "normEndM": [
+        17.66,
+        2.13
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 1002.23,
+      "clipTimeSec": 164.23,
+      "endClipTimeSec": 164.45,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.0,
+      "startCourtM": [
+        -0.15,
+        3.27
+      ],
+      "endCourtM": [
+        17.31,
+        0.39
+      ],
+      "normStartM": [
+        -0.15,
+        3.27
+      ],
+      "normEndM": [
+        17.31,
+        0.39
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 1035.82,
+      "clipTimeSec": 197.82,
+      "endClipTimeSec": 198.17,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F5",
+      "throwerPlayerId": "chi-00-chi-f5",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 10.0,
+      "startCourtM": [
+        -0.86,
+        7.52
+      ],
+      "endCourtM": [
+        15.26,
+        4.71
+      ],
+      "normStartM": [
+        -0.86,
+        7.52
+      ],
+      "normEndM": [
+        15.26,
+        4.71
+      ],
+      "notes": "viterbi_hit(elim=1039.5s,dt=3.3s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s03-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 3,
+      "half": 1,
+      "timeSec": 1051.07,
+      "clipTimeSec": 213.07,
+      "endClipTimeSec": 213.3,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Olsson",
+      "throwerPlayerId": "swe-96-olsson",
+      "targetName": "CHI-F1",
+      "targetPlayerId": "chi-00-chi-f1",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 40.0,
+      "startCourtM": [
+        9.13,
+        1.18
+      ],
+      "endCourtM": [
+        0.66,
+        3.23
+      ],
+      "normStartM": [
+        8.87,
+        7.82
+      ],
+      "normEndM": [
+        17.34,
+        5.77
+      ],
+      "notes": "block_phys(d_end=24,ry=0.78,hold=8,defl=1,stop=0,reb=1,ang=59)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1115.45,
+      "clipTimeSec": 43.45,
+      "endClipTimeSec": 43.6,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 41.4,
+      "startCourtM": [
+        0.35,
+        4.79
+      ],
+      "endCourtM": [
+        9.02,
+        1.95
+      ],
+      "normStartM": [
+        0.35,
+        4.79
+      ],
+      "normEndM": [
+        9.02,
+        1.95
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1127.83,
+      "clipTimeSec": 55.83,
+      "endClipTimeSec": 55.94,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.2,
+      "startCourtM": [
+        2.48,
+        3.65
+      ],
+      "endCourtM": [
+        17.03,
+        -0.03
+      ],
+      "normStartM": [
+        2.48,
+        3.65
+      ],
+      "normEndM": [
+        17.03,
+        -0.03
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1131.7,
+      "clipTimeSec": 59.7,
+      "endClipTimeSec": 60.0,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.7,
+      "startCourtM": [
+        1.47,
+        1.71
+      ],
+      "endCourtM": [
+        13.96,
+        2.0
+      ],
+      "normStartM": [
+        1.47,
+        1.71
+      ],
+      "normEndM": [
+        13.96,
+        2.0
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1132.4,
+      "clipTimeSec": 60.4,
+      "endClipTimeSec": 60.53,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "\u00d6hrn",
+      "throwerPlayerId": "swe-16-ohrn",
+      "targetName": "CHI-F1",
+      "targetPlayerId": "chi-00-chi-f1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.2,
+      "startCourtM": [
+        11.58,
+        2.96
+      ],
+      "endCourtM": [
+        0.91,
+        3.37
+      ],
+      "normStartM": [
+        6.42,
+        6.04
+      ],
+      "normEndM": [
+        17.09,
+        5.63
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1137.09,
+      "clipTimeSec": 65.09,
+      "endClipTimeSec": 65.4,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 77.0,
+      "startCourtM": [
+        0.26,
+        4.01
+      ],
+      "endCourtM": [
+        0.27,
+        2.28
+      ],
+      "normStartM": [
+        0.26,
+        4.01
+      ],
+      "normEndM": [
+        0.27,
+        2.28
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1143.79,
+      "clipTimeSec": 71.79,
+      "endClipTimeSec": 71.96,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 18.9,
+      "startCourtM": [
+        16.86,
+        4.11
+      ],
+      "endCourtM": [
+        2.88,
+        3.81
+      ],
+      "normStartM": [
+        1.14,
+        4.89
+      ],
+      "normEndM": [
+        15.12,
+        5.19
+      ],
+      "notes": "viterbi_hit(elim=1154.5s,dt=10.5s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1144.99,
+      "clipTimeSec": 72.99,
+      "endClipTimeSec": 73.18,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 52.6,
+      "startCourtM": [
+        2.69,
+        3.73
+      ],
+      "endCourtM": [
+        17.57,
+        2.61
+      ],
+      "normStartM": [
+        2.69,
+        3.73
+      ],
+      "normEndM": [
+        17.57,
+        2.61
+      ],
+      "notes": "viterbi_hit(elim=1151.5s,dt=6.3s,dpx=23)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1147.75,
+      "clipTimeSec": 75.75,
+      "endClipTimeSec": 75.93,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Rollfelt",
+      "targetPlayerId": "swe-66-rollfelt",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 22.4,
+      "startCourtM": [
+        -0.43,
+        3.83
+      ],
+      "endCourtM": [
+        16.17,
+        3.8
+      ],
+      "normStartM": [
+        -0.43,
+        3.83
+      ],
+      "normEndM": [
+        16.17,
+        3.8
+      ],
+      "notes": "block_phys(d_end=0,ry=0.44,hold=2,defl=0,stop=0,reb=1,ang=70)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1184.28,
+      "clipTimeSec": 112.28,
+      "endClipTimeSec": 112.63,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "\u00d6hrn",
+      "throwerPlayerId": "swe-16-ohrn",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 28.2,
+      "startCourtM": [
+        9.46,
+        0.89
+      ],
+      "endCourtM": [
+        -0.21,
+        5.35
+      ],
+      "normStartM": [
+        8.54,
+        8.11
+      ],
+      "normEndM": [
+        18.21,
+        3.65
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1186.39,
+      "clipTimeSec": 114.39,
+      "endClipTimeSec": 114.59,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Catch",
+      "isBlock": true,
+      "peakSpeedMps": 18.5,
+      "startCourtM": [
+        0.33,
+        8.26
+      ],
+      "endCourtM": [
+        10.73,
+        4.06
+      ],
+      "normStartM": [
+        0.33,
+        8.26
+      ],
+      "normEndM": [
+        10.73,
+        4.06
+      ],
+      "notes": "viterbi_catch(t=1189.5s,dt=2.9s,d_end=9)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1188.47,
+      "clipTimeSec": 116.47,
+      "endClipTimeSec": 116.84,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.6,
+      "startCourtM": [
+        0.18,
+        5.44
+      ],
+      "endCourtM": [
+        2.69,
+        1.79
+      ],
+      "normStartM": [
+        0.18,
+        5.44
+      ],
+      "normEndM": [
+        2.69,
+        1.79
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e12",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1254.27,
+      "clipTimeSec": 182.27,
+      "endClipTimeSec": 182.6,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F5",
+      "throwerPlayerId": "chi-00-chi-f5",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 20.1,
+      "startCourtM": [
+        8.76,
+        4.86
+      ],
+      "endCourtM": [
+        12.96,
+        9.8
+      ],
+      "normStartM": [
+        8.76,
+        4.86
+      ],
+      "normEndM": [
+        12.96,
+        9.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e13",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1305.72,
+      "clipTimeSec": 233.72,
+      "endClipTimeSec": 234.24,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F5",
+      "throwerPlayerId": "chi-00-chi-f5",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 25.3,
+      "startCourtM": [
+        9.24,
+        4.91
+      ],
+      "endCourtM": [
+        -1.0,
+        8.42
+      ],
+      "normStartM": [
+        9.24,
+        4.91
+      ],
+      "normEndM": [
+        -1.0,
+        8.42
+      ],
+      "notes": "viterbi_hit(elim=1307.5s,dt=1.3s,dpx=21)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s04-e14",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 4,
+      "half": 1,
+      "timeSec": 1305.95,
+      "clipTimeSec": 233.95,
+      "endClipTimeSec": 234.15,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "\u00d6hrn",
+      "throwerPlayerId": "swe-16-ohrn",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 36.4,
+      "startCourtM": [
+        16.09,
+        0.53
+      ],
+      "endCourtM": [
+        5.83,
+        0.46
+      ],
+      "normStartM": [
+        1.91,
+        8.47
+      ],
+      "normEndM": [
+        12.17,
+        8.54
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1376.98,
+      "clipTimeSec": 17.98,
+      "endClipTimeSec": 18.29,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F6",
+      "throwerPlayerId": "chi-00-chi-f6",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 49.4,
+      "startCourtM": [
+        8.52,
+        1.5
+      ],
+      "endCourtM": [
+        17.33,
+        0.1
+      ],
+      "normStartM": [
+        8.52,
+        1.5
+      ],
+      "normEndM": [
+        17.33,
+        0.1
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1413.73,
+      "clipTimeSec": 54.73,
+      "endClipTimeSec": 54.9,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.3,
+      "startCourtM": [
+        5.09,
+        7.06
+      ],
+      "endCourtM": [
+        15.54,
+        3.47
+      ],
+      "normStartM": [
+        5.09,
+        7.06
+      ],
+      "normEndM": [
+        15.54,
+        3.47
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1427.69,
+      "clipTimeSec": 68.69,
+      "endClipTimeSec": 69.06,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.6,
+      "startCourtM": [
+        5.7,
+        6.71
+      ],
+      "endCourtM": [
+        16.82,
+        2.71
+      ],
+      "normStartM": [
+        5.7,
+        6.71
+      ],
+      "normEndM": [
+        16.82,
+        2.71
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1451.05,
+      "clipTimeSec": 92.05,
+      "endClipTimeSec": 92.27,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Rollfelt",
+      "targetPlayerId": "swe-66-rollfelt",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 25.6,
+      "startCourtM": [
+        2.9,
+        7.78
+      ],
+      "endCourtM": [
+        15.78,
+        8.15
+      ],
+      "normStartM": [
+        2.9,
+        7.78
+      ],
+      "normEndM": [
+        15.78,
+        8.15
+      ],
+      "notes": "viterbi_hit(elim=1454.2s,dt=3.0s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1463.41,
+      "clipTimeSec": 104.41,
+      "endClipTimeSec": 104.61,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 23.4,
+      "startCourtM": [
+        4.51,
+        6.86
+      ],
+      "endCourtM": [
+        16.93,
+        7.82
+      ],
+      "normStartM": [
+        4.51,
+        6.86
+      ],
+      "normEndM": [
+        16.93,
+        7.82
+      ],
+      "notes": "block_phys(d_end=0,ry=0.19,hold=5,defl=0,stop=0,reb=1,ang=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1476.56,
+      "clipTimeSec": 117.56,
+      "endClipTimeSec": 117.83,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.2,
+      "startCourtM": [
+        8.84,
+        8.31
+      ],
+      "endCourtM": [
+        17.12,
+        8.01
+      ],
+      "normStartM": [
+        8.84,
+        8.31
+      ],
+      "normEndM": [
+        17.12,
+        8.01
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1482.05,
+      "clipTimeSec": 123.05,
+      "endClipTimeSec": 123.98,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Lundgren",
+      "throwerPlayerId": "swe-95-lundgren",
+      "targetName": "CHI-F6",
+      "targetPlayerId": "chi-00-chi-f6",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 29.5,
+      "startCourtM": [
+        17.29,
+        7.64
+      ],
+      "endCourtM": [
+        2.89,
+        3.58
+      ],
+      "normStartM": [
+        0.71,
+        1.36
+      ],
+      "normEndM": [
+        15.11,
+        5.42
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1526.61,
+      "clipTimeSec": 167.61,
+      "endClipTimeSec": 167.83,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "\u00d6hrn",
+      "throwerPlayerId": "swe-16-ohrn",
+      "targetName": "CHI-F3",
+      "targetPlayerId": "chi-00-chi-f3",
+      "result": "Catch",
+      "isBlock": true,
+      "peakSpeedMps": 11.4,
+      "startCourtM": [
+        16.62,
+        3.17
+      ],
+      "endCourtM": [
+        2.02,
+        2.98
+      ],
+      "normStartM": [
+        1.38,
+        5.83
+      ],
+      "normEndM": [
+        15.98,
+        6.02
+      ],
+      "notes": "viterbi_catch(t=1530.5s,dt=3.7s,d_end=100)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1566.13,
+      "clipTimeSec": 207.13,
+      "endClipTimeSec": 207.33,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Lundgren",
+      "targetPlayerId": "swe-95-lundgren",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 13.3,
+      "startCourtM": [
+        -0.12,
+        4.75
+      ],
+      "endCourtM": [
+        16.68,
+        6.49
+      ],
+      "normStartM": [
+        -0.12,
+        4.75
+      ],
+      "normEndM": [
+        16.68,
+        6.49
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1577.58,
+      "clipTimeSec": 218.58,
+      "endClipTimeSec": 218.78,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Khan",
+      "throwerPlayerId": "swe-38-khan",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 42.6,
+      "startCourtM": [
+        2.68,
+        2.97
+      ],
+      "endCourtM": [
+        -0.12,
+        4.75
+      ],
+      "normStartM": [
+        15.32,
+        6.03
+      ],
+      "normEndM": [
+        18.12,
+        4.25
+      ],
+      "notes": "viterbi_catch(t=1587.5s,dt=9.7s,d_end=11)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1594.13,
+      "clipTimeSec": 235.13,
+      "endClipTimeSec": 235.59,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F4",
+      "throwerPlayerId": "chi-00-chi-f4",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 23.1,
+      "startCourtM": [
+        9.18,
+        7.09
+      ],
+      "endCourtM": [
+        19.0,
+        2.62
+      ],
+      "normStartM": [
+        9.18,
+        7.09
+      ],
+      "normEndM": [
+        19.0,
+        2.62
+      ],
+      "notes": "viterbi_catch(t=1599.5s,dt=4.9s,d_end=16)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s05-e12",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 5,
+      "half": 1,
+      "timeSec": 1594.19,
+      "clipTimeSec": 235.19,
+      "endClipTimeSec": 235.49,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Catch",
+      "isBlock": true,
+      "peakSpeedMps": 32.1,
+      "startCourtM": [
+        5.67,
+        2.43
+      ],
+      "endCourtM": [
+        19.0,
+        2.67
+      ],
+      "normStartM": [
+        5.67,
+        2.43
+      ],
+      "normEndM": [
+        19.0,
+        2.67
+      ],
+      "notes": "viterbi_catch(t=1598.5s,dt=4.0s,d_end=0)",
+      "humanVerified": false,
+      "isMultiBallSync": true,
+      "multiBallGroupSize": 2
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1717.37,
+      "clipTimeSec": 7.37,
+      "endClipTimeSec": 7.88,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 46.3,
+      "startCourtM": [
+        4.1,
+        4.06
+      ],
+      "endCourtM": [
+        12.13,
+        8.2
+      ],
+      "normStartM": [
+        4.1,
+        4.06
+      ],
+      "normEndM": [
+        12.13,
+        8.2
+      ],
+      "notes": "viterbi_hit(elim=1728.5s,dt=10.6s,dpx=8)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1720.44,
+      "clipTimeSec": 10.44,
+      "endClipTimeSec": 10.69,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Wardrop",
+      "targetPlayerId": "swe-88-wardrop",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.5,
+      "startCourtM": [
+        4.72,
+        3.65
+      ],
+      "endCourtM": [
+        16.98,
+        3.75
+      ],
+      "normStartM": [
+        4.72,
+        3.65
+      ],
+      "normEndM": [
+        16.98,
+        3.75
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1720.57,
+      "clipTimeSec": 10.57,
+      "endClipTimeSec": 11.14,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Wardrop",
+      "throwerPlayerId": "swe-88-wardrop",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 7.7,
+      "startCourtM": [
+        16.99,
+        3.65
+      ],
+      "endCourtM": [
+        8.83,
+        9.8
+      ],
+      "normStartM": [
+        1.01,
+        5.35
+      ],
+      "normEndM": [
+        9.17,
+        -0.8
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1728.18,
+      "clipTimeSec": 18.18,
+      "endClipTimeSec": 18.44,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Wardrop",
+      "targetPlayerId": "swe-88-wardrop",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 12.7,
+      "startCourtM": [
+        3.14,
+        3.39
+      ],
+      "endCourtM": [
+        15.71,
+        4.84
+      ],
+      "normStartM": [
+        3.14,
+        3.39
+      ],
+      "normEndM": [
+        15.71,
+        4.84
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1746.64,
+      "clipTimeSec": 36.64,
+      "endClipTimeSec": 36.88,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Rollfelt",
+      "throwerPlayerId": "swe-66-rollfelt",
+      "targetName": "CHI-F1",
+      "targetPlayerId": "chi-00-chi-f1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 44.2,
+      "startCourtM": [
+        17.23,
+        3.75
+      ],
+      "endCourtM": [
+        1.76,
+        6.52
+      ],
+      "normStartM": [
+        0.77,
+        5.25
+      ],
+      "normEndM": [
+        16.24,
+        2.48
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1748.6,
+      "clipTimeSec": 38.6,
+      "endClipTimeSec": 39.21,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Wardrop",
+      "targetPlayerId": "swe-88-wardrop",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.4,
+      "startCourtM": [
+        0.54,
+        6.58
+      ],
+      "endCourtM": [
+        17.49,
+        5.29
+      ],
+      "normStartM": [
+        0.54,
+        6.58
+      ],
+      "normEndM": [
+        17.49,
+        5.29
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1765.65,
+      "clipTimeSec": 55.65,
+      "endClipTimeSec": 55.98,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.7,
+      "startCourtM": [
+        3.18,
+        2.65
+      ],
+      "endCourtM": [
+        13.85,
+        2.44
+      ],
+      "normStartM": [
+        3.18,
+        2.65
+      ],
+      "normEndM": [
+        13.85,
+        2.44
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1795.33,
+      "clipTimeSec": 85.33,
+      "endClipTimeSec": 85.43,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": true,
+      "throwerName": "Wardrop",
+      "throwerPlayerId": "swe-88-wardrop",
+      "targetName": "CHI-F2",
+      "targetPlayerId": "chi-00-chi-f2",
+      "result": "Block",
+      "isBlock": true,
+      "peakSpeedMps": 41.7,
+      "startCourtM": [
+        17.44,
+        4.8
+      ],
+      "endCourtM": [
+        6.61,
+        7.1
+      ],
+      "normStartM": [
+        0.56,
+        4.2
+      ],
+      "normEndM": [
+        11.39,
+        1.9
+      ],
+      "notes": "block_phys(d_end=6,ry=0.10,hold=0,defl=1,stop=0,reb=0,ang=52)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1799.46,
+      "clipTimeSec": 89.46,
+      "endClipTimeSec": 89.71,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F2",
+      "throwerPlayerId": "chi-00-chi-f2",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 61.9,
+      "startCourtM": [
+        7.42,
+        5.32
+      ],
+      "endCourtM": [
+        15.8,
+        7.92
+      ],
+      "normStartM": [
+        7.42,
+        5.32
+      ],
+      "normEndM": [
+        15.8,
+        7.92
+      ],
+      "notes": "viterbi_hit(elim=1807.5s,dt=7.8s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1823.0,
+      "clipTimeSec": 113.0,
+      "endClipTimeSec": 113.3,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "\u00d6hrn",
+      "targetPlayerId": "swe-16-ohrn",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 46.2,
+      "startCourtM": [
+        2.08,
+        4.7
+      ],
+      "endCourtM": [
+        17.35,
+        0.57
+      ],
+      "normStartM": [
+        2.08,
+        4.7
+      ],
+      "normEndM": [
+        17.35,
+        0.57
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1840.76,
+      "clipTimeSec": 130.76,
+      "endClipTimeSec": 131.19,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F3",
+      "throwerPlayerId": "chi-00-chi-f3",
+      "targetName": "Johansson",
+      "targetPlayerId": "swe-50-johansson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.6,
+      "startCourtM": [
+        4.21,
+        5.47
+      ],
+      "endCourtM": [
+        15.96,
+        7.75
+      ],
+      "normStartM": [
+        4.21,
+        5.47
+      ],
+      "normEndM": [
+        15.96,
+        7.75
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s06-e12",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 6,
+      "half": 1,
+      "timeSec": 1861.09,
+      "clipTimeSec": 151.09,
+      "endClipTimeSec": 151.33,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": false,
+      "throwerName": "CHI-F1",
+      "throwerPlayerId": "chi-00-chi-f1",
+      "targetName": "Olsson",
+      "targetPlayerId": "swe-96-olsson",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 24.3,
+      "startCourtM": [
+        6.23,
+        0.64
+      ],
+      "endCourtM": [
+        19.0,
+        2.02
+      ],
+      "normStartM": [
+        6.23,
+        0.64
+      ],
+      "normEndM": [
+        19.0,
+        2.02
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2130.04,
+      "clipTimeSec": 50.04,
+      "endClipTimeSec": 50.38,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.7,
+      "startCourtM": [
+        1.62,
+        6.65
+      ],
+      "endCourtM": [
+        9.52,
+        4.65
+      ],
+      "normStartM": [
+        1.62,
+        6.65
+      ],
+      "normEndM": [
+        9.52,
+        4.65
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2169.45,
+      "clipTimeSec": 89.45,
+      "endClipTimeSec": 89.77,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 20.2,
+      "startCourtM": [
+        1.72,
+        8.61
+      ],
+      "endCourtM": [
+        9.52,
+        4.65
+      ],
+      "normStartM": [
+        1.72,
+        8.61
+      ],
+      "normEndM": [
+        9.52,
+        4.65
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2177.69,
+      "clipTimeSec": 97.69,
+      "endClipTimeSec": 98.03,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 13.1,
+      "startCourtM": [
+        9.31,
+        0.21
+      ],
+      "endCourtM": [
+        17.13,
+        4.64
+      ],
+      "normStartM": [
+        9.31,
+        0.21
+      ],
+      "normEndM": [
+        17.13,
+        4.64
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2193.96,
+      "clipTimeSec": 113.96,
+      "endClipTimeSec": 114.16,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.6,
+      "startCourtM": [
+        8.88,
+        8.49
+      ],
+      "endCourtM": [
+        14.05,
+        5.08
+      ],
+      "normStartM": [
+        8.88,
+        8.49
+      ],
+      "normEndM": [
+        14.05,
+        5.08
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2195.61,
+      "clipTimeSec": 115.61,
+      "endClipTimeSec": 115.93,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 14.3,
+      "startCourtM": [
+        7.89,
+        5.94
+      ],
+      "endCourtM": [
+        9.52,
+        4.65
+      ],
+      "normStartM": [
+        7.89,
+        5.94
+      ],
+      "normEndM": [
+        9.52,
+        4.65
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2203.28,
+      "clipTimeSec": 123.28,
+      "endClipTimeSec": 123.43,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N3",
+      "targetPlayerId": "chi-00-chi-n3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.5,
+      "startCourtM": [
+        8.75,
+        8.53
+      ],
+      "endCourtM": [
+        18.58,
+        6.35
+      ],
+      "normStartM": [
+        8.75,
+        8.53
+      ],
+      "normEndM": [
+        18.58,
+        6.35
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2280.08,
+      "clipTimeSec": 200.08,
+      "endClipTimeSec": 200.54,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 12.9,
+      "startCourtM": [
+        3.37,
+        8.69
+      ],
+      "endCourtM": [
+        15.8,
+        4.31
+      ],
+      "normStartM": [
+        3.37,
+        8.69
+      ],
+      "normEndM": [
+        15.8,
+        4.31
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2346.54,
+      "clipTimeSec": 266.54,
+      "endClipTimeSec": 266.98,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "CHI-N2",
+      "throwerPlayerId": "chi-00-chi-n2",
+      "targetName": "SWE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 26.0,
+      "startCourtM": [
+        12.75,
+        8.68
+      ],
+      "endCourtM": [
+        2.11,
+        3.94
+      ],
+      "normStartM": [
+        5.25,
+        0.32
+      ],
+      "normEndM": [
+        15.89,
+        5.06
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2358.79,
+      "clipTimeSec": 278.79,
+      "endClipTimeSec": 279.07,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.7,
+      "startCourtM": [
+        3.47,
+        7.78
+      ],
+      "endCourtM": [
+        17.67,
+        7.46
+      ],
+      "normStartM": [
+        3.47,
+        7.78
+      ],
+      "normEndM": [
+        17.67,
+        7.46
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e10",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2420.5,
+      "clipTimeSec": 340.5,
+      "endClipTimeSec": 340.72,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N3",
+      "targetPlayerId": "chi-00-chi-n3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.1,
+      "startCourtM": [
+        3.41,
+        7.74
+      ],
+      "endCourtM": [
+        17.5,
+        2.95
+      ],
+      "normStartM": [
+        3.41,
+        7.74
+      ],
+      "normEndM": [
+        17.5,
+        2.95
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s07-e11",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 7,
+      "half": 2,
+      "timeSec": 2457.56,
+      "clipTimeSec": 377.56,
+      "endClipTimeSec": 377.92,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.2,
+      "startCourtM": [
+        3.71,
+        8.5
+      ],
+      "endCourtM": [
+        17.92,
+        4.47
+      ],
+      "normStartM": [
+        3.71,
+        8.5
+      ],
+      "normEndM": [
+        17.92,
+        4.47
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2524.02,
+      "clipTimeSec": 22.02,
+      "endClipTimeSec": 22.12,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.1,
+      "startCourtM": [
+        4.09,
+        8.47
+      ],
+      "endCourtM": [
+        14.85,
+        5.4
+      ],
+      "normStartM": [
+        4.09,
+        8.47
+      ],
+      "normEndM": [
+        14.85,
+        5.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2542.37,
+      "clipTimeSec": 40.37,
+      "endClipTimeSec": 40.66,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 21.0,
+      "startCourtM": [
+        9.31,
+        5.02
+      ],
+      "endCourtM": [
+        18.12,
+        7.2
+      ],
+      "normStartM": [
+        9.31,
+        5.02
+      ],
+      "normEndM": [
+        18.12,
+        7.2
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2546.73,
+      "clipTimeSec": 44.73,
+      "endClipTimeSec": 45.24,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 31.6,
+      "startCourtM": [
+        6.35,
+        8.37
+      ],
+      "endCourtM": [
+        15.65,
+        5.86
+      ],
+      "normStartM": [
+        6.35,
+        8.37
+      ],
+      "normEndM": [
+        15.65,
+        5.86
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2554.57,
+      "clipTimeSec": 52.57,
+      "endClipTimeSec": 53.09,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 15.0,
+      "startCourtM": [
+        0.74,
+        3.35
+      ],
+      "endCourtM": [
+        17.38,
+        3.18
+      ],
+      "normStartM": [
+        0.74,
+        3.35
+      ],
+      "normEndM": [
+        17.38,
+        3.18
+      ],
+      "notes": "viterbi_hit(elim=2568.5s,dt=13.4s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2640.87,
+      "clipTimeSec": 138.87,
+      "endClipTimeSec": 139.16,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F6",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.4,
+      "startCourtM": [
+        9.2,
+        5.38
+      ],
+      "endCourtM": [
+        15.02,
+        4.92
+      ],
+      "normStartM": [
+        9.2,
+        5.38
+      ],
+      "normEndM": [
+        15.02,
+        4.92
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2643.74,
+      "clipTimeSec": 141.74,
+      "endClipTimeSec": 142.24,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "CHI-N1",
+      "throwerPlayerId": "chi-00-chi-n1",
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.3,
+      "startCourtM": [
+        15.02,
+        4.92
+      ],
+      "endCourtM": [
+        1.35,
+        4.72
+      ],
+      "normStartM": [
+        2.98,
+        4.08
+      ],
+      "normEndM": [
+        16.65,
+        4.28
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2687.0,
+      "clipTimeSec": 185.0,
+      "endClipTimeSec": 185.25,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 27.2,
+      "startCourtM": [
+        9.29,
+        5.29
+      ],
+      "endCourtM": [
+        15.02,
+        4.92
+      ],
+      "normStartM": [
+        9.29,
+        5.29
+      ],
+      "normEndM": [
+        15.02,
+        4.92
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2771.07,
+      "clipTimeSec": 269.07,
+      "endClipTimeSec": 269.35,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "CHI-N2",
+      "throwerPlayerId": "chi-00-chi-n2",
+      "targetName": "SWE-F5",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 34.2,
+      "startCourtM": [
+        11.62,
+        -0.79
+      ],
+      "endCourtM": [
+        7.02,
+        -0.71
+      ],
+      "normStartM": [
+        6.38,
+        9.79
+      ],
+      "normEndM": [
+        10.98,
+        9.71
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s08-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 8,
+      "half": 2,
+      "timeSec": 2810.32,
+      "clipTimeSec": 308.32,
+      "endClipTimeSec": 308.99,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 13.0,
+      "startCourtM": [
+        0.91,
+        1.73
+      ],
+      "endCourtM": [
+        11.62,
+        -0.79
+      ],
+      "normStartM": [
+        0.91,
+        1.73
+      ],
+      "normEndM": [
+        11.62,
+        -0.79
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3001.85,
+      "clipTimeSec": 55.85,
+      "endClipTimeSec": 56.35,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.6,
+      "startCourtM": [
+        -0.66,
+        2.82
+      ],
+      "endCourtM": [
+        18.97,
+        3.44
+      ],
+      "normStartM": [
+        -0.66,
+        2.82
+      ],
+      "normEndM": [
+        18.97,
+        3.44
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3027.39,
+      "clipTimeSec": 81.39,
+      "endClipTimeSec": 81.59,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 22.8,
+      "startCourtM": [
+        9.18,
+        3.72
+      ],
+      "endCourtM": [
+        17.53,
+        5.14
+      ],
+      "normStartM": [
+        9.18,
+        3.72
+      ],
+      "normEndM": [
+        17.53,
+        5.14
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3082.95,
+      "clipTimeSec": 136.95,
+      "endClipTimeSec": 137.36,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.0,
+      "startCourtM": [
+        3.61,
+        9.8
+      ],
+      "endCourtM": [
+        12.64,
+        5.91
+      ],
+      "normStartM": [
+        3.61,
+        9.8
+      ],
+      "normEndM": [
+        12.64,
+        5.91
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3129.64,
+      "clipTimeSec": 183.64,
+      "endClipTimeSec": 183.93,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 21.3,
+      "startCourtM": [
+        9.14,
+        3.79
+      ],
+      "endCourtM": [
+        11.78,
+        4.15
+      ],
+      "normStartM": [
+        9.14,
+        3.79
+      ],
+      "normEndM": [
+        11.78,
+        4.15
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3139.04,
+      "clipTimeSec": 193.04,
+      "endClipTimeSec": 193.59,
+      "teamId": "chinese-taipei",
+      "defTeamId": "sweden",
+      "isNearThrow": true,
+      "throwerName": "CHI-N2",
+      "throwerPlayerId": "chi-00-chi-n2",
+      "targetName": "SWE-F4",
+      "targetPlayerId": null,
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 25.2,
+      "startCourtM": [
+        13.49,
+        8.17
+      ],
+      "endCourtM": [
+        0.4,
+        4.58
+      ],
+      "normStartM": [
+        4.51,
+        0.83
+      ],
+      "normEndM": [
+        17.6,
+        4.42
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3139.79,
+      "clipTimeSec": 193.79,
+      "endClipTimeSec": 194.17,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.6,
+      "startCourtM": [
+        1.35,
+        4.64
+      ],
+      "endCourtM": [
+        11.78,
+        4.15
+      ],
+      "normStartM": [
+        1.35,
+        4.64
+      ],
+      "normEndM": [
+        11.78,
+        4.15
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3165.9,
+      "clipTimeSec": 219.9,
+      "endClipTimeSec": 220.53,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F4",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 30.2,
+      "startCourtM": [
+        -0.42,
+        6.99
+      ],
+      "endCourtM": [
+        11.78,
+        4.15
+      ],
+      "normStartM": [
+        -0.42,
+        6.99
+      ],
+      "normEndM": [
+        11.78,
+        4.15
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3193.89,
+      "clipTimeSec": 247.89,
+      "endClipTimeSec": 248.49,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.2,
+      "startCourtM": [
+        -0.9,
+        2.29
+      ],
+      "endCourtM": [
+        11.78,
+        4.15
+      ],
+      "normStartM": [
+        -0.9,
+        2.29
+      ],
+      "normEndM": [
+        11.78,
+        4.15
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s09-e09",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 9,
+      "half": 2,
+      "timeSec": 3196.48,
+      "clipTimeSec": 250.48,
+      "endClipTimeSec": 250.79,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 28.5,
+      "startCourtM": [
+        7.25,
+        8.45
+      ],
+      "endCourtM": [
+        16.36,
+        7.07
+      ],
+      "normStartM": [
+        7.25,
+        8.45
+      ],
+      "normEndM": [
+        16.36,
+        7.07
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3351.05,
+      "clipTimeSec": 43.05,
+      "endClipTimeSec": 43.3,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.6,
+      "startCourtM": [
+        -0.07,
+        4.35
+      ],
+      "endCourtM": [
+        17.72,
+        3.4
+      ],
+      "normStartM": [
+        -0.07,
+        4.35
+      ],
+      "normEndM": [
+        17.72,
+        3.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3356.8,
+      "clipTimeSec": 48.8,
+      "endClipTimeSec": 49.04,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F3",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N1",
+      "targetPlayerId": "chi-00-chi-n1",
+      "result": "Hit",
+      "isBlock": false,
+      "peakSpeedMps": 15.9,
+      "startCourtM": [
+        9.3,
+        7.17
+      ],
+      "endCourtM": [
+        18.93,
+        3.8
+      ],
+      "normStartM": [
+        9.3,
+        7.17
+      ],
+      "normEndM": [
+        18.93,
+        3.8
+      ],
+      "notes": "viterbi_hit(elim=3366.5s,dt=9.5s,dpx=0)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e03",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3397.03,
+      "clipTimeSec": 89.03,
+      "endClipTimeSec": 89.24,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.3,
+      "startCourtM": [
+        9.35,
+        8.44
+      ],
+      "endCourtM": [
+        11.31,
+        5.67
+      ],
+      "normStartM": [
+        9.35,
+        8.44
+      ],
+      "normEndM": [
+        11.31,
+        5.67
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e04",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3422.79,
+      "clipTimeSec": 114.79,
+      "endClipTimeSec": 115.02,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N2",
+      "targetPlayerId": "chi-00-chi-n2",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 18.3,
+      "startCourtM": [
+        -0.69,
+        4.18
+      ],
+      "endCourtM": [
+        11.31,
+        5.67
+      ],
+      "normStartM": [
+        -0.69,
+        4.18
+      ],
+      "normEndM": [
+        11.31,
+        5.67
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e05",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3457.1,
+      "clipTimeSec": 149.1,
+      "endClipTimeSec": 149.8,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Catch",
+      "isBlock": false,
+      "peakSpeedMps": 14.3,
+      "startCourtM": [
+        6.76,
+        2.44
+      ],
+      "endCourtM": [
+        18.93,
+        3.87
+      ],
+      "normStartM": [
+        6.76,
+        2.44
+      ],
+      "normEndM": [
+        18.93,
+        3.87
+      ],
+      "notes": "viterbi_catch(t=3466.5s,dt=8.7s,d_end=239)",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e06",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3546.73,
+      "clipTimeSec": 238.73,
+      "endClipTimeSec": 238.94,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N5",
+      "targetPlayerId": "chi-00-chi-n5",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 32.6,
+      "startCourtM": [
+        -0.25,
+        9.64
+      ],
+      "endCourtM": [
+        12.05,
+        6.4
+      ],
+      "normStartM": [
+        -0.25,
+        9.64
+      ],
+      "normEndM": [
+        12.05,
+        6.4
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e07",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3547.84,
+      "clipTimeSec": 239.84,
+      "endClipTimeSec": 239.99,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N5",
+      "targetPlayerId": "chi-00-chi-n5",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 17.5,
+      "startCourtM": [
+        -0.25,
+        9.64
+      ],
+      "endCourtM": [
+        14.11,
+        8.1
+      ],
+      "normStartM": [
+        -0.25,
+        9.64
+      ],
+      "normEndM": [
+        14.11,
+        8.1
+      ],
+      "notes": "floor_bounce",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s10-e08",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 10,
+      "half": 2,
+      "timeSec": 3633.03,
+      "clipTimeSec": 325.03,
+      "endClipTimeSec": 325.26,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F5",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N3",
+      "targetPlayerId": "chi-00-chi-n3",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 19.3,
+      "startCourtM": [
+        5.82,
+        -0.4
+      ],
+      "endCourtM": [
+        18.35,
+        2.26
+      ],
+      "normStartM": [
+        5.82,
+        -0.4
+      ],
+      "normEndM": [
+        18.35,
+        2.26
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s11-e01",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 3713.81,
+      "clipTimeSec": 18.81,
+      "endClipTimeSec": 19.08,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F2",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 23.6,
+      "startCourtM": [
+        4.02,
+        6.1
+      ],
+      "endCourtM": [
+        17.65,
+        6.32
+      ],
+      "normStartM": [
+        4.02,
+        6.1
+      ],
+      "normEndM": [
+        17.65,
+        6.32
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe-s11-e02",
+      "matchId": "wc2026-foam-mixed-tpe",
+      "setNum": 11,
+      "half": 2,
+      "timeSec": 3829.29,
+      "clipTimeSec": 134.29,
+      "endClipTimeSec": 134.53,
+      "teamId": "sweden",
+      "defTeamId": "chinese-taipei",
+      "isNearThrow": false,
+      "throwerName": "SWE-F1",
+      "throwerPlayerId": null,
+      "targetName": "CHI-N4",
+      "targetPlayerId": "chi-00-chi-n4",
+      "result": "Miss",
+      "isBlock": false,
+      "peakSpeedMps": 15.1,
+      "startCourtM": [
+        0.7,
+        -0.48
+      ],
+      "endCourtM": [
+        11.87,
+        3.55
+      ],
+      "normStartM": [
+        0.7,
+        -0.48
+      ],
+      "normEndM": [
+        11.87,
+        3.55
+      ],
+      "notes": "",
+      "humanVerified": false,
+      "isMultiBallSync": false,
+      "multiBallGroupSize": 1
+    }
+  ]
 }

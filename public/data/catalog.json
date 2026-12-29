@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:10:03Z",
+  "generatedAt": "2026-12-29T00:51:57Z",
   "pipelineVersion": "DodgeballVision v2.4",
   "focusTeamId": "sweden",
   "tournaments": [
@@ -501,6 +501,78 @@
       ]
     },
     {
+      "id": "chi-00-chi-f1",
+      "name": "CHI-F1",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-f2",
+      "name": "CHI-F2",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-f3",
+      "name": "CHI-F3",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-f4",
+      "name": "CHI-F4",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-f5",
+      "name": "CHI-F5",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-f6",
+      "name": "CHI-F6",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n1",
+      "name": "CHI-N1",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n2",
+      "name": "CHI-N2",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n3",
+      "name": "CHI-N3",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n4",
+      "name": "CHI-N4",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n5",
+      "name": "CHI-N5",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
+      "id": "chi-00-chi-n6",
+      "name": "CHI-N6",
+      "jersey": "",
+      "teamId": "chinese-taipei"
+    },
+    {
       "id": "eng-2-skinner",
       "name": "Skinner",
       "jersey": "2",
@@ -678,6 +750,47 @@
       "originalVideoUrl": "https://drive.google.com/drive/search?q=Hong%20Kong%20vs%20Sweden%20[Foam%20Mixed]",
       "dataFile": "/data/matches/wc2026-foam-mixed-hkg.json",
       "queueFile": "/data/queues/wc2026-foam-mixed-hkg.json"
+    },
+    {
+      "id": "wc2026-foam-mixed-tpe",
+      "tournamentId": "wc2026-bangkok",
+      "title": "Sweden vs. Chinese Taipei",
+      "division": "Foam Mixed",
+      "date": "2026-12-09",
+      "venue": "Ct 4 \u2014 Union Hall, Bangkok",
+      "courtName": "Ct 4",
+      "reviewStatus": "auto-draft",
+      "officialResult": "L",
+      "officialScore": "3\u20138",
+      "teamAId": "sweden",
+      "teamBId": "chinese-taipei",
+      "setsCount": 11,
+      "totalThrows": 110,
+      "viterbiMatched": 13,
+      "viterbiTotal": 89,
+      "sweNearOcrCoverage": 1.0,
+      "swedenBallShare": 0.547,
+      "teamTotals": {
+        "sweden": {
+          "throws": 53,
+          "hits": 3,
+          "blocksMade": 7,
+          "catchesMade": 4,
+          "misses": 43,
+          "hitRate": 0.057
+        },
+        "chinese-taipei": {
+          "throws": 57,
+          "hits": 9,
+          "blocksMade": 4,
+          "catchesMade": 4,
+          "misses": 39,
+          "hitRate": 0.158
+        }
+      },
+      "originalVideoUrl": "https://drive.google.com/drive/search?q=Sweden%20vs%20Chinese%20Taipei%20[Foam%20Mixed%20-%20YT%20UxJHeTEqV0c]",
+      "dataFile": "/data/matches/wc2026-foam-mixed-tpe.json",
+      "queueFile": "/data/queues/wc2026-foam-mixed-tpe.json"
     },
     {
       "id": "wc2026-cloth-mixed-fra",
@@ -1163,43 +1276,6 @@
       "originalVideoUrl": "",
       "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
       "dataFile": "/data/matches/wc2026-foam-mixed-jpn.json"
-    },
-    {
-      "id": "wc2026-foam-mixed-tpe",
-      "tournamentId": "wc2026-bangkok",
-      "title": "Sweden vs. Chinese Taipei",
-      "division": "Foam Mixed",
-      "date": "2026-12-09",
-      "venue": "Ct 4 \u2014 Union Hall, Bangkok",
-      "courtName": "Ct 4",
-      "reviewStatus": "film-only",
-      "officialResult": "L",
-      "officialScore": "3\u20138",
-      "teamAId": "sweden",
-      "teamBId": "chinese-taipei",
-      "setsCount": 0,
-      "totalThrows": 0,
-      "teamTotals": {
-        "sweden": {
-          "throws": 0,
-          "hits": 0,
-          "blocksMade": 0,
-          "catchesMade": 0,
-          "misses": 0,
-          "hitRate": 0.0
-        },
-        "chinese-taipei": {
-          "throws": 0,
-          "hits": 0,
-          "blocksMade": 0,
-          "catchesMade": 0,
-          "misses": 0,
-          "hitRate": 0.0
-        }
-      },
-      "originalVideoUrl": "",
-      "videoBaseUrl": "https://pub-5c2c4b42f9cf4be1ae0a8e0d62712234.r2.dev",
-      "dataFile": "/data/matches/wc2026-foam-mixed-tpe.json"
     },
     {
       "id": "wc2026-foam-mixed-aut-semi",

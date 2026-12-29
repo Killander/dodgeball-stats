@@ -38,6 +38,7 @@ PUBLISHED_MATCH_IDS = (
     "wc2026-swe-eng",
     "wc2026-foam-women-eng",
     "wc2026-foam-mixed-hkg",
+    "wc2026-foam-mixed-tpe",
     "wc2026-cloth-mixed-fra",
 )
 
